@@ -1,0 +1,74 @@
+{
+  "nodes": [
+    {
+      "id": "1",
+      "type": "text",
+      "text": "# Ludivine — Vue d'ensemble\n\nSérie des 5 éléments",
+      "x": 400,
+      "y": -200,
+      "width": 400,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "2",
+      "type": "text",
+      "text": "## 💧 EAU\n\nMaturité : **70%**\n\n→ [[_CANVAS_EAU]]",
+      "x": 0,
+      "y": 0,
+      "width": 350,
+      "height": 180,
+      "color": "1"
+    },
+    {
+      "id": "3",
+      "type": "text",
+      "text": "## 🌍 TERRE\n\nMaturité : **30%**\n\n→ [[_CANVAS_TERRE]]",
+      "x": 500,
+      "y": 0,
+      "width": 350,
+      "height": 180,
+      "color": "4"
+    },
+    {
+      "id": "4",
+      "type": "text",
+      "text": "## 🌬️ AIR - VENT\n\nMaturité : **40%**\n\n→ [[_CANVAS_AIR]]",
+      "x": 1000,
+      "y": 0,
+      "width": 350,
+      "height": 180,
+      "color": "5"
+    },
+    {
+      "id": "5",
+      "type": "text",
+      "text": "## 🔥 FEU\n\nMaturité : **20%**\n\n→ [[_CANVAS_FEU]]",
+      "x": 0,
+      "y": 400,
+      "width": 350,
+      "height": 180,
+      "color": "3"
+    },
+    {
+      "id": "6",
+      "type": "text",
+      "text": "## ✨ ÉTHER\n\nMaturité : **50%**\n\n→ [[_CANVAS_ETHER]]",
+      "x": 500,
+      "y": 400,
+      "width": 350,
+      "height": 180,
+      "color": "6"
+    },
+    {
+      "id": "7",
+      "type": "file",
+      "file": "_ARCHITECTURE_SERIE.md",
+      "x": 1000,
+      "y": 400,
+      "width": 350,
+      "height": 180
+    }
+  ],
+  "edges": []
+}

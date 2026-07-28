@@ -1,0 +1,13 @@
+---
+title: "Rien me bouge: la fleur (ou arbre) ne bouge pas dans le vent... Reste dans quiétude absolue, c'est l"
+uuid: CF4AD27C-F663-4C2F-8AA9-5646429D6897
+type: Text
+depth: 3
+---
+
+# Rien me bouge: la fleur (ou arbre) ne bouge pas dans le vent... Reste dans quiétude absolue, c'est le vent qui bouge...
+
+Rien ne bouge: la fleur (ou arbre) ne bouge pas dans le vent... Reste dans quiétude absolue, c'est le vent qui bouge... 
+La vie bouge mais la Présence / Conscience est immobile...
+La fleur est Présence, témoin de la Présence, dans son absolue quiétude et immobile éternité...
+

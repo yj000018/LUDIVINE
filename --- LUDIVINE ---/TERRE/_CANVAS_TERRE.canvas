@@ -1,0 +1,375 @@
+{
+  "nodes": [
+    {
+      "id": "1",
+      "type": "text",
+      "text": "# TERRE\n\nCork board — 42 notes",
+      "x": -320,
+      "y": -200,
+      "width": 300,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "2",
+      "type": "text",
+      "text": "**✅ Complètes**",
+      "x": 0,
+      "y": -100,
+      "width": 340,
+      "height": 50,
+      "color": "4"
+    },
+    {
+      "id": "3",
+      "type": "file",
+      "file": "--- LUDIVINE ---/TERRE/HISTOIRES (TERRE)/G. DIVERS - À TRIER/Misc Earth stories.md",
+      "x": 0,
+      "y": 0,
+      "width": 340,
+      "height": 130,
+      "color": "4"
+    },
+    {
+      "id": "4",
+      "type": "file",
+      "file": "--- LUDIVINE ---/TERRE/IDEES (TERRE)/Cf Tolle - New Earth.md",
+      "x": 0,
+      "y": 150,
+      "width": 340,
+      "height": 130,
+      "color": "4"
+    },
+    {
+      "id": "5",
+      "type": "file",
+      "file": "--- LUDIVINE ---/TERRE/IDEES (TERRE)/Earth/Earth/Earth.md",
+      "x": 0,
+      "y": 300,
+      "width": 340,
+      "height": 130,
+      "color": "4"
+    },
+    {
+      "id": "6",
+      "type": "text",
+      "text": "**📝 Drafts**",
+      "x": 380,
+      "y": -100,
+      "width": 340,
+      "height": 50,
+      "color": "1"
+    },
+    {
+      "id": "7",
+      "type": "file",
+      "file": "--- LUDIVINE ---/TERRE/HISTOIRES (TERRE)/A. TERRE — CYCLE - MATIÈRE/FIL ROUGE - Cycle De La Terre/Cycle de vie des pierres.md",
+      "x": 380,
+      "y": 0,
+      "width": 340,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "8",
+      "type": "file",
+      "file": "--- LUDIVINE ---/TERRE/HISTOIRES (TERRE)/C. CHEMIN - RETOUR/Le Grand Chemin/Back FROM home.md",
+      "x": 380,
+      "y": 150,
+      "width": 340,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "9",
+      "type": "file",
+      "file": "--- LUDIVINE ---/TERRE/HISTOIRES (TERRE)/C. CHEMIN - RETOUR/Le Grand Chemin/Tous pas pour aller quelque part, pour devenir autre chose, pour faire qqch ne t.md",
+      "x": 380,
+      "y": 300,
+      "width": 340,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "10",
+      "type": "file",
+      "file": "--- LUDIVINE ---/TERRE/HISTOIRES (TERRE)/D. UNITÉ - DIVIN/Dieu = Shakti.md",
+      "x": 380,
+      "y": 450,
+      "width": 340,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "11",
+      "type": "file",
+      "file": "--- LUDIVINE ---/TERRE/HISTOIRES (TERRE)/D. UNITÉ - DIVIN/Fais partie du corps de Dieu.md",
+      "x": 380,
+      "y": 600,
+      "width": 340,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "12",
+      "type": "file",
+      "file": "--- LUDIVINE ---/TERRE/HISTOIRES (TERRE)/E. DÉCONSTRUCTION DES FORMES/En fait pas d'arbre.md",
+      "x": 380,
+      "y": 750,
+      "width": 340,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "13",
+      "type": "file",
+      "file": "--- LUDIVINE ---/TERRE/IDEES (TERRE)/Chenille Qui Devient Papillon/Histoire chenille qui perd sa forme, magma de cellules, pour devenir papillon.md",
+      "x": 380,
+      "y": 900,
+      "width": 340,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "14",
+      "type": "file",
+      "file": "--- LUDIVINE ---/TERRE/IDEES (TERRE)/Arbre = centre alchemique.md",
+      "x": 380,
+      "y": 1050,
+      "width": 340,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "15",
+      "type": "file",
+      "file": "--- LUDIVINE ---/TERRE/IDEES (TERRE)/Arbre qui aspire à toucher le ciel.md",
+      "x": 380,
+      "y": 1200,
+      "width": 340,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "16",
+      "type": "file",
+      "file": "--- LUDIVINE ---/TERRE/IDEES (TERRE)/Derière heures du soleil ancestral.md",
+      "x": 380,
+      "y": 1350,
+      "width": 340,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "17",
+      "type": "file",
+      "file": "--- LUDIVINE ---/TERRE/IDEES (TERRE)/Diamand = Forme Ultime Carbone (mais Aussi Soleil!)/Crystal = achievement.md",
+      "x": 380,
+      "y": 1500,
+      "width": 340,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "18",
+      "type": "file",
+      "file": "--- LUDIVINE ---/TERRE/IDEES (TERRE)/Earth/Earth/Poussière.md",
+      "x": 380,
+      "y": 1650,
+      "width": 340,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "19",
+      "type": "file",
+      "file": "--- LUDIVINE ---/TERRE/IDEES (TERRE)/Force entre atomes.md",
+      "x": 380,
+      "y": 1800,
+      "width": 340,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "20",
+      "type": "file",
+      "file": "--- LUDIVINE ---/TERRE/IDEES (TERRE)/Gravité.md",
+      "x": 380,
+      "y": 1950,
+      "width": 340,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "21",
+      "type": "file",
+      "file": "--- LUDIVINE ---/TERRE/IDEES (TERRE)/Herbe qui pousse et oiseaux qui chantent.md",
+      "x": 380,
+      "y": 2100,
+      "width": 340,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "22",
+      "type": "file",
+      "file": "--- LUDIVINE ---/TERRE/IDEES (TERRE)/Kailash- 13x le tour.md",
+      "x": 380,
+      "y": 2250,
+      "width": 340,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "23",
+      "type": "file",
+      "file": "--- LUDIVINE ---/TERRE/IDEES (TERRE)/Misc Earth.md",
+      "x": 380,
+      "y": 2400,
+      "width": 340,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "24",
+      "type": "file",
+      "file": "--- LUDIVINE ---/TERRE/IDEES (TERRE)/Montagnes ne sont pas séparées.md",
+      "x": 380,
+      "y": 2550,
+      "width": 340,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "25",
+      "type": "file",
+      "file": "--- LUDIVINE ---/TERRE/IDEES (TERRE)/My experience with Mother Earth.md",
+      "x": 380,
+      "y": 2700,
+      "width": 340,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "26",
+      "type": "file",
+      "file": "--- LUDIVINE ---/TERRE/IDEES (TERRE)/Pierre Garde Le Soleil-chaleur- Accu D’energie/Pierres- qui gardent mouillé.md",
+      "x": 380,
+      "y": 2850,
+      "width": 340,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "27",
+      "type": "text",
+      "text": "**🔹 Fragments**",
+      "x": 760,
+      "y": -100,
+      "width": 340,
+      "height": 50,
+      "color": "5"
+    },
+    {
+      "id": "28",
+      "type": "file",
+      "file": "--- LUDIVINE ---/TERRE/HISTOIRES (TERRE)/D. UNITÉ - DIVIN/Tout est en tout- graine & arbre.md",
+      "x": 760,
+      "y": 0,
+      "width": 340,
+      "height": 130,
+      "color": "5"
+    },
+    {
+      "id": "29",
+      "type": "file",
+      "file": "--- LUDIVINE ---/TERRE/HISTOIRES (TERRE)/F. MÉTAPHORES - HISTOIRES/Pull & Le Pourquoi De L'univers/Histoire fil - tricot.md",
+      "x": 760,
+      "y": 150,
+      "width": 340,
+      "height": 130,
+      "color": "5"
+    },
+    {
+      "id": "30",
+      "type": "file",
+      "file": "--- LUDIVINE ---/TERRE/IDEES (TERRE)/Arbre a besoin oiseau au pour faire foret.md",
+      "x": 760,
+      "y": 300,
+      "width": 340,
+      "height": 130,
+      "color": "5"
+    },
+    {
+      "id": "31",
+      "type": "file",
+      "file": "--- LUDIVINE ---/TERRE/IDEES (TERRE)/Fleur Qui Ne Veut Pas Mourir/Fleurs.md",
+      "x": 760,
+      "y": 450,
+      "width": 340,
+      "height": 130,
+      "color": "5"
+    },
+    {
+      "id": "32",
+      "type": "file",
+      "file": "--- LUDIVINE ---/TERRE/IDEES (TERRE)/Les murs ont des oreilles... et une bouche aussi.md",
+      "x": 760,
+      "y": 600,
+      "width": 340,
+      "height": 130,
+      "color": "5"
+    },
+    {
+      "id": "33",
+      "type": "file",
+      "file": "--- LUDIVINE ---/TERRE/IDEES (TERRE)/Poussière/Tout vient et redevient poussière.md",
+      "x": 760,
+      "y": 750,
+      "width": 340,
+      "height": 130,
+      "color": "5"
+    },
+    {
+      "id": "34",
+      "type": "file",
+      "file": "--- LUDIVINE ---/TERRE/IDEES (TERRE)/Poussière/We are litterally stardust.md",
+      "x": 760,
+      "y": 900,
+      "width": 340,
+      "height": 130,
+      "color": "5"
+    },
+    {
+      "id": "35",
+      "type": "file",
+      "file": "--- LUDIVINE ---/TERRE/IDEES (TERRE)/Verre = forme ullime de Terre.md",
+      "x": 760,
+      "y": 1050,
+      "width": 340,
+      "height": 130,
+      "color": "5"
+    },
+    {
+      "id": "36",
+      "type": "file",
+      "file": "--- LUDIVINE ---/TERRE/Reve - Complex.md",
+      "x": 760,
+      "y": 1200,
+      "width": 340,
+      "height": 130,
+      "color": "5"
+    },
+    {
+      "id": "37",
+      "type": "text",
+      "text": "**💡 Idées**",
+      "x": 1140,
+      "y": -100,
+      "width": 340,
+      "height": 50,
+      "color": "2"
+    }
+  ],
+  "edges": []
+}

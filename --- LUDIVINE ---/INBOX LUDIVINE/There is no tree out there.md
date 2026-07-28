@@ -1,0 +1,19 @@
+---
+title: "There is no tree out there..."
+uuid: 2F315657-31B1-408F-AF63-C46729AF979B
+type: Text
+depth: 2
+---
+
+# There is no tree out there...
+
+> There is no tree out there...
+Or no pile of earth (earth bump) in the forest: only earth taking shape of a bump... Bump has no real existence, by itself, independant: made of of earth, is earth itself, earth earthing...
+Same for mountains, Same for tree: forest treeing...
+
+Other image: sand Castel: doesn't exist: actuality is only sand in a form of a Castel. Even kids know there is no Castel ...
+
+Whole world = only shapes taken by life, labels superimposed by minds...
+
+Only one substance
+

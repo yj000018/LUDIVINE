@@ -1,0 +1,655 @@
+{
+  "nodes": [
+    {
+      "id": "1",
+      "type": "text",
+      "text": "# EAU\n\nCork board — 133 notes",
+      "x": -320,
+      "y": -200,
+      "width": 300,
+      "height": 100,
+      "color": "1"
+    },
+    {
+      "id": "2",
+      "type": "text",
+      "text": "**✅ Complètes**",
+      "x": 0,
+      "y": -100,
+      "width": 340,
+      "height": 50,
+      "color": "4"
+    },
+    {
+      "id": "3",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/A. PARATEXTE — OUVERTURE/LA RENCONTRE (Introduction)/Le Cordon de Lumière.md",
+      "x": 0,
+      "y": 0,
+      "width": 340,
+      "height": 130,
+      "color": "4"
+    },
+    {
+      "id": "4",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/A. PARATEXTE — OUVERTURE/LA RENCONTRE (Introduction)/Rencontre.md",
+      "x": 0,
+      "y": 150,
+      "width": 340,
+      "height": 130,
+      "color": "4"
+    },
+    {
+      "id": "5",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/A. PARATEXTE — OUVERTURE/LA RENCONTRE (Introduction)/Tu viens de tout là-haut-.md",
+      "x": 0,
+      "y": 300,
+      "width": 340,
+      "height": 130,
+      "color": "4"
+    },
+    {
+      "id": "6",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/A. PARATEXTE — OUVERTURE/Préface.md",
+      "x": 0,
+      "y": 450,
+      "width": 340,
+      "height": 130,
+      "color": "4"
+    },
+    {
+      "id": "7",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/B. DÉCLENCHEMENT - DESCENTE/LA GRANDE CHUTE/Croissance - Forme/Alors toi aussi tu grandis, comme moi tu étais pas.md",
+      "x": 0,
+      "y": 600,
+      "width": 340,
+      "height": 130,
+      "color": "4"
+    },
+    {
+      "id": "8",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/B. DÉCLENCHEMENT - DESCENTE/LA GRANDE CHUTE/Croissance - Forme/Flocon de Koch - Fractal.md",
+      "x": 0,
+      "y": 750,
+      "width": 340,
+      "height": 130,
+      "color": "4"
+    },
+    {
+      "id": "9",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/B. DÉCLENCHEMENT - DESCENTE/LA GRANDE CHUTE/La Grande Chute/Grande chutte.md",
+      "x": 0,
+      "y": 900,
+      "width": 340,
+      "height": 130,
+      "color": "4"
+    },
+    {
+      "id": "10",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/B. DÉCLENCHEMENT - DESCENTE/REVE & QUETE/Le Chemin Initiatique Des Portes/Interprétation.md",
+      "x": 0,
+      "y": 1050,
+      "width": 340,
+      "height": 130,
+      "color": "4"
+    },
+    {
+      "id": "11",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/C. TRAVERSÉES - MONDES/LA TOILE D'ARAIGNEE (2 Histoires)/Le Miroir Du Monde/Les miroirs du monde.md",
+      "x": 0,
+      "y": 1200,
+      "width": 340,
+      "height": 130,
+      "color": "4"
+    },
+    {
+      "id": "12",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/C. TRAVERSÉES - MONDES/LA TOILE D'ARAIGNEE (2 Histoires)/Misc/Naissance depuis la Terre - Brouillard.md",
+      "x": 0,
+      "y": 1350,
+      "width": 340,
+      "height": 130,
+      "color": "4"
+    },
+    {
+      "id": "13",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/C. TRAVERSÉES - MONDES/LE CHANT DU RUISSEAU/L'art de sculpter les rivières.md",
+      "x": 0,
+      "y": 1500,
+      "width": 340,
+      "height": 130,
+      "color": "4"
+    },
+    {
+      "id": "14",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/C. TRAVERSÉES - MONDES/LE CHANT DU RUISSEAU/Mélodie du ruisseau 2.md",
+      "x": 0,
+      "y": 1650,
+      "width": 340,
+      "height": 130,
+      "color": "4"
+    },
+    {
+      "id": "15",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/C. TRAVERSÉES - MONDES/LES RIVIERES DU CIEL/Les Rivières du Ciel.md",
+      "x": 0,
+      "y": 1800,
+      "width": 340,
+      "height": 130,
+      "color": "4"
+    },
+    {
+      "id": "16",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/C. TRAVERSÉES - MONDES/LES RIVIERES DU CIEL/Reve d'être un lac qui tombe.md",
+      "x": 0,
+      "y": 1950,
+      "width": 340,
+      "height": 130,
+      "color": "4"
+    },
+    {
+      "id": "17",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/C. TRAVERSÉES - MONDES/LES TROUS NOIRS DE RIVIERES/Tourbillons de rivières.md",
+      "x": 0,
+      "y": 2100,
+      "width": 340,
+      "height": 130,
+      "color": "4"
+    },
+    {
+      "id": "18",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/C. TRAVERSÉES - MONDES/LES TROUS NOIRS DE RIVIERES/Trous noirs.md",
+      "x": 0,
+      "y": 2250,
+      "width": 340,
+      "height": 130,
+      "color": "4"
+    },
+    {
+      "id": "19",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/F. TRANSMUTATION - INTÉGRATION/L'ARC EN CIEL - (CONSCIENCE ET PRESENCE)/Arc en ciel.md",
+      "x": 0,
+      "y": 2400,
+      "width": 340,
+      "height": 130,
+      "color": "4"
+    },
+    {
+      "id": "20",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/F. TRANSMUTATION - INTÉGRATION/L'ARC EN CIEL - (CONSCIENCE ET PRESENCE)/Téléportation arc-en-ciel.md",
+      "x": 0,
+      "y": 2550,
+      "width": 340,
+      "height": 130,
+      "color": "4"
+    },
+    {
+      "id": "21",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/F. TRANSMUTATION - INTÉGRATION/LA GRANDE FORGE DE LA TERRE - (TRANSMUTATION)/Cycle Sans Fin/L'aventure de la Conscience.md",
+      "x": 0,
+      "y": 2700,
+      "width": 340,
+      "height": 130,
+      "color": "4"
+    },
+    {
+      "id": "22",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/F. TRANSMUTATION - INTÉGRATION/LA GRANDE FORGE DE LA TERRE - (TRANSMUTATION)/La Grande Forge.md",
+      "x": 0,
+      "y": 2850,
+      "width": 340,
+      "height": 130,
+      "color": "4"
+    },
+    {
+      "id": "23",
+      "type": "text",
+      "text": "**📝 Drafts**",
+      "x": 380,
+      "y": -100,
+      "width": 340,
+      "height": 50,
+      "color": "1"
+    },
+    {
+      "id": "24",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/A. PARATEXTE — OUVERTURE/LA RENCONTRE (Introduction)/Bonjour/Bonjour.md",
+      "x": 380,
+      "y": 0,
+      "width": 340,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "25",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/A. PARATEXTE — OUVERTURE/LA RENCONTRE (Introduction)/Contexte.md",
+      "x": 380,
+      "y": 150,
+      "width": 340,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "26",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/A. PARATEXTE — OUVERTURE/LA RENCONTRE (Introduction)/Fenêtre/Heureuse, Fenêtre.md",
+      "x": 380,
+      "y": 300,
+      "width": 340,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "27",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/A. PARATEXTE — OUVERTURE/LA RENCONTRE (Introduction)/Le Flocon/Le Flocon.md",
+      "x": 380,
+      "y": 450,
+      "width": 340,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "28",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/A. PARATEXTE — OUVERTURE/LA RENCONTRE (Introduction)/Tout sur Tout ---.md",
+      "x": 380,
+      "y": 600,
+      "width": 340,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "29",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/A. PARATEXTE — OUVERTURE/LA RENCONTRE (Introduction)/Vraies Grandes Questions/Les Grandes Questions qui comptent.md",
+      "x": 380,
+      "y": 750,
+      "width": 340,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "30",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/B. DÉCLENCHEMENT - DESCENTE/LA GRANDE CHUTE/Clef - Conclusion.md",
+      "x": 380,
+      "y": 900,
+      "width": 340,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "31",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/B. DÉCLENCHEMENT - DESCENTE/LA GRANDE CHUTE/Flocons Conscients Qui Dansent/Les flocons de neige se rentrent pas dedans car.md",
+      "x": 380,
+      "y": 1050,
+      "width": 340,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "32",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/B. DÉCLENCHEMENT - DESCENTE/LA GRANDE CHUTE/La Grande Chute/Tu viens d'où-.md",
+      "x": 380,
+      "y": 1200,
+      "width": 340,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "33",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/C. TRAVERSÉES - MONDES/LA TOILE D'ARAIGNEE (2 Histoires)/Misc/Histoire Microcosme - Macrocosme/Macro-micro.md",
+      "x": 380,
+      "y": 1350,
+      "width": 340,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "34",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/C. TRAVERSÉES - MONDES/LA TOILE D'ARAIGNEE (2 Histoires)/Misc/Microcosmos + Fascination - Peur/Spider.md",
+      "x": 380,
+      "y": 1500,
+      "width": 340,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "35",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/C. TRAVERSÉES - MONDES/LA TOILE D'ARAIGNEE (2 Histoires)/Misc/Shiva Shakti.md",
+      "x": 380,
+      "y": 1650,
+      "width": 340,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "36",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/C. TRAVERSÉES - MONDES/LA TOILE D'ARAIGNEE (2 Histoires)/Naissance.md",
+      "x": 380,
+      "y": 1800,
+      "width": 340,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "37",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/C. TRAVERSÉES - MONDES/LA TOILE D'ARAIGNEE (2 Histoires)/Synopsis/1. Le Nuage De Terre/Cristallisation.md",
+      "x": 380,
+      "y": 1950,
+      "width": 340,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "38",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/C. TRAVERSÉES - MONDES/LA TOILE D'ARAIGNEE (2 Histoires)/Synopsis/1. Le Nuage De Terre/Naissance.md",
+      "x": 380,
+      "y": 2100,
+      "width": 340,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "39",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/C. TRAVERSÉES - MONDES/LA TOILE D'ARAIGNEE (2 Histoires)/Synopsis/2. Le Palais Des Glaces/Hologramme.md",
+      "x": 380,
+      "y": 2250,
+      "width": 340,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "40",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/C. TRAVERSÉES - MONDES/LA TOILE D'ARAIGNEE (2 Histoires)/Synopsis/2. Le Palais Des Glaces/Les miroirs du monde (les reflets du monde).md",
+      "x": 380,
+      "y": 2400,
+      "width": 340,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "41",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/C. TRAVERSÉES - MONDES/LA TOILE D'ARAIGNEE (2 Histoires)/Synopsis/DESSINS/Nuage de terre.md",
+      "x": 380,
+      "y": 2550,
+      "width": 340,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "42",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/C. TRAVERSÉES - MONDES/LA TOILE D'ARAIGNEE (2 Histoires)/Synopsis/DESSINS/Palais des glaces.md",
+      "x": 380,
+      "y": 2700,
+      "width": 340,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "43",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/C. TRAVERSÉES - MONDES/LA TOILE D'ARAIGNEE (2 Histoires)/Toile araignée.md",
+      "x": 380,
+      "y": 2850,
+      "width": 340,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "44",
+      "type": "text",
+      "text": "**🔹 Fragments**",
+      "x": 760,
+      "y": -100,
+      "width": 340,
+      "height": 50,
+      "color": "5"
+    },
+    {
+      "id": "45",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/A. PARATEXTE — OUVERTURE/Couverture/Couverture (alt).md",
+      "x": 760,
+      "y": 0,
+      "width": 340,
+      "height": 130,
+      "color": "5"
+    },
+    {
+      "id": "46",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/B. DÉCLENCHEMENT - DESCENTE/REVE & QUETE/River.md",
+      "x": 760,
+      "y": 150,
+      "width": 340,
+      "height": 130,
+      "color": "5"
+    },
+    {
+      "id": "47",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/C. TRAVERSÉES - MONDES/LA TOILE D'ARAIGNEE (2 Histoires)/Misc/Rosée Du Matin Sur Toile D'araignée/Interconnectée.md",
+      "x": 760,
+      "y": 300,
+      "width": 340,
+      "height": 130,
+      "color": "5"
+    },
+    {
+      "id": "48",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/C. TRAVERSÉES - MONDES/LA TOILE D'ARAIGNEE (2 Histoires)/Synopsis/2. Le Palais Des Glaces/Dissolution/Matin -soleil-mort.md",
+      "x": 760,
+      "y": 450,
+      "width": 340,
+      "height": 130,
+      "color": "5"
+    },
+    {
+      "id": "49",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/C. TRAVERSÉES - MONDES/LE NUAGE DE TERRE (1-2)/Naissance/Eau fait l'amour à la Terre.md",
+      "x": 760,
+      "y": 600,
+      "width": 340,
+      "height": 130,
+      "color": "5"
+    },
+    {
+      "id": "50",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/C. TRAVERSÉES - MONDES/LES RIVIERES DU CIEL/ETHER.md",
+      "x": 760,
+      "y": 750,
+      "width": 340,
+      "height": 130,
+      "color": "5"
+    },
+    {
+      "id": "51",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/C. TRAVERSÉES - MONDES/LES RIVIERES DU CIEL/Lac est un miroir du ciel.md",
+      "x": 760,
+      "y": 900,
+      "width": 340,
+      "height": 130,
+      "color": "5"
+    },
+    {
+      "id": "52",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/E. ACCOMPLISSEMENT - UNION/LA GRANDE MER (ARRIVEE - SAMADI - PARADIS - FUSION)/ARRIVEE - SAMADI - PARADIS - FUSION/The fall again.md",
+      "x": 760,
+      "y": 1050,
+      "width": 340,
+      "height": 130,
+      "color": "5"
+    },
+    {
+      "id": "53",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/E. ACCOMPLISSEMENT - UNION/LA GRANDE MER (ARRIVEE - SAMADI - PARADIS - FUSION)/ARRIVEE - SAMADI - PARADIS - FUSION/The see.md",
+      "x": 760,
+      "y": 1200,
+      "width": 340,
+      "height": 130,
+      "color": "5"
+    },
+    {
+      "id": "54",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/E. ACCOMPLISSEMENT - UNION/LA GRANDE MER (ARRIVEE - SAMADI - PARADIS - FUSION)/ARRIVEE - SAMADI - PARADIS - FUSION/The sky - cloud.md",
+      "x": 760,
+      "y": 1350,
+      "width": 340,
+      "height": 130,
+      "color": "5"
+    },
+    {
+      "id": "55",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/E. ACCOMPLISSEMENT - UNION/LA GRANDE MER (ARRIVEE - SAMADI - PARADIS - FUSION)/FLOW.md",
+      "x": 760,
+      "y": 1500,
+      "width": 340,
+      "height": 130,
+      "color": "5"
+    },
+    {
+      "id": "56",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/F. TRANSMUTATION - INTÉGRATION/L'ARC EN CIEL - (CONSCIENCE ET PRESENCE)/7+1. Nouvelle naissance.md",
+      "x": 760,
+      "y": 1650,
+      "width": 340,
+      "height": 130,
+      "color": "5"
+    },
+    {
+      "id": "57",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/F. TRANSMUTATION - INTÉGRATION/LA GRANDE FORGE DE LA TERRE - (TRANSMUTATION)/Cycle Sans Fin/Prisonnier cycle sans fin - cage sans mur.md",
+      "x": 760,
+      "y": 1800,
+      "width": 340,
+      "height": 130,
+      "color": "5"
+    },
+    {
+      "id": "58",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/F. TRANSMUTATION - INTÉGRATION/LA GRANDE FORGE DE LA TERRE - (TRANSMUTATION)/Rencontres transformatrices.md",
+      "x": 760,
+      "y": 1950,
+      "width": 340,
+      "height": 130,
+      "color": "5"
+    },
+    {
+      "id": "59",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/Formes De L'EAU/A. EAU SOLIDE — GLACE (ancrage - Forme) (= Terre)/Glacier.md",
+      "x": 760,
+      "y": 2100,
+      "width": 340,
+      "height": 130,
+      "color": "5"
+    },
+    {
+      "id": "60",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/Formes De L'EAU/B. NEIGE — FORME + MOUVEMENT/Boule de neige.md",
+      "x": 760,
+      "y": 2250,
+      "width": 340,
+      "height": 130,
+      "color": "5"
+    },
+    {
+      "id": "61",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/Formes De L'EAU/B. NEIGE — FORME + MOUVEMENT/Neige flocon.md",
+      "x": 760,
+      "y": 2400,
+      "width": 340,
+      "height": 130,
+      "color": "5"
+    },
+    {
+      "id": "62",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/Formes De L'EAU/C. EAU LIQUIDE — FLUX - VIE/Dans corps-cellules.md",
+      "x": 760,
+      "y": 2550,
+      "width": 340,
+      "height": 130,
+      "color": "5"
+    },
+    {
+      "id": "63",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/Formes De L'EAU/C. EAU LIQUIDE — FLUX - VIE/Geiser.md",
+      "x": 760,
+      "y": 2700,
+      "width": 340,
+      "height": 130,
+      "color": "5"
+    },
+    {
+      "id": "64",
+      "type": "file",
+      "file": "--- LUDIVINE ---/EAU/Formes De L'EAU/C. EAU LIQUIDE — FLUX - VIE/Goutte/(FEU) sur plaque cuisson.md",
+      "x": 760,
+      "y": 2850,
+      "width": 340,
+      "height": 130,
+      "color": "5"
+    },
+    {
+      "id": "65",
+      "type": "text",
+      "text": "**💡 Idées**",
+      "x": 1140,
+      "y": -100,
+      "width": 340,
+      "height": 50,
+      "color": "2"
+    }
+  ],
+  "edges": []
+}

@@ -1,0 +1,29 @@
+---
+title: "Cadeau d'adieux"
+uuid: 977B63DB-DA36-44E1-8825-A879DEFD9FB9
+type: Text
+depth: 5
+---
+
+# Cadeau d'adieux
+
+Ludivine ! Ludivine !
+L'image du Flocon s'est comme un peu brouillée devant mes yeux...
+Ludivine, alors tu viens ? On ouvre les cadeaux...
+C'était mon petit frère qui m'appellait depuis le pied du sapin... Les yeux tout brillants, il tenait déjà son premier cadeau dans les bras, sous le regard aimant/tendre de Maman et de Papa...
+Je me suis approché doucement du sapin...
+Et je me souviens très bien…	c'est précisément là, la première fois qu’on s’est rencontrés...  Le Feu et moi... Assurément, il en avait des choses à partager, lui aussi... Mais ça, c'est une autre histoire... (Voir Ludivine et les enseignements du Maître du Feu) 
+Je me suis retourné vers la fenêtre pour demander au Flocon à propos du Feu, mais sur la vitre il n'y avait plus de flocon, juste une longue larme d'eau qui coulait le long du verre...
+Mon coeur s'est un peu serré... Il avait disparu, il était ..."Mort"... Mes yeux sont devenu tout mouillés, et une larme s'est mise à couler sur ma joue... 
+Et alors je me sui souvenu de tous ses enseignements, et j'ai compris... Pleine de gratitude et de tendresse... 
+Un tendre sourire se dessine sur les lèvres de Ludivine... et en regardant de plus près sur sa joue, quand on regarde vraiment bien tout au dedans de la larme qui perle sur sa joue, on découvre un tout petit arc en-en-ciel... Comme un cadeau...
+J'ai souris, tendrement...
+Et j'ai entendu résonner au dedans de moi :
+"La seule différence entre toi et moi, c'est tu crois encore qu'il en a une..."
+
+
+---
+## Sous-sections
+
+- [[Fin... (-)]]
+- [[Fin - Adieux - Le Cadeau]]
