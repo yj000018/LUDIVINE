@@ -1,0 +1,47 @@
+Ludivine Divi modules
+
+Top header
+Paypal button 
+Search
+Call To Action: help Ludivine...friend, sponsor
+Social follow
+
+
+Footer
+Social Follow
+Shop
+
+
+SLIDER...Particules, Hand drawing text
+Video (slider) svg, text writing, intro video, nature video
+Hand drawing svg
+
+Top bar... cookies, become friends, 
+Bottom bar... social links
+
+Timeline... for project update
+Logo Slider... sponsors, Books, key family members
+Testimonial...friends, about ludi, about yj
+Accordion // Toggle... faq, presskit
+Tabs... presskit, elements overview - detail -..., YJ overview-details-contact/social, 
+Audio Player...audio book extract
+Blurb, books, elements, 
+Number Counter / Circle Counter... 5 book, 1 heroin, 12 stories per book, 60 stories total, 5 dilemma, 5 elements...
+Countdown Timer...until next blog article, until ebook publication
+Filterable Portfolio, elements/nature? Images? (Instead of Pinterest), 
+Gallery... illustration, élément images, nature images
+Grid... books, elements, friends, sponsors
+Image...
+Image overlay...
+Before / After...illustration b&w // color, closed-open book, 
+Friends ...community: profile 
+ Log with special layout 
+Pricing Table... for symbolic elements
+Sidebar... only in blog
+Social Follow...in articles
+PopUp... book mockup, ...
+CTA...become friends
+Map... author, places visits by ludivivine
+Menus
+iFrame
+Pdf download...presskit, full web site?, excerpt

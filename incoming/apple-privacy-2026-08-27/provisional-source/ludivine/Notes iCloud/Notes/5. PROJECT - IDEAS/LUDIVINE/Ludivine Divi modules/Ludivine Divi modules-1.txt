@@ -1,0 +1,61 @@
+Ludivine Divi modules
+
+SLIDER
+Hand drawing
+
+
+Timeline
+Logo Slider
+Testimonial
+Grid
+
+HEADER
+Particules
+
+
+Accordion
+Audio Player
+Bar Counter
+Blog
+Blurb
+Button
+Call To Action
+Circle Counter
+Code
+Comments
+Contact Form
+Countdown Timer
+Divider
+Email Optin
+Filterable Portfolio
+Gallery
+Image
+Number Counter
+Person
+Portfolio
+Post Navigation
+Post Slider
+Post Title
+Pricing Table
+Search
+Shop
+Sidebar
+Slider
+Social Follow
+Tabs
+Testimonial
+Text
+Toggle
+Video
+Video Slider
+Header
+PopUp
+Paypal
+Before / After
+Image overlay
+Menus
+CTA
+Sliders
+Tabs
+iFrame
+Grid
