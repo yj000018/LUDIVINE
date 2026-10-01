@@ -1,3 +1,36 @@
+# Ludivine
+
+Five-book creative cycle and Obsidian co-writing corpus.
+
+**Repository role:** `CANONICAL_PROJECT`. **Canonical object:** `YW-000404`.
+
+Historical extraction counts are dated evidence, not freshly recounted current totals. Creative text is not rewritten by normalization.
+
+## Start here
+
+| Need | Entry |
+|---|---|
+| Identity and authority | [PROJECT.md](PROJECT.md) |
+| Agent operating contract | [AGENTS.md](AGENTS.md) |
+| Canon and document authority | [Documentation map](docs/README.md#canon) |
+| Architecture | [Observed structure](docs/architecture/OVERVIEW.md) |
+| Key decisions | [Decision ledger](docs/decisions/DECISION-LEDGER.md) |
+| Current state | [CURRENT](docs/status/CURRENT.md) |
+| Specifications | [Specs map](docs/README.md#specs) |
+| Resume / handoff | [Resume map](docs/README.md#handoffs) |
+
+## Validation
+
+Check note/frontmatter and Obsidian link integrity against _YAML_SCHEMA.md; preserve writing and binder provenance. No software build is tracked.
+
+Commands are pointers from tracked manifests or existing runbooks, not test results from this audit. Deployment and live acceptance require their own evidence.
+
+---
+
+## Existing project documentation
+
+The following project-specific content is preserved. Its reported validations and counts retain their original observation dates; use CURRENT for the present audit boundary.
+
 ---
 tags: [type/credo, element/terre, status/complete, credo/m1, credo/m3, credo/m4, theme/corps, form/dialogue, lang/fr, maturity/4]
 ---
