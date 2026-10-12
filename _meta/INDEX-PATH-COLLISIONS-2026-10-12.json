@@ -1,0 +1,111 @@
+{
+  "groups": [
+    {
+      "normalized_path": "--- ludivine ---/eau/histoires (eau)/c. traversées - mondes/les trous noirs de rivieres/trous noirs.md",
+      "index_entries": [
+        {
+          "uuid": "A900AC21-07DF-4F9F-9504-57DB47BBB8CF",
+          "path": "/--- LUDIVINE ---/EAU/HISTOIRES (EAU)/C. TRAVERSÉES - MONDES/LES TROUS NOIRS DE RIVIERES/Trous noirs.md",
+          "has_content": true,
+          "title": "Trous noirs",
+          "source_type": "Text"
+        },
+        {
+          "uuid": "1538A926-0FAB-4CE5-8064-51FEC0A8315D",
+          "path": "/--- LUDIVINE ---/EAU/HISTOIRES (EAU)/C. TRAVERSÉES - MONDES/LES TROUS NOIRS DE RIVIERES/TROUS NOIRS.md",
+          "has_content": true,
+          "title": "TROUS NOIRS",
+          "source_type": "Text"
+        }
+      ],
+      "same_local_file_confirmed": true,
+      "snapshot_paths": [
+        "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/C. TRAVERSÉES - MONDES/LES TROUS NOIRS DE RIVIERES/TROUS NOIRS.md"
+      ],
+      "requires_one_to_many_lineage_resolution": true
+    },
+    {
+      "normalized_path": "--- business & actions ---/marketing/pitch/pitch/pitch.md",
+      "index_entries": [
+        {
+          "uuid": "E2206612-CC70-4A43-8A66-8BF03E479D14",
+          "path": "/--- BUSINESS & ACTIONS ---/MARKETING/PITCH/PITCH/PITCH.md",
+          "has_content": true,
+          "title": "PITCH",
+          "source_type": "Text"
+        },
+        {
+          "uuid": "8B36FCBB-B464-4014-BE87-E98EC04F6E10",
+          "path": "/--- BUSINESS & ACTIONS ---/MARKETING/PITCH/PITCH/Pitch.md",
+          "has_content": true,
+          "title": "Pitch",
+          "source_type": "Text"
+        }
+      ],
+      "same_local_file_confirmed": true,
+      "snapshot_paths": [
+        "--- BUSINESS & ACTIONS ---/MARKETING/PITCH/PITCH/Pitch.md"
+      ],
+      "requires_one_to_many_lineage_resolution": true
+    }
+  ],
+  "files": [
+    {
+      "uuid": "A900AC21-07DF-4F9F-9504-57DB47BBB8CF",
+      "file_id": "1iom7sxvGQOnXAS8NVEvPtKb6gEr_Igov",
+      "name": "synopsis.txt",
+      "bytes": 3,
+      "sha256": "ab5df625bc76dbd4e163bed2dd888df828f90159bb93556525c31821b6541d46",
+      "exact_synopsis_bytes_found_in_shared_markdown": false,
+      "semantic_loss_conclusion": false
+    },
+    {
+      "uuid": "A900AC21-07DF-4F9F-9504-57DB47BBB8CF",
+      "file_id": "1bSeQJHB9PxaaRGA97qXg3SX04vDzQoJD",
+      "name": "content.rtf",
+      "bytes": 8997,
+      "sha256": "0cb2234d95aa88f40d0f38be4e0b810512e873ef534ae14be11be9fe54e2a1d5",
+      "exact_synopsis_bytes_found_in_shared_markdown": null,
+      "semantic_loss_conclusion": false
+    },
+    {
+      "uuid": "1538A926-0FAB-4CE5-8064-51FEC0A8315D",
+      "file_id": "1a6RYB6sGVqzuIkI6F3XujnotUJUScf-Y",
+      "name": "synopsis.txt",
+      "bytes": 170,
+      "sha256": "904b97c6033c75d51f79b0e04e69e5982655029b5b8bf865d181fdc6b43fc239",
+      "exact_synopsis_bytes_found_in_shared_markdown": true,
+      "semantic_loss_conclusion": false
+    },
+    {
+      "uuid": "E2206612-CC70-4A43-8A66-8BF03E479D14",
+      "file_id": "1pENqT50CisAlaR4TKGEDeftObDu9CcV2",
+      "name": "content.rtf",
+      "bytes": 416,
+      "sha256": "1ffaeebc3994b29b7347d13e33cab6182cc0101580ce904453e9b59879c46e18",
+      "exact_synopsis_bytes_found_in_shared_markdown": null,
+      "semantic_loss_conclusion": false
+    },
+    {
+      "uuid": "E2206612-CC70-4A43-8A66-8BF03E479D14",
+      "file_id": "1R2AwoDx3NXNg7og_hqDVQlsyobewtU2Y",
+      "name": "synopsis.txt",
+      "bytes": 128,
+      "sha256": "9f1c1f9d982903784cfc1dc7958e4b4df4e0db68e5e180832d95238f22e10b5a",
+      "exact_synopsis_bytes_found_in_shared_markdown": false,
+      "semantic_loss_conclusion": false
+    },
+    {
+      "uuid": "8B36FCBB-B464-4014-BE87-E98EC04F6E10",
+      "file_id": "1yBtL_VXm1-tQQ7E9oLiBH7Z7dWAL3jzN",
+      "name": "synopsis.txt",
+      "bytes": 208,
+      "sha256": "9a047acdfb452193f771cc644ceca7c9d474b28f6084eb2ff3b85412982fcada",
+      "exact_synopsis_bytes_found_in_shared_markdown": false,
+      "semantic_loss_conclusion": false
+    }
+  ],
+  "finding": "Two pairs of distinct Binder UUIDs resolve to two shared snapshot file paths on this Mac; no original is modified and no semantic-loss conclusion is made.",
+  "method": "Raw source hashes; exact synopsis-byte substring checks only, no RTF conversion or Markdown rewrite. A negative substring check does not establish semantic omission.",
+  "conversion_completeness_certified": false
+}

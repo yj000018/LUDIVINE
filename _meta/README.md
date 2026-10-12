@@ -26,6 +26,13 @@ l'exhaustivité de l'export Apple d'origine.
 [`VALIDATION-2026-10-12.md`](VALIDATION-2026-10-12.md) expose les résultats,
 les limites de source et les références de la revue corrigée.
 
+**Complément ultérieur :** [`NATIVE-VALIDATION-2026-10-12.md`](NATIVE-VALIDATION-2026-10-12.md)
+localise le Binder natif 2026 correspondant à tous les UUID de l'index et porte
+les comparaisons indépendantes d'octets à 92 fichiers. Il documente aussi deux
+collisions de chemins de l'index : 1 417 nœuds correspondent à 1 415 chemins
+distincts du snapshot. La fidélité des conversions et de ces correspondances
+reste à valider ; le premier rapport daté est conservé comme observation historique.
+
 ## À quoi ça sert
 
 Préserver chaque fichier enregistré, ses octets, son chemin et sa provenance.
