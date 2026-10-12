@@ -33,6 +33,12 @@ collisions de chemins de l'index : 1 417 nœuds correspondent à 1 415 chemins
 distincts du snapshot. La fidélité des conversions et de ces correspondances
 reste à valider ; le premier rapport daté est conservé comme observation historique.
 
+La [trace de recherche de l'extraction](EXTRACTION-TRACE-2026-10-12.md) établit
+que les collisions sont déjà présentes dans le premier commit, documente les
+sources récupérables des quatre UUID et distingue le mécanisme supposé de ce
+qui reste à prouver. Elle contient la question minimale sur l'archive/script
+d'origine et une procédure d'audit non destructive, proposée sans l'exécuter.
+
 ## À quoi ça sert
 
 Préserver chaque fichier enregistré, ses octets, son chemin et sa provenance.

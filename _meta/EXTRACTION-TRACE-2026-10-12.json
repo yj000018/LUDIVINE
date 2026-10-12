@@ -1,0 +1,370 @@
+{
+  "checked_at": "2026-10-12T02:31:01.758410+00:00",
+  "baseline_commit": "5b35bcc6c5c02689a8c801ccd8fd8c30c4af1827",
+  "initial_commit": "b0986e4d4063477e4028d387d17296b438646993",
+  "initial_commit_has_no_parent": true,
+  "index_sha256": "02b190e5656c3991f2659f8d97bd0c2544153d58131a9e4784767f1970618010",
+  "index_added_in_initial_commit_and_unchanged": true,
+  "historical_commits_checked": [
+    {
+      "commit": "5b35bcc6c5c02689a8c801ccd8fd8c30c4af1827",
+      "metadata": "5b35bcc6c5c02689a8c801ccd8fd8c30c4af1827 2026-10-11T20:50:26+02:00 vault backup: 2026-10-11 20:50:26",
+      "tree_files_total": 1956,
+      "script_or_receipt_filename_candidates": [
+        "_meta/LUDIVINE-MANIFEST.json",
+        "incoming/apple-privacy-2026-08-27/ROUTING-RECEIPT.md",
+        "incoming/apple-privacy-2026-08-27/provisional-source/ROUTING-MANIFEST.md"
+      ]
+    },
+    {
+      "commit": "2961885bbd01de92f62e072cc8010e3167f23d87",
+      "metadata": "2961885bbd01de92f62e072cc8010e3167f23d87 2026-10-11T19:10:37+02:00 meta: manifeste d'integrite et reference avant restructuration (#1)",
+      "tree_files_total": 1954,
+      "script_or_receipt_filename_candidates": [
+        "_meta/LUDIVINE-MANIFEST.json",
+        "incoming/apple-privacy-2026-08-27/ROUTING-RECEIPT.md",
+        "incoming/apple-privacy-2026-08-27/provisional-source/ROUTING-MANIFEST.md"
+      ]
+    },
+    {
+      "commit": "06d6ea053c1b3e9eab9ebf9460a50f2a38e648cb",
+      "metadata": "06d6ea053c1b3e9eab9ebf9460a50f2a38e648cb 2026-10-01T20:29:18+02:00 docs: normalize Wave A entrypoints and authority without moving payloads",
+      "tree_files_total": 1952,
+      "script_or_receipt_filename_candidates": [
+        "incoming/apple-privacy-2026-08-27/ROUTING-RECEIPT.md",
+        "incoming/apple-privacy-2026-08-27/provisional-source/ROUTING-MANIFEST.md"
+      ]
+    },
+    {
+      "commit": "2b471baff49d6f9c2993e9cd0d33313970d25163",
+      "metadata": "2b471baff49d6f9c2993e9cd0d33313970d25163 2026-08-29T00:51:29+00:00 Merge provisional Apple project sources",
+      "tree_files_total": 1946,
+      "script_or_receipt_filename_candidates": [
+        "incoming/apple-privacy-2026-08-27/ROUTING-RECEIPT.md",
+        "incoming/apple-privacy-2026-08-27/provisional-source/ROUTING-MANIFEST.md"
+      ]
+    },
+    {
+      "commit": "95a87166ba9e219a07a4555bd1443a3689459dab",
+      "metadata": "95a87166ba9e219a07a4555bd1443a3689459dab 2026-08-29T00:44:23+00:00 Add Apple export routing receipt",
+      "tree_files_total": 1863,
+      "script_or_receipt_filename_candidates": [
+        "incoming/apple-privacy-2026-08-27/ROUTING-RECEIPT.md"
+      ]
+    },
+    {
+      "commit": "b0986e4d4063477e4028d387d17296b438646993",
+      "metadata": "b0986e4d4063477e4028d387d17296b438646993 2026-07-29T00:45:23+02:00 init: LUDIVINE vault",
+      "tree_files_total": 1862,
+      "script_or_receipt_filename_candidates": []
+    }
+  ],
+  "old_meta_branch": "yos/ludivine-secure-2026-10-11 at 3f1d6bbea5768d94957d710f486c7a9b81857e7e; integrity receipt only, no extraction script",
+  "remote_refs_checked": {
+    "main": "5b35bcc6c5c02689a8c801ccd8fd8c30c4af1827",
+    "yos/ludivine-secure-2026-10-11": "3f1d6bbea5768d94957d710f486c7a9b81857e7e",
+    "fix/migration-validation-2026-10-12": "7961b625d392e03bd8262cf94e006bc6c9d27bca",
+    "tags_returned": []
+  },
+  "original_git_object_check": {
+    "read_only_command": "git fsck --no-reflogs --unreachable --no-progress",
+    "exit_code": 0,
+    "unreachable_objects_reported": 0,
+    "reflogs_not_read": true,
+    "lost_found_not_created": true
+  },
+  "project_documents": [
+    {
+      "path": "README.md",
+      "sha256": "2e772b63674cc6243ff416ec8e0b3f76adcdfbb21a09b51b7e62b9fe1397353c",
+      "evidence_lines": [
+        41,
+        78
+      ],
+      "claim": "1417 faithful notes, one Markdown per Binder node; extraction attributed to Manus AI.",
+      "status": "Historical claim; contradicted as a unique-path count by the two documented alias pairs."
+    },
+    {
+      "path": "_RAPPORT_COMPLET_2026.md",
+      "sha256": "cbf280edec449984fd34618c2098fd5318176b8d8fe5571a02569499127c6bbc",
+      "evidence_lines": [
+        21,
+        25,
+        27,
+        30,
+        31,
+        34,
+        35,
+        36
+      ],
+      "claims": {
+        "native_nodes": 1422,
+        "rtf_files": 441,
+        "markdown_output": 1379,
+        "reported_collisions_resolved": 156,
+        "semantic_titles_generated": 73
+      },
+      "status": "Tracked project narrative, not a protected session log or operational run receipt; no script, version, command, input fingerprints or per-UUID conversion ledger."
+    }
+  ],
+  "bounded_external_searches": [
+    {
+      "space": "Known local LUDIVINE project paths",
+      "scope": [
+        "project root",
+        "01. BOOKS",
+        "01. BOOKS/2. EAU",
+        "LUDI 2026",
+        "05. Writting"
+      ],
+      "method": "Immediate-child filename filters for extraction/export/script/receipt/archive; no personal-data recursive scan.",
+      "matching_extraction_artifacts": 0
+    },
+    {
+      "space": "Likely local download/import locations",
+      "scope": [
+        "Downloads",
+        "Desktop"
+      ],
+      "method": "Immediate-child filename filter containing ludi only; no unrelated file content read.",
+      "name_matches": 0
+    },
+    {
+      "space": "Documents/ChatGPT",
+      "status": "Path not present at checked location; no conclusion about other locations."
+    },
+    {
+      "space": "Google Drive",
+      "method": "Metadata-only filename queries for LUDIVINE + extraction/export/migration/script/receipt/archive; ordinary manuscripts and native backup folders treated as false positives.",
+      "confirmed_extraction_scripts_or_archives": 0
+    },
+    {
+      "space": "Dropbox",
+      "method": "Title-only Ludivine extraction search and Ludivine py/sh/js/zip filter; returned has_more=false.",
+      "confirmed_candidates": 0
+    },
+    {
+      "space": "ChatGPT Library",
+      "method": "Title-only metadata searches for Ludivine then Scrivener.",
+      "confirmed_candidates": 0,
+      "limit": "No result is not proof of global absence or complete indexing; no file or session-log content read."
+    },
+    {
+      "space": "Previously referenced Apple intake commit f83a170c4f69617ac31de14050c8e2c3fb93b35e",
+      "method": "Only already-cached tree metadata filtered for Ludivine/Scrivener extraction script/archive/receipt names.",
+      "matching_candidates": 0
+    }
+  ],
+  "collision_representations": [
+    {
+      "snapshot_path": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/C. TRAVERSÉES - MONDES/LES TROUS NOIRS DE RIVIERES/TROUS NOIRS.md",
+      "snapshot_bytes": 282,
+      "snapshot_sha256": "bab863df4b6fa8ca9434a1086aad77b7770e26393982d13e50a33b26193535fa",
+      "surviving_uuid": "1538A926-0FAB-4CE5-8064-51FEC0A8315D",
+      "later_index_uuid": "1538A926-0FAB-4CE5-8064-51FEC0A8315D",
+      "already_present_in_initial_commit": true,
+      "bytes_unchanged_since_initial_commit": true,
+      "source_uuid_nodes": [
+        {
+          "uuid": "A900AC21-07DF-4F9F-9504-57DB47BBB8CF",
+          "index_position_zero_based": 463,
+          "index_path": "/--- LUDIVINE ---/EAU/HISTOIRES (EAU)/C. TRAVERSÉES - MONDES/LES TROUS NOIRS DE RIVIERES/Trous noirs.md",
+          "distinct_markdown_with_uuid": [],
+          "recoverable_2026_source_files": [
+            {
+              "uuid": "A900AC21-07DF-4F9F-9504-57DB47BBB8CF",
+              "file_id": "1iom7sxvGQOnXAS8NVEvPtKb6gEr_Igov",
+              "name": "synopsis.txt",
+              "bytes": 3,
+              "sha256": "ab5df625bc76dbd4e163bed2dd888df828f90159bb93556525c31821b6541d46",
+              "exact_synopsis_bytes_found_in_shared_markdown": false,
+              "semantic_loss_conclusion": false
+            },
+            {
+              "uuid": "A900AC21-07DF-4F9F-9504-57DB47BBB8CF",
+              "file_id": "1bSeQJHB9PxaaRGA97qXg3SX04vDzQoJD",
+              "name": "content.rtf",
+              "bytes": 8997,
+              "sha256": "0cb2234d95aa88f40d0f38be4e0b810512e873ef534ae14be11be9fe54e2a1d5",
+              "exact_synopsis_bytes_found_in_shared_markdown": null,
+              "semantic_loss_conclusion": false
+            }
+          ],
+          "recoverable_2019_source_files": [
+            {
+              "path": "Files/Data/A900AC21-07DF-4F9F-9504-57DB47BBB8CF/content.rtf",
+              "bytes": 8997,
+              "sha256": "0cb2234d95aa88f40d0f38be4e0b810512e873ef534ae14be11be9fe54e2a1d5",
+              "uuid": "A900AC21-07DF-4F9F-9504-57DB47BBB8CF",
+              "rechecked_readable": true
+            },
+            {
+              "path": "Files/Data/A900AC21-07DF-4F9F-9504-57DB47BBB8CF/synopsis.txt",
+              "bytes": 3,
+              "sha256": "ab5df625bc76dbd4e163bed2dd888df828f90159bb93556525c31821b6541d46",
+              "uuid": "A900AC21-07DF-4F9F-9504-57DB47BBB8CF",
+              "rechecked_readable": true
+            }
+          ],
+          "synopsis_search": {
+            "raw_bytes": 3,
+            "exact_match_count": 482,
+            "whitespace_normalized_match_count": 482,
+            "nondistinctive_short_fragment": true,
+            "match_paths_for_distinctive_text": [],
+            "meaning": "Substring search only; no RTF conversion and no semantic-loss conclusion."
+          }
+        },
+        {
+          "uuid": "1538A926-0FAB-4CE5-8064-51FEC0A8315D",
+          "index_position_zero_based": 471,
+          "index_path": "/--- LUDIVINE ---/EAU/HISTOIRES (EAU)/C. TRAVERSÉES - MONDES/LES TROUS NOIRS DE RIVIERES/TROUS NOIRS.md",
+          "distinct_markdown_with_uuid": [
+            {
+              "path": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/C. TRAVERSÉES - MONDES/LES TROUS NOIRS DE RIVIERES/TROUS NOIRS.md",
+              "sha256": "bab863df4b6fa8ca9434a1086aad77b7770e26393982d13e50a33b26193535fa",
+              "uuid_in_frontmatter": true
+            }
+          ],
+          "recoverable_2026_source_files": [
+            {
+              "uuid": "1538A926-0FAB-4CE5-8064-51FEC0A8315D",
+              "file_id": "1a6RYB6sGVqzuIkI6F3XujnotUJUScf-Y",
+              "name": "synopsis.txt",
+              "bytes": 170,
+              "sha256": "904b97c6033c75d51f79b0e04e69e5982655029b5b8bf865d181fdc6b43fc239",
+              "exact_synopsis_bytes_found_in_shared_markdown": true,
+              "semantic_loss_conclusion": false
+            }
+          ],
+          "recoverable_2019_source_files": [
+            {
+              "path": "Files/Data/1538A926-0FAB-4CE5-8064-51FEC0A8315D/content.rtf",
+              "bytes": 561,
+              "sha256": "0617b774be21bec745e471ce154421ab3d64b4774a41438bc964a83c98400647",
+              "uuid": "1538A926-0FAB-4CE5-8064-51FEC0A8315D",
+              "rechecked_readable": true
+            }
+          ],
+          "synopsis_search": {
+            "raw_bytes": 170,
+            "exact_match_count": 1,
+            "whitespace_normalized_match_count": 1,
+            "nondistinctive_short_fragment": false,
+            "match_paths_for_distinctive_text": [
+              "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/C. TRAVERSÉES - MONDES/LES TROUS NOIRS DE RIVIERES/TROUS NOIRS.md"
+            ],
+            "meaning": "Substring search only; no RTF conversion and no semantic-loss conclusion."
+          }
+        }
+      ],
+      "causal_status": "Consistent with a case-insensitive last-writer/import collision; exact stage unestablished without original export archive or script/run receipt."
+    },
+    {
+      "snapshot_path": "--- BUSINESS & ACTIONS ---/MARKETING/PITCH/PITCH/Pitch.md",
+      "snapshot_bytes": 307,
+      "snapshot_sha256": "b40346a7067fdc9794232c1ce8b871eb561c3447e3d466b1f603827dac57a754",
+      "surviving_uuid": "8B36FCBB-B464-4014-BE87-E98EC04F6E10",
+      "later_index_uuid": "8B36FCBB-B464-4014-BE87-E98EC04F6E10",
+      "already_present_in_initial_commit": true,
+      "bytes_unchanged_since_initial_commit": true,
+      "source_uuid_nodes": [
+        {
+          "uuid": "E2206612-CC70-4A43-8A66-8BF03E479D14",
+          "index_position_zero_based": 1190,
+          "index_path": "/--- BUSINESS & ACTIONS ---/MARKETING/PITCH/PITCH/PITCH.md",
+          "distinct_markdown_with_uuid": [],
+          "recoverable_2026_source_files": [
+            {
+              "uuid": "E2206612-CC70-4A43-8A66-8BF03E479D14",
+              "file_id": "1pENqT50CisAlaR4TKGEDeftObDu9CcV2",
+              "name": "content.rtf",
+              "bytes": 416,
+              "sha256": "1ffaeebc3994b29b7347d13e33cab6182cc0101580ce904453e9b59879c46e18",
+              "exact_synopsis_bytes_found_in_shared_markdown": null,
+              "semantic_loss_conclusion": false
+            },
+            {
+              "uuid": "E2206612-CC70-4A43-8A66-8BF03E479D14",
+              "file_id": "1R2AwoDx3NXNg7og_hqDVQlsyobewtU2Y",
+              "name": "synopsis.txt",
+              "bytes": 128,
+              "sha256": "9f1c1f9d982903784cfc1dc7958e4b4df4e0db68e5e180832d95238f22e10b5a",
+              "exact_synopsis_bytes_found_in_shared_markdown": false,
+              "semantic_loss_conclusion": false
+            }
+          ],
+          "recoverable_2019_source_files": [
+            {
+              "path": "Files/Data/E2206612-CC70-4A43-8A66-8BF03E479D14/content.rtf",
+              "bytes": 635,
+              "sha256": "07dca1ef5ccf0f6d2b88ec1f76b00c998a957c26d33f82a8f22a48b64ccc8631",
+              "uuid": "E2206612-CC70-4A43-8A66-8BF03E479D14",
+              "rechecked_readable": true
+            }
+          ],
+          "synopsis_search": {
+            "raw_bytes": 128,
+            "exact_match_count": 0,
+            "whitespace_normalized_match_count": 0,
+            "nondistinctive_short_fragment": false,
+            "match_paths_for_distinctive_text": [],
+            "meaning": "Substring search only; no RTF conversion and no semantic-loss conclusion."
+          }
+        },
+        {
+          "uuid": "8B36FCBB-B464-4014-BE87-E98EC04F6E10",
+          "index_position_zero_based": 1192,
+          "index_path": "/--- BUSINESS & ACTIONS ---/MARKETING/PITCH/PITCH/Pitch.md",
+          "distinct_markdown_with_uuid": [
+            {
+              "path": "--- BUSINESS & ACTIONS ---/MARKETING/PITCH/PITCH/Pitch.md",
+              "sha256": "b40346a7067fdc9794232c1ce8b871eb561c3447e3d466b1f603827dac57a754",
+              "uuid_in_frontmatter": true
+            }
+          ],
+          "recoverable_2026_source_files": [
+            {
+              "uuid": "8B36FCBB-B464-4014-BE87-E98EC04F6E10",
+              "file_id": "1yBtL_VXm1-tQQ7E9oLiBH7Z7dWAL3jzN",
+              "name": "synopsis.txt",
+              "bytes": 208,
+              "sha256": "9a047acdfb452193f771cc644ceca7c9d474b28f6084eb2ff3b85412982fcada",
+              "exact_synopsis_bytes_found_in_shared_markdown": false,
+              "semantic_loss_conclusion": false
+            }
+          ],
+          "recoverable_2019_source_files": [
+            {
+              "path": "Files/Data/8B36FCBB-B464-4014-BE87-E98EC04F6E10/content.rtf",
+              "bytes": 579,
+              "sha256": "f9495fdef2238c84143d6a03994e7d3e6d4e865d7c239d4a675022e3611b0d03",
+              "uuid": "8B36FCBB-B464-4014-BE87-E98EC04F6E10",
+              "rechecked_readable": true
+            }
+          ],
+          "synopsis_search": {
+            "raw_bytes": 208,
+            "exact_match_count": 0,
+            "whitespace_normalized_match_count": 1,
+            "nondistinctive_short_fragment": false,
+            "match_paths_for_distinctive_text": [
+              "--- BUSINESS & ACTIONS ---/MARKETING/PITCH/PITCH/Pitch.md"
+            ],
+            "meaning": "Substring search only; no RTF conversion and no semantic-loss conclusion."
+          }
+        }
+      ],
+      "causal_status": "Consistent with a case-insensitive last-writer/import collision; exact stage unestablished without original export archive or script/run receipt."
+    }
+  ],
+  "script_or_operational_receipt_found": false,
+  "absence_claim": "Not located in the checked, bounded scope; not asserted absent everywhere.",
+  "original_export_archive_found": false,
+  "all_four_source_uuid_payloads_recoverable": true,
+  "four_distinct_uuid_tagged_markdown_representatives_found_in_checked_git_history": false,
+  "source_loss_certified": false,
+  "conversion_fidelity_certified": false,
+  "creative_capital_completeness_certified": false,
+  "minimum_question": "Peux-tu indiquer le lien ou le fichier de l’export initial LUDIVINE Scrivener → Obsidian : archive originale, ou à défaut script/reçu d’extraction ?"
+}
