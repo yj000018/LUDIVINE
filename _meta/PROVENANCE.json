@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "historical_manifest": "LUDIVINE-MANIFEST.json",
+  "historical_manifest_sha256": "47b63485361ca2840c97679285e4e76317632a32232ed08ee3f8a5478f015832",
+  "historical_capture": "2026-10-11T17:03:41+00:00",
+  "corrected_origin": "Mixed repository snapshot: legacy writing/export corpus, provisional Apple imports, project documentation, generated metadata and Obsidian configuration.",
+  "erratum": {
+    "field": "origin",
+    "historical_value": "export brut Scrivener",
+    "status": "superseded_by_this_erratum_only; original receipt bytes retained",
+    "reason": "The global Scrivener attribution is unsupported and excludes documented Apple and generated material."
+  },
+  "groups": [
+    {
+      "name": "apple_provisional",
+      "files_total": 84,
+      "source_verification": "See VALIDATION-2026-10-12.md; this grouping alone does not certify origin."
+    },
+    {
+      "name": "legacy_vault_mixed_unreconciled",
+      "files_total": 1857,
+      "source_verification": "See VALIDATION-2026-10-12.md; this grouping alone does not certify origin."
+    },
+    {
+      "name": "obsidian_configuration",
+      "files_total": 4,
+      "source_verification": "See VALIDATION-2026-10-12.md; this grouping alone does not certify origin."
+    },
+    {
+      "name": "project_documentation",
+      "files_total": 7,
+      "source_verification": "See VALIDATION-2026-10-12.md; this grouping alone does not certify origin."
+    }
+  ],
+  "source_receipts": [
+    {
+      "path": "incoming/apple-privacy-2026-08-27/ROUTING-RECEIPT.md",
+      "repository": "yj000018/new-to-be-merged",
+      "commit": "f83a170c4f69617ac31de14050c8e2c3fb93b35e",
+      "status": "provisional; copied selection, not exhaustive Apple export"
+    },
+    {
+      "path": "incoming/apple-privacy-2026-08-27/provisional-source/ROUTING-MANIFEST.md",
+      "status": "provisional; no canonical promotion"
+    }
+  ],
+  "legacy_source_status": "Historical README reports 1417 Scrivener-derived notes; initial vault also includes later synthesis and generated reports. No 1952-file Scrivener origin or conversion completeness is established.",
+  "scope": "SHA-256+size per path checks only the recorded snapshot. Source access and creative completeness are separate.",
+  "structure_proposal": {
+    "status": "unapproved; Yannick decision required in ADR/ledger before any migration",
+    "directories": [
+      "raw-scrivener",
+      "notes"
+    ],
+    "implemented": false
+  }
+}
