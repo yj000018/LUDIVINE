@@ -48,7 +48,7 @@ Rendre le projet Ludivine navigable et gouvernable sans confondre :
 
 | Type | Élément | Traitement |
 |---|---|---|
-| Dépendance source | Documents E-LUD-01…05 | E-LUD-04 : chaîne de conservation attestée ; E-LUD-01/02/03/05 restent à localiser avec objets, locators, hashes et règles de rétention. |
+| Dépendance source | Documents E-LUD-01…05 | E-LUD-04 : chaîne de conservation attestée ; [inventaire Git négatif](E-LUD-PRIMARY-METADATA-INVENTORY-2026-10-14.md) pour E-LUD-01/02/03/05 ; restent à obtenir objets, locators, hashes, rétention ou attestation explicite. |
 | Dépendance source | Session ChatGPT « Projet Ludivine » (546 messages) | Segmenter en épisodes ; ne pas recopier son tag global dans le canon. |
 | Dépendance de gouvernance | `docs/decisions/` | Toute promotion de synthèse, statut ou structure passe par décision explicite. |
 | Risque | Confusion corpus / état réel | L’arborescence n’est jamais une preuve d’avancement ou d’acceptation créative. |
