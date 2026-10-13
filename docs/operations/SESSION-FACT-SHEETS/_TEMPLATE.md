@@ -12,43 +12,49 @@ created_at: YYYY-MM-DD
 
 ## Finalité bornée
 
-- **Question / mission :**
-- **Périmètre inclus :**
-- **Hors périmètre :**
+| Champ | Valeur |
+|---|---|
+| Question / mission | À renseigner |
+| Périmètre inclus | À renseigner |
+| Hors périmètre | À renseigner |
 
 ## Sources et preuve
 
 | Source / fragment | Locator | Classe | Fait utilisable |
 |---|---|---|---|
-| | | | |
+| À renseigner | À renseigner | À renseigner | À renseigner |
 
 ## Faits sourcés
 
-- 
+- À renseigner exclusivement à partir des sources et locators ci-dessus.
 
-## Hypothèses ou éléments `À_CONFIRMER`
+## Hypothèses ou éléments à confirmer
 
-- 
+- À renseigner ; toute hypothèse doit être explicitement distinguée d’un fait.
 
 ## Décisions
 
 | ID | Décision | Statut | Source / gate |
 |---|---|---|---|
-| | | | |
+| À renseigner | À renseigner | À renseigner | À renseigner |
 
 ## Pending items et dépendances
 
-- 
+- À renseigner.
 
 ## Liens
 
-- **Montant :** [PMO cockpit](../PMO-COCKPIT.md)
-- **Sources :** [Source index](../SOURCE-INDEX.md)
-- **Descendant :**
+| Direction | Référence |
+|---|---|
+| Montant | [PMO cockpit](../PMO-COCKPIT.md) |
+| Sources | [Source index](../SOURCE-INDEX.md) |
+| Descendant | À renseigner |
 
 ## Reprise
 
-- **Prochaine action minimale :**
-- **Gate humain requis :** oui / non — préciser.
+| Champ | Valeur |
+|---|---|
+| Prochaine action minimale | À renseigner |
+| Gate humain requis | oui / non — préciser |
 
 > Ne pas coller de verbatim privé intégral, de secret ou de corpus créatif dans cette fiche. Garder le locator vers la source préservée.
