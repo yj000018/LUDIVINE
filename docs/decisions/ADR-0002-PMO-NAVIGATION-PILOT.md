@@ -1,9 +1,9 @@
 # ADR-0002 — Navigation PMO documentaire de Ludivine
 
-**Statut :** `proposed_for_PR`  
+**Statut :** `accepted`  
 **Date :** 2026-10-13  
 **Decision owner :** Yannick  
-**Sponsor approval :** Gate 2B autorisé le 2026-10-13 ; effectivité durable conditionnée à la revue et au merge du PR.  
+**Sponsor approval :** Gate 2B autorisé le 2026-10-13 ; revue Codex achevée et PR #3 fusionné le 2026-10-13 ; promotion en baseline explicitement approuvée par Yannick.  
 **Scope :** navigation/documentation uniquement ; aucune réécriture du corpus créatif.
 
 ## Contexte
@@ -12,7 +12,7 @@ Le dépôt `yj000018/LUDIVINE` est le corpus projet canonique `YW-000404`. Il po
 
 En parallèle, la fact sheet transverse dans `yj000018/YOS` établit l’identité de Ludivine et ses sources, mais reste `PARTIALLY_MAPPED`. Le stream L1 — *Fin de Le Flocon* — est explicitement borné à une readiness narrative et requiert un gate d’auteur avant toute prose.
 
-## Décision proposée
+## Décision retenue
 
 Créer dans `docs/operations/` une couche PMO minimale et source-indexée :
 
