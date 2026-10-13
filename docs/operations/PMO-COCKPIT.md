@@ -19,7 +19,7 @@ Rendre le projet Ludivine navigable et gouvernable sans confondre :
 |---|---|---|---|
 | Identité / périmètre | Établi | [Fact sheet YW-000404](https://github.com/yj000018/YOS/blob/main/ontology/projects/YW-000404-LUDIVINE/PROJECT-FACT-SHEET-v0.1.md) | La fact sheet est `PARTIALLY_MAPPED`. |
 | Corpus projet | Actif, représentation Scrivener→Obsidian | [README](../../README.md) ; [architecture](../architecture/OVERVIEW.md) | Le chiffre 1 417 est historique ; le décompte actuel est `À_CONFIRMER`. |
-| Stream créatif sélectionné | L1 — *Fin de Le Flocon*, prêt pour inspection ciblée | [Brief L1](https://github.com/yj000018/YOS/blob/main/08_LOGS/portfolio-control-program-20260901/wave-1/outputs/02-ludivine-l1-flocon-readiness-brief.md) | Aucune prose ni modification de vault autorisée. |
+| Stream créatif sélectionné | L1 — *Fin de Le Flocon*, `BLOQUÉ_LOCALISATION` | [Brief L1](https://github.com/yj000018/YOS/blob/main/08_LOGS/portfolio-control-program-20260901/wave-1/outputs/02-ludivine-l1-flocon-readiness-brief.md) ; [Source index](SOURCE-INDEX.md) | Aucune inspection, prose ni modification de vault avant reçu des locators immuables. |
 | État éditorial détaillé | `À_CONFIRMER` post-juin 2026 | [Fact sheet YW-000404](https://github.com/yj000018/YOS/blob/main/ontology/projects/YW-000404-LUDIVINE/PROJECT-FACT-SHEET-v0.1.md) | Aucun pourcentage ou ordre final n’est reconduit sans delta sourcé. |
 | Surface PMO | Créée par ce pilote | [Operations README](README.md) | Pas de promotion canonique implicite. |
 
