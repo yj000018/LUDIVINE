@@ -19,6 +19,7 @@
 | `SRC-PMO-10` | Compte de notes « 1 842, pending Mac import » | À confirmer | Observation interface GitHub au 13 octobre 2026 | Aucune décision | Réconcilier par tree/manifeste avec le chiffre historique 1 417. |
 | `SRC-PMO-11` | Candidats L1 localisés, corpus actif | Représentation active candidate | [Reçu de localisation L1](L1-SOURCE-LOCALIZATION-RECEIPT-2026-10-13.md) @ `a0d0726` | Localisation et intégrité pré-gate ; aucune lecture narrative | `PARTIAL_LOCALIZATION` : reçu commit/path/SHA-256 établi ; ne correspond pas encore à E-LUD-01…05. |
 | `SRC-PMO-12` | Contrôle de localisation E-LUD-04 | Reçu d'absence bornée | [Reçu E-LUD-04](E-LUD-04-LOCALIZATION-CHECK-2026-10-13.md) @ `7c72038196a507e6fe79e05f73706658aabc3432` | Contrôler les index métadonnées, préserver l'absence | `NOT_LOCALIZED_IN_CURRENT_METADATA` : E-LUD-04 reste `MANQUANT_LOCALISATION` ; aucune inférence depuis les candidats actifs. |
+| `SRC-PMO-13` | Attestation de provenance E-LUD-04 | Attestation de provenance par le détenteur d’autorité | [Attestation E-LUD-04](E-LUD-04-PROVENANCE-ATTESTATION-2026-10-13.md) @ `166f595` / tree EAU `90ccc78c` | Établir la chaîne de conservation attestée ; aucun usage créatif | `OWNER_PROVENANCE_ATTESTED` : l’arbre Git EAU est l’export/conservation autorisée d’E-LUD-04 ; aucune identité binaire ni autorisation créative n’est déduite. |
 
 
 ## Classes de preuve
@@ -34,6 +35,7 @@
 | `Primaires historiques référencés` | Sources fortes, mais non utilisables tant que le locator/hash manque. |
 | `Advisory / candidate` | Analyse utile sans promotion automatique. |
 | `À confirmer` | Information observée mais non réconciliée. |
+| `Attestation de provenance par le détenteur d’autorité` | Déclaration explicite du détenteur d’autorité établissant une chaîne de conservation ; distincte d’une vérification indépendante ou forensique. |
 
 
 ## Règles d’enrichissement
@@ -43,4 +45,3 @@
 2. Ne jamais importer un export privé ou un verbatim brut dans cet index.
 3. En cas de contradiction, conserver les deux sources, dater chacune, puis créer un pending item plutôt que résoudre par inférence.
 4. Une source ne devient pas canon par sa présence dans cet index.
-
