@@ -1,0 +1,3478 @@
+{
+  "scope": "385 already scoped Markdown files against the 50 previously acquired Apple plaintext files only. No cloud requests or recrawl.",
+  "source_repository": "yj000018/new-to-be-merged",
+  "source_commit": "f83a170c4f69617ac31de14050c8e2c3fb93b35e",
+  "method": "Exact case/accent-preserving sequence of word tokens for complete working core, minimum 12 words and 64 characters; titles/wikilinks/Credo navigation excluded as in the variant comparison. Candidate relation only, no author or pipeline inference.",
+  "readable_plaintext_sources": 50,
+  "unavailable_or_undecodable": [],
+  "matching_targets": 0,
+  "short_unassessable_targets": 77,
+  "files": [
+    {
+      "path": "--- LUDIVINE ---/EAU/CHAPITRES/Chapitre 01.md",
+      "fingerprint": {
+        "bytes": 1597,
+        "sha256": "0a6760a6bdebea01e71d9028114531e92daa266b4055325744b545e373866d0e"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- LUDIVINE ---/EAU/CHAPITRES/Chapitre 02.md",
+      "fingerprint": {
+        "bytes": 1597,
+        "sha256": "6a3e9ffd2d513ecfbe3730095403fa971bd9a7fbe948a17c0366de5f571b6275"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- LUDIVINE ---/EAU/CHAPITRES/Chapitre 03.md",
+      "fingerprint": {
+        "bytes": 1597,
+        "sha256": "9fc2519d11a89bc7766e7725859a6241dd8a7eeb2a44dedf2a6c585fff9bf237"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- LUDIVINE ---/EAU/CHAPITRES/Chapitre 04.md",
+      "fingerprint": {
+        "bytes": 1597,
+        "sha256": "c9b3e57341aa61c7bede620807551da6565b7691a7f1410332b57ddc613d655c"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- LUDIVINE ---/EAU/CHAPITRES/Chapitre 05.md",
+      "fingerprint": {
+        "bytes": 1597,
+        "sha256": "fcd90d8b752af9822cddb4ac7e78297a2a2e7b8ee02a7931db46dc7fa275eacf"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- LUDIVINE ---/EAU/CHAPITRES/Chapitre 06.md",
+      "fingerprint": {
+        "bytes": 1597,
+        "sha256": "ef5986f19d0390b989180dc7118cb982d6a3d9584250b1dd9f836221a558bea9"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- LUDIVINE ---/EAU/CHAPITRES/Chapitre 07.md",
+      "fingerprint": {
+        "bytes": 1597,
+        "sha256": "771241355c3e7ff0abe4d00afd57d3692ca48f728ec04b7718de4fdcbbb88751"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- LUDIVINE ---/EAU/CHAPITRES/Chapitre 08.md",
+      "fingerprint": {
+        "bytes": 1597,
+        "sha256": "74e5953bc5cbc1ddee98e9718c7dd4e21330e0b211196a467e58169c761bbd13"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- LUDIVINE ---/EAU/CHAPITRES/Chapitre 09.md",
+      "fingerprint": {
+        "bytes": 1597,
+        "sha256": "65b071256aabdbe87cb1786fe3d245cd6d7fe8e1a5767c887f1236a13ffc2f99"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- LUDIVINE ---/EAU/CHAPITRES/Chapitre 10.md",
+      "fingerprint": {
+        "bytes": 1597,
+        "sha256": "dca595dfb0f24e80cf1c23d5218b9dab56cd7094c1c7c75193bab83dd075cf92"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- LUDIVINE ---/EAU/CHAPITRES/Chapitre 11.md",
+      "fingerprint": {
+        "bytes": 1597,
+        "sha256": "9441e051d5a2f51318d9d397557c2ce6ecc610acd280d183e69fe541f0d6bafe"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- LUDIVINE ---/EAU/CHAPITRES/Chapitre 12.md",
+      "fingerprint": {
+        "bytes": 1605,
+        "sha256": "ff03cc176d25a72a74ea2640488e23e4a2e03973274adb70ff5d92561a07cc08"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- LUDIVINE ---/EAU/IDEES (EAU)/Abundance Overflows in Nature.md",
+      "fingerprint": {
+        "bytes": 860,
+        "sha256": "bcc08fe0f5d6832af0e7012cfa43d0ea027c872335b1684d214ba3490040855c"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/CHAPITRES/Chapitre 01.md",
+      "fingerprint": {
+        "bytes": 1616,
+        "sha256": "020680e8dc9cf8b5ced4cc29d69bac33c774c75a2d7c15aa3380a95a09a0473c"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/CHAPITRES/Chapitre 02.md",
+      "fingerprint": {
+        "bytes": 1616,
+        "sha256": "498e4cedcd79916e515b96fce30fadb108c512837e8d2d5448bd96b27785f06e"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/CHAPITRES/Chapitre 03.md",
+      "fingerprint": {
+        "bytes": 1616,
+        "sha256": "ecb3376008b9585bff5d76c8c6d79b4ee527e1045ce2138882ba4637ab9923a0"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/CHAPITRES/Chapitre 04.md",
+      "fingerprint": {
+        "bytes": 1616,
+        "sha256": "8bfd2d06884a7daf803d784d9cc20e82e8537faf383b04cc8736960961641b64"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/CHAPITRES/Chapitre 05.md",
+      "fingerprint": {
+        "bytes": 1616,
+        "sha256": "ef6ce63350e6b48eef5023030e949367fe703046c7c2132d35e9cf11687e1ff5"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/CHAPITRES/Chapitre 06.md",
+      "fingerprint": {
+        "bytes": 1616,
+        "sha256": "af6c6e4f40641f25bd7de3d1ed76bb4f1f2856ebd2e20099f353fcd5c3d33c31"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/CHAPITRES/Chapitre 07.md",
+      "fingerprint": {
+        "bytes": 1616,
+        "sha256": "c39e0a62c792c1969e40146a5bbcc355d5c129e099a602b0280b1e81146b174d"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/CHAPITRES/Chapitre 08.md",
+      "fingerprint": {
+        "bytes": 1616,
+        "sha256": "ade0ce54ccf3101399d2322e074dee2f51a014f7c55120fc951c394b24e5965f"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/CHAPITRES/Chapitre 09.md",
+      "fingerprint": {
+        "bytes": 1616,
+        "sha256": "b9ed2670bb95f1f10fa41ba8f9c68d016725334f5ec5dc2022ec65e43dbce937"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/CHAPITRES/Chapitre 10.md",
+      "fingerprint": {
+        "bytes": 1616,
+        "sha256": "4667a6137a787f21999b261b32a7fd3bb82e42ff289b48c6c0df66138fe79af3"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/CHAPITRES/Chapitre 11.md",
+      "fingerprint": {
+        "bytes": 1616,
+        "sha256": "00b5761bf3a97d0c6f2bb52c918e721d80d56031791900cca7a9accffa269225"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/CHAPITRES/Chapitre 12.md",
+      "fingerprint": {
+        "bytes": 1624,
+        "sha256": "173292b13fc3c25306963ee8d5a5b039c3a9ef5fa3a4eb59105b4239d6d94b62"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/💡 Arbre & Croissance.md",
+      "fingerprint": {
+        "bytes": 1636,
+        "sha256": "9bec2b8e4f9e4d96f7c01e703428abb4473208b7d0c36ad76327162935b8c91a"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/💡 Corps & Densité.md",
+      "fingerprint": {
+        "bytes": 1188,
+        "sha256": "c05df3634ab116ca4c293641aaf5d655b0cb5a01421e5072fb0360edadfc226e"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/💡 Divers.md",
+      "fingerprint": {
+        "bytes": 1045,
+        "sha256": "dd48a381a5ca686a8ff38c26e1166163b922d6cb07790e4bb225aa73d7b9b222"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/💡 Enracinement & Incarnation.md",
+      "fingerprint": {
+        "bytes": 2196,
+        "sha256": "6b985c2622a40f6fe08a968161406557e51a679e4e8c1d5e769dcaa970262851"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/💡 Transformation Cocoon.md",
+      "fingerprint": {
+        "bytes": 873,
+        "sha256": "1ddeabbefb42bd66204e97826433860f03aa37745b9106eae4ca36ffb5c7e79b"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Emptiness/Emptiness.md",
+      "fingerprint": {
+        "bytes": 818,
+        "sha256": "c4d7c7304dba0aeb092c5aff2756ec2244feb0c6d1250ff5145f9b259ce079ce"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Emptiness/Interval between thoughts.md",
+      "fingerprint": {
+        "bytes": 358,
+        "sha256": "445e17ce8fd5faae900ed376297c3fdb90c4b81f2f66512162ac2339d45db458"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Emptiness/Pot empty inside.md",
+      "fingerprint": {
+        "bytes": 408,
+        "sha256": "7fcedb16bcd5472740f47b1a799056b1c9dcb7a6178ad80fff9edbce03337933"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Emptiness/_Emptiness.md",
+      "fingerprint": {
+        "bytes": 404,
+        "sha256": "b64fb39a9a6996f51f09c905ec9ffd3236768c2a22bc0a760010226611f71edc"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Formes & non-formes.md",
+      "fingerprint": {
+        "bytes": 533,
+        "sha256": "a001d6bafb63adf04cd5fd1cbf0d475aff9f7fb8a7b5b66daf87ecb6aa32a26f"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Interdépendance Des 5 Éléments/Caresses.md",
+      "fingerprint": {
+        "bytes": 409,
+        "sha256": "8e20976362a76acade23aa016bc8c8c63b85466b19d011888ea09664b9b1caa7"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Interdépendance Des 5 Éléments/Elements rêves parfois d'être comme l'autre.md",
+      "fingerprint": {
+        "bytes": 377,
+        "sha256": "9cd12ef7841b905c9be8288ea828cd9b53dafaf5f81149e707dfeb8db5de75b1"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Interdépendance Des 5 Éléments/Formes éléments toujours définie par autres éléments.md",
+      "fingerprint": {
+        "bytes": 660,
+        "sha256": "1a66765beef64acd2d7aa5af479a494bf32437dbc96a58d04c69af18dc2148ed"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Interdépendance Des 5 Éléments/Interdépendance - Unité.md",
+      "fingerprint": {
+        "bytes": 652,
+        "sha256": "f5333ef7623a6a992203b592455aeb292d40919f9e99fe3375a708cc8ab9bd3f"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Interdépendance Des 5 Éléments/_Interdépendance des 5 éléments.md",
+      "fingerprint": {
+        "bytes": 619,
+        "sha256": "877028b88de48b8ba89f9786971fea343fa4b6338274817842ad1636abc11d72"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/MOVEMENT.md",
+      "fingerprint": {
+        "bytes": 489,
+        "sha256": "e6af81e655a7f59b9bfedf12ba4ba30cc1b6d97b1b62b3895da131f53e61d4d3"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Mix des éléments.md",
+      "fingerprint": {
+        "bytes": 337,
+        "sha256": "bb7541fae5c36bdaefec8f4c4386e21bb9197c53a2ea01a5dec1b521f366f7ca"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/No Matter (99.999% empty).md",
+      "fingerprint": {
+        "bytes": 2402,
+        "sha256": "de7599ffaa1dd79969f0cf1615a22e6ee9f6da17d93a398a748b6b8bc4814c61"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/POWER.md",
+      "fingerprint": {
+        "bytes": 365,
+        "sha256": "4893c498c6da270e5f46e02a20f61add7af9b83e54428d759b477bb8f7440af0"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Parcours Initiatique 5 ELEMENTS/5 Etapes du Deuil.md",
+      "fingerprint": {
+        "bytes": 640,
+        "sha256": "817d5022a19612cbab53c7895dc448cec4b9699a27a3ccde36d8983c22ea52bc"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Parcours Initiatique 5 ELEMENTS/AIR.md",
+      "fingerprint": {
+        "bytes": 329,
+        "sha256": "133a8083d8579a6e94222b58c4e1618e0cf0fc336984fc5ecf3272db1601709a"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Parcours Initiatique 5 ELEMENTS/EAU.md",
+      "fingerprint": {
+        "bytes": 291,
+        "sha256": "6a745ba4d7725887c4f2a2caeae51209959111a390f9920355df7526ca41aaa1"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Parcours Initiatique 5 ELEMENTS/Ether.md",
+      "fingerprint": {
+        "bytes": 305,
+        "sha256": "ee7de9a043c0cca0e18f9cd70668bd380fc3027246b1764400fb57320085aca1"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Parcours Initiatique 5 ELEMENTS/FEU.md",
+      "fingerprint": {
+        "bytes": 308,
+        "sha256": "580464ce1dd79524a877d1be89c22fab8f012b19ac67725178d9e782766bd7f6"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Parcours Initiatique 5 ELEMENTS/TERRE.md",
+      "fingerprint": {
+        "bytes": 325,
+        "sha256": "173f6070d1d5c4753c163b8477a7f9725dcedff589fa6359cc61950f4b0cd79c"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Parcours Initiatique 5 ELEMENTS/_Parcours initiatique 5 ELEMENTS.md",
+      "fingerprint": {
+        "bytes": 371,
+        "sha256": "852d18934e8fab07fbc7426aaf98ee8f7d573c1bee52ba3179825226d44a2ace"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Parcours initiatique -tabs missing-.md",
+      "fingerprint": {
+        "bytes": 824,
+        "sha256": "4045d9d4985fcd9f3bd4e418c6ff3cd15d3b4123c3cb380cd8a6fb3519f2adc4"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Progression entre éléments.md",
+      "fingerprint": {
+        "bytes": 365,
+        "sha256": "4f988dc788fcefa7470cd56e6d7348cca1b032ab5835d00d46c35bc050f3951c"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Correspondances.md",
+      "fingerprint": {
+        "bytes": 1162,
+        "sha256": "1609edebda7ee2757b6bf18f7148efc8225e57b54c3c6a1eee9e0e76b6d4fc0b"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Elements/AIr.md",
+      "fingerprint": {
+        "bytes": 7017,
+        "sha256": "8b7afc26f466119d9b647d94c0d07f95f4458a4889ceb178747b284d7a06dce7"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Elements/Earth.md",
+      "fingerprint": {
+        "bytes": 3884,
+        "sha256": "a6362e168bc9237058f890b33d69c08223ead0beae56cd7f724e3a7039bdc698"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Elements/Ether.md",
+      "fingerprint": {
+        "bytes": 2166,
+        "sha256": "35b3d20fce2bfc9cc3ee5d94c2f08f7fdaebc825c807b571c407362ec12371b4"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Elements/Fire.md",
+      "fingerprint": {
+        "bytes": 5086,
+        "sha256": "e01845003e4e505fc08f7e80e248600a2bd16d653d181200b473bd07822bb5eb"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Elements/Others/Metal.md",
+      "fingerprint": {
+        "bytes": 316,
+        "sha256": "e4e409ca7ef9b4760af0e1984cf5e98332085e7186604f02d9481e6bf1f301b2"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Elements/Others/Wood.md",
+      "fingerprint": {
+        "bytes": 314,
+        "sha256": "f3d92794a01a72870fcc0f72127f5823f99cb029a865aabd406e9dd6852c32d7"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Elements/Others/_Others.md",
+      "fingerprint": {
+        "bytes": 251,
+        "sha256": "2cf8e08175033782fce07e8269883e6d71d839b6b7c64bbf3b92cbad22476458"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Elements/Water.md",
+      "fingerprint": {
+        "bytes": 4238,
+        "sha256": "76ec64c4fb547b11b8a1211e68961cb372024089565924177ce32c032b1e662e"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Elements/_Elements.md",
+      "fingerprint": {
+        "bytes": 332,
+        "sha256": "e86741957055f8475c4c2e32ba76f3c3e1112ae16083ed39bed19fa5c1de2e89"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Traditions/Babylonia.md",
+      "fingerprint": {
+        "bytes": 341,
+        "sha256": "d23831b6c15170946c66f6cdae39e05b8ea0c0a1007e57354c06480b881fe36c"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Traditions/Buddhist.md",
+      "fingerprint": {
+        "bytes": 1104,
+        "sha256": "af8e452ba52ecf64d467d5714191406baad671daa9c953dca9b67f6e0c372a1d"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Traditions/China.md",
+      "fingerprint": {
+        "bytes": 1861,
+        "sha256": "df7aea619467dfdb611f6a183d8d271588b76602fa72ecd942143db0e6346545"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Traditions/Egypt.md",
+      "fingerprint": {
+        "bytes": 268,
+        "sha256": "4fb92ab9ab40f9ec0cd9d4e6a1136e890b04d69a4857e85c924340c6ec8c2c79"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Traditions/India.md",
+      "fingerprint": {
+        "bytes": 1894,
+        "sha256": "ebff703743f468b751157ca54fab64285850a14f61a86222e715753be4912337"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Traditions/Japan.md",
+      "fingerprint": {
+        "bytes": 639,
+        "sha256": "442409ea76a0d961c4b58076e640501abf166a509f54d98f039b52816fd8a35e"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Traditions/_Traditions.md",
+      "fingerprint": {
+        "bytes": 308,
+        "sha256": "d38441ecc1f69dd786ea04a2cfae0313b31a095e76db6e250b1ac7b3095bb4b6"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/_Research on 5 elements.md",
+      "fingerprint": {
+        "bytes": 270,
+        "sha256": "d5ff16a166e8e7f0b26c16441db4699af7df919f92b123ca3a1ab0a882715a65"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Rêves Des Elements/Reve Eau.md",
+      "fingerprint": {
+        "bytes": 751,
+        "sha256": "a4b0bb7e7271abffe408bb029a6278bb8d209833ad404f59f7e5fc8e002ea8a2"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Rêves Des Elements/Reve Ether.md",
+      "fingerprint": {
+        "bytes": 296,
+        "sha256": "3b923fce2c4fc58a7779552b5ebc2146f72f255081b7cdc5c202281258a781a7"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Rêves Des Elements/Rêve Terre.md",
+      "fingerprint": {
+        "bytes": 758,
+        "sha256": "eeb890272cf2cee9dabd9aa98b23d4e7b9de2d012247d8327674468dd8084288"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Rêves Des Elements/_Rêves des Elements.md",
+      "fingerprint": {
+        "bytes": 677,
+        "sha256": "fe4ced76693eb2746a75a5d1bc95222f683f9b74f6fbc53cd4188df809c1205e"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/TRANSFORMABILITY.md",
+      "fingerprint": {
+        "bytes": 364,
+        "sha256": "bb09830ce43e25918589be228f641fc65ca4db433d48a3c71a0db97856f8bba6"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Vie-mort - Transmutation alchémique.md",
+      "fingerprint": {
+        "bytes": 614,
+        "sha256": "ad1ce80e22571de82e34a06a32d7287363017e2363d83e16b6be2a9300722e46"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/_5 Elements.md",
+      "fingerprint": {
+        "bytes": 648,
+        "sha256": "173a7ba2007d8d09581be825ce18e81b2ccca0fc2a03a6d35c4175791725c552"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/GENERAL/Fil Rouge/Clefs de structure.md",
+      "fingerprint": {
+        "bytes": 543,
+        "sha256": "fbbeed22cfab916cbfce72134ddeda03a9b037f542194eb9f9d25fbab9f51c57"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/GENERAL/Fil Rouge/Red Line.md",
+      "fingerprint": {
+        "bytes": 672,
+        "sha256": "c9d9fc3191c9bff9e4a5796baf0b0352149af6b682df07d1b18a112c42a0b27e"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/GENERAL/Fil Rouge/_Fil Rouge.md",
+      "fingerprint": {
+        "bytes": 274,
+        "sha256": "bd5dca06449d750fd98f21f58a6a37d4a094a67c5afd112cf6d7a8626ef0b1c0"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/GENERAL/Themes Principaux/Dieu.md",
+      "fingerprint": {
+        "bytes": 2487,
+        "sha256": "fbc812d173d76712186c08f8d9a5195a2e8981ecacb761b4903728d02b8b4f01"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/GENERAL/Themes Principaux/Themes principaux.md",
+      "fingerprint": {
+        "bytes": 817,
+        "sha256": "a4fc383b1c8e123042bb821d90c0b5a8f4bd621bd6d11eb9174a3c703e11e080"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/GENERAL/Themes Principaux/_Themes principaux.md",
+      "fingerprint": {
+        "bytes": 311,
+        "sha256": "220a0d5d3ef80035d51598b427be7758c7345b1df7f44ebf0cdbe9d199d86c03"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/GENERAL/_GENERAL.md",
+      "fingerprint": {
+        "bytes": 255,
+        "sha256": "90ae725f3877e178a84063a2d82514d6835df5412450d2a3e8e4fd0f42687e3b"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/100 molécule de mon air dans un flocon.md",
+      "fingerprint": {
+        "bytes": 1201,
+        "sha256": "97f51005ad23c149226e5d31be6c3245ade14a46263cc03bd3f9f3234b2501e4"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/3 niveaux.md",
+      "fingerprint": {
+        "bytes": 1491,
+        "sha256": "e95e629802ea3ac1d0e392f1e4a3dd6e488587511bc9ba145549c992a1f4cca5"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Autoroute.md",
+      "fingerprint": {
+        "bytes": 1433,
+        "sha256": "22829e52bcd5c9c2a1c5c971cf7681173cd1a5cef6debe5de67ff2fcd658a1ac"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Bleu = la couleur la plus répandue.md",
+      "fingerprint": {
+        "bytes": 426,
+        "sha256": "9a6a369ebb41dce514a2194ef24d0a81191b601024a60863f05e0b48bea67c7f"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Divers.md",
+      "fingerprint": {
+        "bytes": 3021,
+        "sha256": "91e64ebbd35b6d19aace64a9a33741d1c91bf37a44d545092a42b8cb9e3abc7e"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Etre perdu = normal.md",
+      "fingerprint": {
+        "bytes": 1156,
+        "sha256": "e8013e0813143cd26a7fc6bb0e22c9dbd0d6ac4e7baf45bd577bda00968611e9"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Force de Vie.md",
+      "fingerprint": {
+        "bytes": 958,
+        "sha256": "5de7c0853822db3c5996a0642707e74a88721529efd9957429f3b0e75ba0a77c"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Histoire Temps.md",
+      "fingerprint": {
+        "bytes": 271,
+        "sha256": "1add890dfedd23f09b156ff69e0abcf25837fa3722e46a16d400dde99491475f"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Mexico - mer divine.md",
+      "fingerprint": {
+        "bytes": 312,
+        "sha256": "86e9faaf105d4e6d1bf31611275fefba6e14840b9d57fe04ba4a97c8f18949a6"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Qu'est-ce que je veux vraiment.md",
+      "fingerprint": {
+        "bytes": 2170,
+        "sha256": "25d992b646357f38765fe4e08b0139d5def29b76484bc6b6c10618bc7c0b3afc"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Réalité = --.md",
+      "fingerprint": {
+        "bytes": 3066,
+        "sha256": "76fe6c9e6c60ef79358955f88ea9a41165cfdc60d4a4cc64269e08b4ed617283"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Soleil-Lumière toujours présent.md",
+      "fingerprint": {
+        "bytes": 1137,
+        "sha256": "2c1e96ef1117e0dfb6604e015af17f35d3a0d6dc24ad47dd67bfeda67beae8a3"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Train - Paysage.md",
+      "fingerprint": {
+        "bytes": 736,
+        "sha256": "dfb1bd19eab6478fe8714f8ac9ec2153236511fb6be93c4b9fb4eaf1b3562ac2"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Untitled/Lights on River Consolidated.md",
+      "fingerprint": {
+        "bytes": 7285,
+        "sha256": "27c7bccbcaa6efc83fdb1f63355a14626ef3c7b0c14b58d284ee04e73a3f9d0d"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Untitled/Lights on River Handwritten.md",
+      "fingerprint": {
+        "bytes": 11741,
+        "sha256": "b9cc47791632503596de1d8664ef8047c7264ae40ffc1082745f789d6561a956"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Untitled/Lights on River Refined.md",
+      "fingerprint": {
+        "bytes": 7038,
+        "sha256": "20f72a5093af0d7d68f0b246e6a2503133ec7c4562265a4085fc9d8017bc0524"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Untitled/Lights on River Transcription.md",
+      "fingerprint": {
+        "bytes": 6191,
+        "sha256": "3c541b62dbec988424af2498d0cc1874d6d458efb57b4fce40339d3fbdba68b9"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Yeux de Dieu.md",
+      "fingerprint": {
+        "bytes": 1060,
+        "sha256": "a3ad7ae6f1a092496d1b5f07de46d174ecd6bc2da2299cf5137abb02c1d5c3ab"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/_Histoires (idées).md",
+      "fingerprint": {
+        "bytes": 670,
+        "sha256": "1cfae9e20c71d028ce19ef979d5064c2e76d944cd8ed3e67e84996a785764190"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/A. ÉVEIL - CONSCIENCE--•/Now - rien à faire.md",
+      "fingerprint": {
+        "bytes": 1134,
+        "sha256": "49c7e016b6b792844b5810649e25a02e298cb207f7abefecd3b8ac5227955dd1"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/A. ÉVEIL - CONSCIENCE--•/Qui suis-je.md",
+      "fingerprint": {
+        "bytes": 705,
+        "sha256": "74eccff585fad4bd328d8aaab4730fff57a447a057f37c799321818592699e53"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/A. ÉVEIL - CONSCIENCE--•/You can NOT not make it! (become alive - aware) --- so RELAX and ENJOY --).md",
+      "fingerprint": {
+        "bytes": 601,
+        "sha256": "a54c865078a9822b828a9be248fbb8295c570e5f3dc3e5806f4e17211df3519e"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/A. ÉVEIL - CONSCIENCE--•/_A. Éveil - Conscience--•.md",
+      "fingerprint": {
+        "bytes": 443,
+        "sha256": "f4f6ea59946188179e7ca626153d43c0def74b0f841488f0a5e1548b1051d154"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/B. ILLUSION - RÉALITÉ--•/Coupé de la réalité.md",
+      "fingerprint": {
+        "bytes": 825,
+        "sha256": "5e11aa889557897cfc8df7c7adda5168a7223539014ac3771bb88c6ddfbebe62"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/B. ILLUSION - RÉALITÉ--•/Dieu joue à cache cache.md",
+      "fingerprint": {
+        "bytes": 438,
+        "sha256": "33a77f1d96c2527bb62363e9526cbce9c913023fffd853e4efa729350552f3f6"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/B. ILLUSION - RÉALITÉ--•/God is only one thought away.md",
+      "fingerprint": {
+        "bytes": 681,
+        "sha256": "0e406d85e34e134a8da08404a24108c325111fdd0f3285b72148cb0792bd12f1"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/B. ILLUSION - RÉALITÉ--•/Vitre-Miroir- Reflets - illusion - réalité.md",
+      "fingerprint": {
+        "bytes": 523,
+        "sha256": "d54aea972859c3969861b3d4fd3bf99a7890fe84f16fff827e7e7b93c9674633"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/B. ILLUSION - RÉALITÉ--•/_B. Illusion - Réalité--•.md",
+      "fingerprint": {
+        "bytes": 423,
+        "sha256": "4b08a904bd9f59356d0cace7d21e8d1cf5f4f2f309c3b54407f0b82eeae8da07"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/C. ÊTRE - IDENTITÉ--•/Etre sois (sois-même) pour etre finalement le Sois (l'Ètre).md",
+      "fingerprint": {
+        "bytes": 463,
+        "sha256": "45fc2c8f60f105d9d76a4b5bcf0c905f0ba7efe11d8446499bfbd95cc7711880"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/C. ÊTRE - IDENTITÉ--•/Reconnaître l'ETRE de la personne.md",
+      "fingerprint": {
+        "bytes": 439,
+        "sha256": "9d568ac84cb7dc2233473e5a3dffaf5a49af7534609a31172ff36ce9395c174f"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/C. ÊTRE - IDENTITÉ--•/_C. Être - Identité--•.md",
+      "fingerprint": {
+        "bytes": 417,
+        "sha256": "1f57e3c14f63c83a2e6aec1942a92f507ffde728dfca3f3b00f75a79259fd2c9"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/D. VIE - MOUVEMENT--•/Aimer ce quôn fait, pas l'inverse.md",
+      "fingerprint": {
+        "bytes": 397,
+        "sha256": "00572b492443b22985bfba921a29c697ee6eaabbef496706d8f7ee687661a843"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/D. VIE - MOUVEMENT--•/Chat aligné avec l'univers.md",
+      "fingerprint": {
+        "bytes": 483,
+        "sha256": "d622bc4d7e2b27ecbb52ea4f47b43e966216adcba3074f25da7a9d284f209718"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/D. VIE - MOUVEMENT--•/Vie = verbe-mouvement.md",
+      "fingerprint": {
+        "bytes": 693,
+        "sha256": "4c6ddcc2bd3febcf64bd8087b2d2321368b1ccd11a681cb08c2cb406817fe50e"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/D. VIE - MOUVEMENT--•/_D. Vie - Mouvement--•.md",
+      "fingerprint": {
+        "bytes": 427,
+        "sha256": "e890ede065ce439da6bf6520033b93de415942cc0838edfd3d52e3bcbb0c65b5"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/E. UNITÉ - AMOUR--•/We are all one.md",
+      "fingerprint": {
+        "bytes": 521,
+        "sha256": "34104e54d8457452bf3ae35b24f6f717f46ec58bd527ab09d9d6134d5d89675c"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/E. UNITÉ - AMOUR--•/_E. Unité - Amour--•.md",
+      "fingerprint": {
+        "bytes": 350,
+        "sha256": "9733a936cd3eaf9289f0dbf863dde0ba4d19fad441230300fa6cada69da2d6d7"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/F. SPIRITUALITÉ - RELIGION--•/Force vs Power.md",
+      "fingerprint": {
+        "bytes": 1934,
+        "sha256": "aa337dc0d7cc767676c0ac2bdac332559023ca220afe29ebfb43ee93f58f79c7"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/F. SPIRITUALITÉ - RELIGION--•/God is powerless.md",
+      "fingerprint": {
+        "bytes": 517,
+        "sha256": "68fa60dfd6053c6b47b3bd2a3a9f2ded441bab7f506c6ff6f4b42d963175aad5"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/F. SPIRITUALITÉ - RELIGION--•/Religions = couvrent divers stades de croissance de l'humain.md",
+      "fingerprint": {
+        "bytes": 694,
+        "sha256": "c66b11ecf8e8aa9ae45788adfb1e4dad46ed9451db9322642d407030d6641cea"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/F. SPIRITUALITÉ - RELIGION--•/Seule Vraie Lecon.md",
+      "fingerprint": {
+        "bytes": 382,
+        "sha256": "ea527edba223d76581481f68ed09820bfb297afd8618c0ecf3300247060ccb97"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/F. SPIRITUALITÉ - RELIGION--•/_F. Spiritualité - Religion--•.md",
+      "fingerprint": {
+        "bytes": 415,
+        "sha256": "795b9fac60d32ae564ed099ce6c2b52a485826e77ec30812c8250ec9e0854caa"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/G. PRATIQUE - RAPPEL--•/ABC de la Vie & Prière.md",
+      "fingerprint": {
+        "bytes": 1006,
+        "sha256": "b34bc6e75d433da9549d1339e55e3e3f69c2250fa45ed749e482613421bf5888"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/G. PRATIQUE - RAPPEL--•/MOTO --- STOP… BREATH… SMILE/Stop judging - ne fait rien.md",
+      "fingerprint": {
+        "bytes": 517,
+        "sha256": "047bfdf97ec8e52e38790adbb61b9becb734baefb6a45c1265e5be3b5688ade3"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/G. PRATIQUE - RAPPEL--•/MOTO --- STOP… BREATH… SMILE/_Moto --- Stop… Breath… Smile.md",
+      "fingerprint": {
+        "bytes": 499,
+        "sha256": "096531d364f6f2b63f858fd93fd5f38509c0c76a437c2d898c8dd4e70d5060ce"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/G. PRATIQUE - RAPPEL--•/_G. Pratique - Rappel--•.md",
+      "fingerprint": {
+        "bytes": 338,
+        "sha256": "8954ef3f58b7973008cc76be99fa463328a256555127f5cdafffa40368aba7ff"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/H. RÉFÉRENCES - MÉTAPHORES--•/Apprentissage 100eme singe.md",
+      "fingerprint": {
+        "bytes": 424,
+        "sha256": "f2c7cda2e394475830cfdcca18280dfb0e6a97be9c8b2e2b370e1b06dee5c78e"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/H. RÉFÉRENCES - MÉTAPHORES--•/Turning HAT inside out.md",
+      "fingerprint": {
+        "bytes": 305,
+        "sha256": "d944c7f8eb0b1716980faf40f1bbff3c6e8f685e31b9c1938a7b6fc04efa4a81"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/H. RÉFÉRENCES - MÉTAPHORES--•/_H. Références - Métaphores--•.md",
+      "fingerprint": {
+        "bytes": 352,
+        "sha256": "5f4b0f8aafe92965d7b8c716ae1fe7fc2eea8e745b862abb27791b2a2ce415e7"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/Vision profonde.md",
+      "fingerprint": {
+        "bytes": 270,
+        "sha256": "5983173ee84e112b2e78fa8d76125e5424ebe0c2cfe2f8a1bb41633203812ef2"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/_Idees Generales.md",
+      "fingerprint": {
+        "bytes": 561,
+        "sha256": "65c1dc1fc2be9dc6becba286efd3190ab6fe945e13322d173628c753be3b7c71"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Destinée.md",
+      "fingerprint": {
+        "bytes": 1439,
+        "sha256": "bbf2c517d9f84fc27d0753aff99010a43352cbee18d6a39706c14666b16d8335"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Dieu de nos cellules.md",
+      "fingerprint": {
+        "bytes": 1592,
+        "sha256": "9a4346519b8da7ddbdb7bf9d899cbb3c4a9410ce84f2b0ae0bca2eccd61ac850"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Summary.md",
+      "fingerprint": {
+        "bytes": 16577,
+        "sha256": "3704e69543479e816fed56da6dd91d259b93e3384090dff4b554576c5a9f06c4"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/5 Elements.md",
+      "fingerprint": {
+        "bytes": 978,
+        "sha256": "1f78508a595c3c110ec2f951c6c9c1d813ff550a32070f9307108cbabcc24dd1"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Abandonnes-toi/Sois humble.md",
+      "fingerprint": {
+        "bytes": 1092,
+        "sha256": "1f97eb7e1d545937e1fa589d00f48c6d5a0967b0200817529b7ed341b537ae80"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Abandonnes-toi/_Abandonnes-toi.md",
+      "fingerprint": {
+        "bytes": 491,
+        "sha256": "827b81f638f0a3bbd6959e09eb39b27f928a68bc6e67b87dcb590bdc4ccb5119"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Agi comme si tu étais déjà pleinement conscient, d.md",
+      "fingerprint": {
+        "bytes": 613,
+        "sha256": "505a040378539dc9c469b708ead73550ddc2c95a50b6ee722f8b219ef25b4008"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Agit toujours depuis cet espace de quiétude à l’in.md",
+      "fingerprint": {
+        "bytes": 1147,
+        "sha256": "5841b9be1e839c34f642c398c0d3d67b3248cd656d4b7083e0d3ec86803315c4"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Aies du plaisir, de la Joie, amuses-toi, humour.md",
+      "fingerprint": {
+        "bytes": 333,
+        "sha256": "49c5fbb8d9aa4e23064c1621cb959ece0b015ee79196fd7fe5d36ee6a13699de"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Aime tous, la vie, les autres, toi-même.md",
+      "fingerprint": {
+        "bytes": 348,
+        "sha256": "f6fc05cb2f59d5d90a1e675ddcc203db1543dcc34542fd845d04d02657edecda"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Apprend à écouter des autres cerveaux - le coeur e.md",
+      "fingerprint": {
+        "bytes": 1151,
+        "sha256": "3bfe56ffae1a959533c4ac644ff8b55b0a10e5a4bc66302c2b542f60bd9193ec"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Ce qui est au-dessus et comme ce qui est en dessou.md",
+      "fingerprint": {
+        "bytes": 1282,
+        "sha256": "05e935186b3124b3c111ce13a356e03767ee3ed374354f63fecac7e9cefde974"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Ce qui t’arrive ce sont des choix, c’est parfait p.md",
+      "fingerprint": {
+        "bytes": 567,
+        "sha256": "1dea4fb8ca94c33e956c6a378289011af7cdbbc7fa07026cecc769c782937714"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Comporte-toi toujours comme si tu l’avais déjà, co.md",
+      "fingerprint": {
+        "bytes": 1154,
+        "sha256": "aa9e3c545cf28d3add756c96342d2b2872d040673f0d0d3e6b57b50c3ac01d73"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/C’est seulement un jeu, une pièce de théâtre. Rien.md",
+      "fingerprint": {
+        "bytes": 1356,
+        "sha256": "0aadf9224a3eb63305ae36dd2ba8c43629759619aff2ecc0f97140cce7b0ab47"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Dieu est Amour. L’ Amour est dieu.md",
+      "fingerprint": {
+        "bytes": 875,
+        "sha256": "a0f0c7e618000b3c4dc5160d0523c20777a2b2640332b2bc2ffd1532d33a27b9"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Dieu est amour et conscience pur, exprimée au trav.md",
+      "fingerprint": {
+        "bytes": 1221,
+        "sha256": "404e0a2d892cfead648a49d2b2b605a7e80dd93aef16ab3cff32cd7f8aa0caed"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Dieu est tout ce qu’il n’a jamais été est et sera.md",
+      "fingerprint": {
+        "bytes": 405,
+        "sha256": "6280b734f0502b8760274e1a1b28c13ef892037b6616193c3343ef4a02836cbb"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Dieu n’est pas en dehors de cette ombre dans un pa.md",
+      "fingerprint": {
+        "bytes": 1628,
+        "sha256": "1408584d562560a1f46fe5366223b76bc6a16fd762fc383f878d724322b2a8b6"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Dieu s’auto-expérimente lui-même, il entre en rela.md",
+      "fingerprint": {
+        "bytes": 758,
+        "sha256": "077c5103dd24077e35c78f4e1934594a37df8f3d7b6e8ceb9a2a725a0bd4e5cf"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Dieu, la joie n’est jamais loin. Permis lui simple.md",
+      "fingerprint": {
+        "bytes": 445,
+        "sha256": "d209af3e841721f5debcb9a6cb470f50d3380cc7eef567bd963bc15754fd35bb"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Dieu, la vie est toujours en train de te de suppor.md",
+      "fingerprint": {
+        "bytes": 1145,
+        "sha256": "d490c424f8a4a87c56244e4b43d1ef564c91837bbaafa135d06c24f04bbca18c"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Dieu, l’amour est toujours présent. C’est tout ce .md",
+      "fingerprint": {
+        "bytes": 998,
+        "sha256": "560093d7c666feff1fdfb864106b07b34f8676b03aa5a59e05fe1be0bd861e67"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Donne en retour et partage ta lumière, la lumière.md",
+      "fingerprint": {
+        "bytes": 1196,
+        "sha256": "2f388db06513a3234cf3c6d8c4834a7f4d46c087f02101ac26e7bff2e840ad03"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Enseignement - Apprentissage.md",
+      "fingerprint": {
+        "bytes": 437,
+        "sha256": "72a64d7ebdb026363063a087ab98fc63ed6751bdfd6d0ddffa80b3ad2613bbb1"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Et confiance en la vie et abandonne-toi à elle.md",
+      "fingerprint": {
+        "bytes": 386,
+        "sha256": "9a7df4eb2fd2e86bb46fe8b33be5d04695dd9b50d01d8c06f97e0c9e141c7646"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Faire - Laisser Faire/Fait de ton mieux, l’univers fera le reste. Do yo.md",
+      "fingerprint": {
+        "bytes": 922,
+        "sha256": "f6dc5eafcb067659747e3e562d049434ce41e663a5ef2946f9c14ee0650aeab4"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Faire - Laisser Faire/Il n’y a pas de plan, pas d’objectifs, pas de plac.md",
+      "fingerprint": {
+        "bytes": 1096,
+        "sha256": "b6d2ebd8459d584bcb0635d7479dddd14558dc2c319b4d8536a067312bf98a1b"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Faire - Laisser Faire/Il n’y a rien que tu puisses faire. Il n’y a rien .md",
+      "fingerprint": {
+        "bytes": 1251,
+        "sha256": "6fd0bb47bb273ffc0c9e29aa5c9a27d9d9b07c5aa3731305e197ae2cab73784c"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Faire - Laisser Faire/Il n’y a rien à faire soit simplement et laisse le.md",
+      "fingerprint": {
+        "bytes": 1162,
+        "sha256": "9eec5053709395f052f6172da68e393c6427c7b54b99fbb8aac32d5f85ac3bfd"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Faire - Laisser Faire/Il n’y a rien à faire, mais ça ne veut pas dire qu.md",
+      "fingerprint": {
+        "bytes": 1119,
+        "sha256": "ef06d0eb23765f956f8dd198a0d8afd2567303a95954d2a055789c542ad228ce"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Faire - Laisser Faire/Il n’y a rien à faire. Laisse faire à travers toi.md",
+      "fingerprint": {
+        "bytes": 1259,
+        "sha256": "fd26ee325ea928cb0e52aa2c800708a7a3b20d136c6ab8ec2b338b845416a692"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Faire - Laisser Faire/Rien à faire.md",
+      "fingerprint": {
+        "bytes": 1357,
+        "sha256": "888e1e5df05dab16db44fb88887cf3cbac287cad9688b9400aac413c885eec5e"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Faire - Laisser Faire/Tu vas y arriver, nécessairement, assurément. Aucu.md",
+      "fingerprint": {
+        "bytes": 1175,
+        "sha256": "d6d1701aeb77fc6219bfad3a8e983b5ebb70747f97f5448b56ef20e5e24807e3"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Faire - Laisser Faire/Voler plus vite, travailler plus dur, faire plus, .md",
+      "fingerprint": {
+        "bytes": 1412,
+        "sha256": "950b86eaf646bbaddaf7ea76a401ad888e17097b44c813fb17e3ec8bf8ab9c7a"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Faire - Laisser Faire/You can NOT not make it!.md",
+      "fingerprint": {
+        "bytes": 307,
+        "sha256": "8034a0b0b623efda98ac91792c97506768dbd08fe6c85f2287dd6cc5b1ae487c"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Faire - Laisser Faire/_Faire - Laisser Faire.md",
+      "fingerprint": {
+        "bytes": 799,
+        "sha256": "f74fc515fc68f742d7f7797c677061032c6e3024995e9d823404987b0b461c8d"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Focalise-toi sur le divin, sur le plus haut et le .md",
+      "fingerprint": {
+        "bytes": 1159,
+        "sha256": "358b1e52429217fb6e51d4393a21513df44d5536d292c1dd9f10926a3708cd82"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Focalise-toi sur le vaste, sur l’éternel, le divin.md",
+      "fingerprint": {
+        "bytes": 1283,
+        "sha256": "0dc42df7aed655ac1b8ae1bc4a94084f9dbf25d2f4399d5db03f3a2608665ba5"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Force vs. Power.md",
+      "fingerprint": {
+        "bytes": 984,
+        "sha256": "3bd5dd19f073ba88da2f8c884ea834686b470b36b667110e9579d7b17607a0df"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Harmonise les vibrations de tes corps, pour les sy.md",
+      "fingerprint": {
+        "bytes": 1067,
+        "sha256": "0df93eba5e1e22290fa7e4372bd171a08940b4ece2aed1cf11c04e2026817b51"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Heureux & Sage = inter-reliés.md",
+      "fingerprint": {
+        "bytes": 1323,
+        "sha256": "d53b0828ca043d7310546ea00e8397e419a2587f3b70650f5e78bd245138c244"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Honore la vie dans toutes ses formes - énergie, se.md",
+      "fingerprint": {
+        "bytes": 1096,
+        "sha256": "48300dc41a14e8f2d5e8836caffd005672bec1310c390931e678f4466bb7da55"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Il N’y A Pas De Temps. Le Passé Et Le Future N’exi/Le futur n’arrivera jamais - il est une projection.md",
+      "fingerprint": {
+        "bytes": 1076,
+        "sha256": "1ab34e591ec4f30ef8002a7a0cac8dfea248f1d3d2279c537c71a012cbfa446c"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Il N’y A Pas De Temps. Le Passé Et Le Future N’exi/Le passé n’existe plus, n’a jamais existé. Tu n’es.md",
+      "fingerprint": {
+        "bytes": 866,
+        "sha256": "8a8672515008a16966cfdfaa761e66ab87b0ebf9353067becaaca80b6e510b65"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Il N’y A Pas De Temps. Le Passé Et Le Future N’exi/_Il n’y a pas de temps. Le passé et le future n’exi.md",
+      "fingerprint": {
+        "bytes": 835,
+        "sha256": "f3cc016648adaf77aec0d9993a05b688ab2dc6504597ded1f8f76d54a2d215d8"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Il n’y a pas de fin à l’expérience de l’amour, à l.md",
+      "fingerprint": {
+        "bytes": 1185,
+        "sha256": "a1657041ee023743c1f0e9f2289160909bfc0dacdcc2491aca26215bdb626390"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Il n’y a pas de pêcher de punition - le péché orig.md",
+      "fingerprint": {
+        "bytes": 1260,
+        "sha256": "420bf6c655d9272dbca689d55c4e2fecd91406b99d23612a2f948be1a2074c75"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Il n’y a que l’amour. L’expérience de l’amour et l.md",
+      "fingerprint": {
+        "bytes": 1130,
+        "sha256": "58c57f852c89d25fa8134936df0e92affcd985cb0a218f29e5dfa3ce3db0e198"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Il n’y a qu’une question au moment de la mort - « .md",
+      "fingerprint": {
+        "bytes": 1100,
+        "sha256": "b3d493b41d25d4bea248eb7f284de0be6ea6990d59b4665aeec7c39959d178fc"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Il n’y a rien d’autre que CELA, TAT, Dieu, l’Amour.md",
+      "fingerprint": {
+        "bytes": 1266,
+        "sha256": "427a735fd23460f2524625a84e81bf9556860d54d429e07afa6fa8dd231b900f"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Il n’y a rien d’autre que ce qui est. Il y a tant .md",
+      "fingerprint": {
+        "bytes": 1264,
+        "sha256": "076a378a9dfe4a5215ca39a7b69194d80c2f61c816eef51b9bbaa98e7417ee43"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/La lumière et l’énergie de la vie traverse ton cor.md",
+      "fingerprint": {
+        "bytes": 1472,
+        "sha256": "65954335241212bf75097499e7c0b33144e2bef1ca9d7f4e02031c5e9c627bfd"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/La mort n’existe pas. C’est l’opposé de la naissa.md",
+      "fingerprint": {
+        "bytes": 1197,
+        "sha256": "13a8646787641c05465bc0944ad3e226f4515c70217d240d7916b4556e914b0f"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/La seule véritable différence entre toi et moi, c’.md",
+      "fingerprint": {
+        "bytes": 1053,
+        "sha256": "c96970303b54d077d2af99678e4c31f54f5aeb6e5a412dc167f6325c833340b1"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Le plus profond tu explore, embrasse, accueil ton .md",
+      "fingerprint": {
+        "bytes": 1210,
+        "sha256": "8af2538bc75ba8c0b4f858e424fd35b33171699b6f2abc0e29c6dc2ac73880ac"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Le plus vide est disponible tu es (Petit soi), le .md",
+      "fingerprint": {
+        "bytes": 1251,
+        "sha256": "8a59c31ce46d5ff91f76c34c8df9c40c7830ffacc4248e953e4961152f84a736"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Le présent se trouve à l’intersection des forces o.md",
+      "fingerprint": {
+        "bytes": 1080,
+        "sha256": "258742323acb3ebfd7407e320eb1580bd8d4f6cd75cee51ea7fb932478de9443"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Le travail émotionnel est similaire au travail éne.md",
+      "fingerprint": {
+        "bytes": 1173,
+        "sha256": "26e248f38861df13597348240a71a8b0629a1b7979c112aedfc95ae2262c9678"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Le voyage - apprendra à l’ego à se rendre à ce qu’.md",
+      "fingerprint": {
+        "bytes": 1053,
+        "sha256": "38994c2cea2a3c93d137c2b76db7618cebe6b1dcd8666cac6493691235cf28a7"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Le voyage - nettoyer son karma - mettre la conscie.md",
+      "fingerprint": {
+        "bytes": 1225,
+        "sha256": "e58a4df43ad8e967f11c96b2ba53f5cb30719659c913de2584fb56a3d024aa48"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Les désirs viennent de l’ego - tu ne seras jamais .md",
+      "fingerprint": {
+        "bytes": 1381,
+        "sha256": "139d27e9ade8526a7f123e92c5d1d841abb57435ae21238674ae140784b8f385"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Liberes toi de ton karma, des schémas répétitifs q.md",
+      "fingerprint": {
+        "bytes": 1860,
+        "sha256": "5d1e3962a7fb5d754d57ca4c2aeea229acae49a219e82e2dc935bb2ca77a3a9b"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/L’esprit créé Maya. L’éveil et simplement voir à t.md",
+      "fingerprint": {
+        "bytes": 1169,
+        "sha256": "512d9c6b7fe7a36955bd82b5713acb3718262f938391bfb036906e1aaf77ecf0"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/L’esprit, les pensées et les émotions sont en fait.md",
+      "fingerprint": {
+        "bytes": 557,
+        "sha256": "e585778e9b40ccd1f2f46bd1da35003f5e2ed8e826d72e6adf56cc794fe8280e"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/L’univers est parfait tel qu’il est rien n’a besoi.md",
+      "fingerprint": {
+        "bytes": 936,
+        "sha256": "d898086a8353d195e06cd849e9b2549683e0cef110ec0e5b3d961dd09a898f34"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/L’univers est un grand son OM qui vibre, avec une .md",
+      "fingerprint": {
+        "bytes": 1392,
+        "sha256": "091bd5a1517cf4ea5758d05469ff1a1fd559ba318e4fd3a5952507c5377734eb"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/L’âme n’a pas peur de mourir elle sait qu’elle est.md",
+      "fingerprint": {
+        "bytes": 972,
+        "sha256": "4b349c4e01dbddece682b0f32e3293cd5c3c62b1f9b5b0e371d15f273492b19e"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Many dimensions.md",
+      "fingerprint": {
+        "bytes": 285,
+        "sha256": "c2b9fdad6946a3c35a81df4de86bb09804dd7a1ad8b40a376d77083b64c75dd4"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/N'ai Pas Peur/_N'ai pas peur.md",
+      "fingerprint": {
+        "bytes": 506,
+        "sha256": "2be014049db3f2dbfe92e15e9fa7cbcb862bc0d188481ec6452953e911a83954"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Nous n’existons seulement que parce que-à cause et.md",
+      "fingerprint": {
+        "bytes": 1462,
+        "sha256": "cf5e495cb0c5e079657a591549f3a498111e52bf5a72cb78b5a051c73cbad127"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Nous somme sles mailles du “Pull de Dieu”. Indispe.md",
+      "fingerprint": {
+        "bytes": 1159,
+        "sha256": "38bb34a7f72bb5165ff6b0a140fdc1a746fc99d035f906076746e49ceacb4a5e"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Nous sommes tous un, nous sommes l’amour. La sépar.md",
+      "fingerprint": {
+        "bytes": 1053,
+        "sha256": "e10b1a4cdc14093b942efa19009ebd72c19fc0811334483781f1d9efbce5d3b6"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Partages ton Amour.md",
+      "fingerprint": {
+        "bytes": 1104,
+        "sha256": "955c9ff0662faeaa4b517ba06dff018f00b7781eb2784d5e3cad507586444fb0"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Pas d'opposé à la Vie.md",
+      "fingerprint": {
+        "bytes": 846,
+        "sha256": "0e0e058cf3b99ef30a314fb7555861e645750a4732b2901c8e1509c1f5b3afe1"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Pas les hommes qui essayent de devenir Dieu. Opposite- Gods trying to express & .md",
+      "fingerprint": {
+        "bytes": 499,
+        "sha256": "ac951edfd86e50497561df5324361a08be786c8cbed19ec342ad6463e28391bb"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Purifier des canaux d’énergie, ton corps, tes émot.md",
+      "fingerprint": {
+        "bytes": 1415,
+        "sha256": "d078643b3f7dfc3fc6651923308839af9789a9cd419c07e5536ef139789be0f9"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Que ton ego s’abandonne à ton à - quand ton égo to.md",
+      "fingerprint": {
+        "bytes": 1111,
+        "sha256": "386aadc18ece12e94127850e9d6925e75fa605f61ddcaf01fee25bf803e7774c"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Respecte La Nature, Les Autres/_Respecte la Nature, les autres.md",
+      "fingerprint": {
+        "bytes": 310,
+        "sha256": "f7c28803e5856c5ce739cd11de48a53d3c45e75f9283823d49b9d665b7795027"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Reverse Everything Big Flip.md",
+      "fingerprint": {
+        "bytes": 4414,
+        "sha256": "1535a59c1c48c6ed900abc06268feeee39d1144dded51ce622d9802b5846dbe1"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Reverse Everything Consciousness Floats.md",
+      "fingerprint": {
+        "bytes": 4462,
+        "sha256": "2ab03050638b47a3b414824d3fc78d56af4b80c43be07542f48505c260e95d46"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Rien de mal ne peut arriver, jamais. N’ai pas peur.md",
+      "fingerprint": {
+        "bytes": 525,
+        "sha256": "f3bb0584ad95048bedebf3c4fd9f8996455c2762cf682c61cd4fe5820d693da8"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Rien ne se perd, tout se transforme. L amort n’exi.md",
+      "fingerprint": {
+        "bytes": 1129,
+        "sha256": "773750de580161d9e451ee05b3a84ca3bed997c035af551f66932e31ea1b4b54"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Si tu ne change pas le monde, alors qui - Si tu ne.md",
+      "fingerprint": {
+        "bytes": 457,
+        "sha256": "8589871ba3bc4a11ca1c1147eeebd39f96c2aafe432099ecbe1a5f37caa9c605"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Sois Libre/Cherches ce qui comptes vraiment.md",
+      "fingerprint": {
+        "bytes": 293,
+        "sha256": "1882aa42be0f9bbe051bb446f6903a08ccbc062a20fe5d1d64b539c9f0a0f7cf"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Sois Libre/Créé ta vie.md",
+      "fingerprint": {
+        "bytes": 857,
+        "sha256": "28eb31c2e9e27a2194b2735a12dc5425e47d7e06d296ae6714a9ca80afd266b3"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Sois Libre/Sois Vraie/Exprimes-toi, réalises qui tu Es.md",
+      "fingerprint": {
+        "bytes": 337,
+        "sha256": "1d6128c341156b6cafbc569f33492861ac19eeb895897cfe7993e5a88c7093fd"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Sois Libre/Sois Vraie/_Sois Vraie.md",
+      "fingerprint": {
+        "bytes": 326,
+        "sha256": "31b7738b6fb5f193777ed9feb0e842143942498ea65f11e8fedcf7d73ec84deb"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Sois Libre/_Sois libre.md",
+      "fingerprint": {
+        "bytes": 661,
+        "sha256": "055d6a693e78144ca2fdd959aeae1ddb389c2d2c81594d2043ba3263c275686e"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Soit doux avec toi-même.md",
+      "fingerprint": {
+        "bytes": 862,
+        "sha256": "f057aeb485e59e7d543b173f0323f5a1827b8a11e06592af68bc6bc1991e82c8"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Soit humble. L’ego est fier. Soit simple et direct.md",
+      "fingerprint": {
+        "bytes": 1039,
+        "sha256": "a47bb90f750581def769b72341edb7f295381d9ca8f9d3dc97b89a6a8c7d121f"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/There is no “me”.md",
+      "fingerprint": {
+        "bytes": 920,
+        "sha256": "f199e02ab042f86c5ce6f88120cecbbd500bd48a69f2ed0dc6606d28fc5ecd12"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Ton ego - l’esprit plus les émotions plus le corps.md",
+      "fingerprint": {
+        "bytes": 1234,
+        "sha256": "04bf896e23f9826ef50f7f28e59d86221026b8a1b45fe88f7791af3b698c7592"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Ton seul péché, le péché originel, et de te couper.md",
+      "fingerprint": {
+        "bytes": 455,
+        "sha256": "6d5ace990443a0f8e112da8b9a3610ca4267adef0d39d19ed4e133b934253c50"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tout est Illusion - Maya - le ciel et la mer ne so.md",
+      "fingerprint": {
+        "bytes": 1675,
+        "sha256": "40d1a929b7571171eedaecc572c5817dbb443cda1975bc0f4cdb4e264920e133"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tout est dans tout... Et inverserez vice versa.md",
+      "fingerprint": {
+        "bytes": 384,
+        "sha256": "e7f647e72102e2b6b3c5203c64ac4a42688aec8df3fa180973081cec672b0d0c"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Toute forme est appelé à disparaître.md",
+      "fingerprint": {
+        "bytes": 907,
+        "sha256": "229a665a53e4cf92f0a4ccd6e9f7954276d62621202c32688668793ace2fcd63"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Toutes les parties de toi-même doivent être reconn.md",
+      "fingerprint": {
+        "bytes": 1289,
+        "sha256": "2a9eeabb81685b7ef8d2089c9e39e3f0dd59f9ed432cffbc4838b91e8f80ce9f"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu Es Complet Tel Que Tu Es. Tu Es Suffisant Tel Q/Tu es parfait tel que tu, tu es déjà celui que tu .md",
+      "fingerprint": {
+        "bytes": 563,
+        "sha256": "f1577c6c2eeb4ca6808b4c650fc397fdb06435f5842cb4c472ca35bd83cce812"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu Es Complet Tel Que Tu Es. Tu Es Suffisant Tel Q/_Tu es complet tel que tu es. Tu es suffisant tel q.md",
+      "fingerprint": {
+        "bytes": 512,
+        "sha256": "f92e7f805d254750632d39fe41ed1a64203cab77c45cf82513c558225d661124"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu as une part d’ombre qui fait parti de ton écho.md",
+      "fingerprint": {
+        "bytes": 1294,
+        "sha256": "079f5d668bf3b666dd0f296578ec9d7680ebe9bb4accc6d169a9178092eec509"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu crées ta propre réalité - qui est très différen.md",
+      "fingerprint": {
+        "bytes": 449,
+        "sha256": "2a81ef7d84b4c343dd68f99cdb25bd1db198b9fde1bc78f9afe6e75982394c91"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu crées un ensemble d’expériences absolument parf.md",
+      "fingerprint": {
+        "bytes": 1258,
+        "sha256": "850c9870137e22abc711a41bdf82418bb960b93b8c8466a702ee011003d82839"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu es en voyage pour te rappeler qui tu es vraime.md",
+      "fingerprint": {
+        "bytes": 1220,
+        "sha256": "571bb5f1829fc87db8e5bc928defe060614df8bfc1a16ed2b59b911def202fd0"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu es essentiel à Dieu, essentiel à l’ensemble de .md",
+      "fingerprint": {
+        "bytes": 946,
+        "sha256": "d5181bfdde0cefe66c9b5d5a1d11103a29d477edf17cf33ed128469cf2c8e6eb"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu es infniment plus que ce que tu crois être.md",
+      "fingerprint": {
+        "bytes": 950,
+        "sha256": "9919ad1b68301cdd26155b2cbaf2dfbaec94d944c2e81ba5af70919e1b3f7fda"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu es parti de Dieu, une partie du tout.md",
+      "fingerprint": {
+        "bytes": 344,
+        "sha256": "074912c07807db01d24a3fd9771fea5278c64e54d7b1a5baa4ff336117576c56"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu ne peux expérimenter l’univers, le réel, le div.md",
+      "fingerprint": {
+        "bytes": 1245,
+        "sha256": "151bfa8673d188ab8451f43abbb8cb56bc0152b5c1d8fbe3992afccbdf008e5f"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu ne peux pas te libérer du réel se par toi-même.md",
+      "fingerprint": {
+        "bytes": 1389,
+        "sha256": "eb8ef30c327026099979034b0ff425203c352ddd1ca8a7124a63290c02c7e0c1"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu ne peux pas « ne pas y arriver » (à t’éveiller).md",
+      "fingerprint": {
+        "bytes": 1090,
+        "sha256": "4a12ddce53a89de9ad97758b5101880e194c12951de4ca18c4f6b27af04f0922"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu n’as pas à sauver les autres ou à sauver le mon.md",
+      "fingerprint": {
+        "bytes": 1299,
+        "sha256": "e049070eaef20164de3cc017ac88cb120800424beac5c116a1d24f7c161f0c50"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu n’es pas celui ou celle que croit être... Tu es.md",
+      "fingerprint": {
+        "bytes": 435,
+        "sha256": "d10c55fe6baff502a6d43cb3af0bd05c5bcc4fe3bf77ac368536ff2b0007a795"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu n’es pas seul - tellement d’ange, de guides, d’.md",
+      "fingerprint": {
+        "bytes": 717,
+        "sha256": "2a96f1136c6757c2548c7b59f1a49e2dedac4929ddedd2df8fe173b16163f352"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu n’est pas ton corps, mais c’est dans le corps q.md",
+      "fingerprint": {
+        "bytes": 1009,
+        "sha256": "7f94f01f1daf063f4a0471fa837bc8e306eb5e252e7887d1101e6ce2dc0b8850"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu n’est pas ton mental, tes pensées, cette voix d.md",
+      "fingerprint": {
+        "bytes": 1376,
+        "sha256": "f05c8dde8e5d6e104c8696527e3fc9ed092a2282beea8a9ca7ccc407e353001a"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu oublies la source dans le but de revenir vers e.md",
+      "fingerprint": {
+        "bytes": 1219,
+        "sha256": "7df03e4408b998c7a457e6a54ed7fb62c304338cf4650d9fce355e17815a2c43"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu peux toujours, en tout temps, aimer, expériment.md",
+      "fingerprint": {
+        "bytes": 961,
+        "sha256": "dffe758576e00510c300ebbd6b469ed25df4dbfc77a3a20fc6db45e6a98f52c4"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tué Dieu qui s’expérience lui-même au travers de l.md",
+      "fingerprint": {
+        "bytes": 435,
+        "sha256": "750d10028151d85907b81c7b4e242a3493f2f4aeebd0a79c55201da967336286"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Victime -- -disciple.md",
+      "fingerprint": {
+        "bytes": 892,
+        "sha256": "0f7a132ae05641a1ef26ee974736719e0001d8277be5e7eff67a6fc5ec6b6e62"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/_Credo Y.md",
+      "fingerprint": {
+        "bytes": 6060,
+        "sha256": "ffdda3baa1c84bab8944d12c88e34c9ae9d0dbe999489752998eda47f0b28c21"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/2 Emotions - Forces Only.md",
+      "fingerprint": {
+        "bytes": 288,
+        "sha256": "e0e0c679d7df5a0df6e17a991e531cedc648500f52fdfa86141cb381a9fd623d"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Ame.md",
+      "fingerprint": {
+        "bytes": 731,
+        "sha256": "433499b53db879b0aa5910444ee932d59d7e7ba2860a8a8c245408252c2f721b"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Amour.md",
+      "fingerprint": {
+        "bytes": 373,
+        "sha256": "8c0366e5b75526f437887858d5eb1c385624f38d28a54fd85eeef483c0c6395d"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/But - Pourquoi.md",
+      "fingerprint": {
+        "bytes": 825,
+        "sha256": "2e04141b819f65343deceffdb156fec7d5e579dadfafdfa7bd3673a541207a80"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Création du monde = à partir du Son.md",
+      "fingerprint": {
+        "bytes": 522,
+        "sha256": "7ed6d8cf90026e8d64c391fda8572dc40bb2181f321a43fd5305eccf75726c9b"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Diamond Of Transformation.md",
+      "fingerprint": {
+        "bytes": 349,
+        "sha256": "8f760d10947bab5ba2f136aec759ef5098ccfbd627536fa660552ce1656d8e25"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Ecoute les silences entre les mots.md",
+      "fingerprint": {
+        "bytes": 605,
+        "sha256": "1a907b91f8b3cc3ab52b6aae838c8c3724b3d398096af94e7aed5dc8c81ac312"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Energy Bodies.md",
+      "fingerprint": {
+        "bytes": 670,
+        "sha256": "29ec4626554ecbc09ed71acee69b8b33f933ebb58ed1df76aac90509974e0a81"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Karma - Lessons.md",
+      "fingerprint": {
+        "bytes": 370,
+        "sha256": "03ce184fb740638ca14606d31f7698bd30c584abb56be2b15636dd29ff40f02c"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Life & Death.md",
+      "fingerprint": {
+        "bytes": 476,
+        "sha256": "385eba4d8d9ea026d1d4a181bbf8958124b99cff93052d985a9e4dda3178862a"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Life Purpose.md",
+      "fingerprint": {
+        "bytes": 836,
+        "sha256": "2ee441e5b61105d9eb5c3ac102c86d3302307bfed9e25bf9cbe4374fa0c81d98"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/MACRO-MICRO-COSME.md",
+      "fingerprint": {
+        "bytes": 356,
+        "sha256": "aafc06067db42e07748dd0d4d4e9c9ee8283d7683a0d4152b1e016a6680fec0d"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Many Realities.md",
+      "fingerprint": {
+        "bytes": 481,
+        "sha256": "fe09bcc7caa56984678f50d552f867290b9bf731b82512965763bd0742b5a5cf"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/NATURE.md",
+      "fingerprint": {
+        "bytes": 652,
+        "sha256": "6af90fe5e9422828da5e1faf141b92e1b9dfd0dd12e8a4a321befdbae34c2e2e"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Pain - Suffering.md",
+      "fingerprint": {
+        "bytes": 295,
+        "sha256": "d2f40bd5d711e1a685e95b3d5791cda474038831df08426375a897a3162b12eb"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Relations humaines.md",
+      "fingerprint": {
+        "bytes": 426,
+        "sha256": "5ad5377755607b80c7add8a6b21550a9ae6177981b884768ab0e7c4196beafa1"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Relations.md",
+      "fingerprint": {
+        "bytes": 406,
+        "sha256": "9ab2226fca96acd9fc820d400b7321b3deddff668cdee1601bbb465c2c48cf2a"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Religions & Dieu(x).md",
+      "fingerprint": {
+        "bytes": 307,
+        "sha256": "a22b5992aaaa5750576f58b16802ffba0e9bbd3ccbac2c62c058318b32db6756"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Réalité - Bleu ou Vert -.md",
+      "fingerprint": {
+        "bytes": 476,
+        "sha256": "3475212d87658e73a882dd10dcc174d4373326eb27e82cb3e80a3d6a8b8b22e4"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/SAT.md",
+      "fingerprint": {
+        "bytes": 300,
+        "sha256": "92b4d8818c9a97700ce65a0f46dc96736f83fcf8b68a46743766f44e0d6f91f2"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/SPIRITUALITY.md",
+      "fingerprint": {
+        "bytes": 251,
+        "sha256": "f1f6eb7f2ebd0ee5d76e944d5aee03cc0cec67fc4abb5f07c0a1138ea897960b"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Senses - Feelings - Emotions.md",
+      "fingerprint": {
+        "bytes": 455,
+        "sha256": "3d85802a07a40fae92d7fd22a709b54281446d185f7f8c6a9db6c0e039b8ad7d"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Synchronisation.md",
+      "fingerprint": {
+        "bytes": 425,
+        "sha256": "e08baf0cf7c7992926ed0822c413f5ea7619c6c6228acb7255c34fdf59f94b8d"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Temps et expérience du présent.md",
+      "fingerprint": {
+        "bytes": 585,
+        "sha256": "fbb9c1c511dc168b4bb961bfbec1b9832e48556cf93ac994b362ebcd92e90cc7"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Terre.md",
+      "fingerprint": {
+        "bytes": 347,
+        "sha256": "cceb660bfb80f04c1526a27084f57e4fe1c735a7d0abbb220112d035b9b6a779"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Univers = Hologramme.md",
+      "fingerprint": {
+        "bytes": 276,
+        "sha256": "a5d95ce0ec16127b364491134021ec9741d9e30e4184677fe59f39e0645b2129"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Universe Is Vibration.md",
+      "fingerprint": {
+        "bytes": 470,
+        "sha256": "2c6551c16d75912e793cf05cab33a54ae8a04ad078842d6aa29f35341c0a0051"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/We Are All One.md",
+      "fingerprint": {
+        "bytes": 266,
+        "sha256": "9314954feb3d538006e5fd4da0a437ac2238d125a44272cae37d69c84c23f4bf"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/You Are Not Alone.md",
+      "fingerprint": {
+        "bytes": 322,
+        "sha256": "d2f072eec17cf66b0973b56d9e8fded7e67000f2aaaad1e279dd0297bde6bc1c"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/_Enseignements.md",
+      "fingerprint": {
+        "bytes": 1018,
+        "sha256": "fb9f979c1d665e97f1e36e06368c250de080ed608cd7dbb53752dc0680aef011"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/MORT ET TRANSMUTATIONS/Etre et ne pas être - égo.md",
+      "fingerprint": {
+        "bytes": 353,
+        "sha256": "41f7ef8229b17acec311449c773fcf58049814c8fd4d41e9d2c0bce82c665cc2"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/MORT ET TRANSMUTATIONS/Pourquoi tout ce cycle -.md",
+      "fingerprint": {
+        "bytes": 524,
+        "sha256": "041210fbff6c5a6e80d8d56251dcb4e44bbf29c6894bf85bf77739314c086987"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/MORT ET TRANSMUTATIONS/Renaissances permanentes.md",
+      "fingerprint": {
+        "bytes": 418,
+        "sha256": "9b96d7726bba75da1b44beef628c066196b4ff9ed2a5bb5fc3b2b83238061909"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/MORT ET TRANSMUTATIONS/Rien Ne Se Créé, Rien Ne Se Perd/La même eau que les dinosaures buvaient.md",
+      "fingerprint": {
+        "bytes": 384,
+        "sha256": "235212dc39705a3cb65629772d0144ed71882b6ee03eb6b1e6390a47ec0a7de2"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/MORT ET TRANSMUTATIONS/Rien Ne Se Créé, Rien Ne Se Perd/_Rien ne se créé, rien ne se perd.md",
+      "fingerprint": {
+        "bytes": 927,
+        "sha256": "34d8c3793f579a2596670f29c5cbc43252037c26f25926ae380d54aafbe6cd87"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/MORT ET TRANSMUTATIONS/Tu es mort souvent, dis donc.md",
+      "fingerprint": {
+        "bytes": 338,
+        "sha256": "a8db2a3ef9b8877c8c2d5489338c955f1446996c43fdbe9bebe625610c8c23ad"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/MORT ET TRANSMUTATIONS/_Mort Et Transmutations.md",
+      "fingerprint": {
+        "bytes": 425,
+        "sha256": "cb2a9f9cd883b7802c3d8ea43b95498cca1ceed80fcf4dbdc248588833050da3"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Master Web All Linked.md",
+      "fingerprint": {
+        "bytes": 1331,
+        "sha256": "9c890bc2703765011de8e49e84cd8aa03688ee3a46353939d495201a0ae21ab4"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/_Enseignements.md",
+      "fingerprint": {
+        "bytes": 311,
+        "sha256": "52a3355177334e4ceb6d4f5ee6128218ca60342ce2c2daf780d1f8304c8b20b3"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Force vs Power.md",
+      "fingerprint": {
+        "bytes": 783,
+        "sha256": "70ae8d7b69c34e73f06711fe80c60b783fd6b11acaae319c4449e1851d576dd0"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Les Vraies Questions Qui Comptent/AMOUR- dernière (seule) question.md",
+      "fingerprint": {
+        "bytes": 386,
+        "sha256": "629ffc120dcf838540db3e9c27630eabb0491b9a00cc730c3e6e1891abcfd3b6"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Les Vraies Questions Qui Comptent/CROISSANCE.md",
+      "fingerprint": {
+        "bytes": 484,
+        "sha256": "74a645db54ad9f963f3b1a365e1b830d4684faa81acc6aee24812585a142554f"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Les Vraies Questions Qui Comptent/Dis, à quoi tu REVES toi -.md",
+      "fingerprint": {
+        "bytes": 352,
+        "sha256": "273ba4f42f7d8a8e2f1becad01dd60be9017f7dffd33cc3bb2a7ee6df899d55a"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Les Vraies Questions Qui Comptent/IDENTITE.md",
+      "fingerprint": {
+        "bytes": 484,
+        "sha256": "ec6588b2f03e140bc47953e07687eeb949ecd857d8e4e72811ad313cfe12a584"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Les Vraies Questions Qui Comptent/MORT.md",
+      "fingerprint": {
+        "bytes": 398,
+        "sha256": "af866e72e0ce1c8bb7e9c773c8e4bb555b58a7fec44222f3b6751a1ca3fc6a7a"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Les Vraies Questions Qui Comptent/Miracle De La Nature.md",
+      "fingerprint": {
+        "bytes": 787,
+        "sha256": "e8a458f31a6fb875d0807b790903dacc9a86cbe6c896c7e4aae36faac369be38"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Les Vraies Questions Qui Comptent/Mystery Black Night Sky.md",
+      "fingerprint": {
+        "bytes": 301,
+        "sha256": "0c9bfb9fe6c3635cce2344611396d5139aeb9000cb7fbf0dd730b0f95a24e773"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Les Vraies Questions Qui Comptent/NAISSANCE/D'où tu viens.md",
+      "fingerprint": {
+        "bytes": 565,
+        "sha256": "d76769f1e9163a74bc431e4481dbd6341ec8dff003cbfd9b05e691cc919e05e9"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Les Vraies Questions Qui Comptent/NAISSANCE/Origine - De quoi - Source -.md",
+      "fingerprint": {
+        "bytes": 332,
+        "sha256": "8f1eb26d0e3037ce82bbdc99a9324d8b2328ae7176022abf5fb41af30c0c7e0f"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Les Vraies Questions Qui Comptent/NAISSANCE/_NAISSANCE.md",
+      "fingerprint": {
+        "bytes": 461,
+        "sha256": "ae71c06164089b1bf5743c224f90cdd4ecc550bf15be6506f9d2181b5e739a36"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Les Vraies Questions Qui Comptent/Obvious Questions Profound Answers.md",
+      "fingerprint": {
+        "bytes": 322,
+        "sha256": "6d6802d79a7a8e4702975dac66f77e43343b1cd712958bebadae818bdd79bd83"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Les Vraies Questions Qui Comptent/SENS- A quoi ca sert tout ca, finalement.md",
+      "fingerprint": {
+        "bytes": 755,
+        "sha256": "cb9eca9a4026ef405853be7069626153387023670993470e8b623c2761b8cca6"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Les Vraies Questions Qui Comptent/Time Never Moves Backward.md",
+      "fingerprint": {
+        "bytes": 314,
+        "sha256": "f63d8a62cab6c70607aec9b89bc0a2488b13d8d685b6520e3e4920259e6ae6ed"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Les Vraies Questions Qui Comptent/Univers - Vie.md",
+      "fingerprint": {
+        "bytes": 474,
+        "sha256": "8894c3574efdc70af14c8c292b6cb813bffc5c0f50bf932da529f7d092f12164"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Les Vraies Questions Qui Comptent/_Les Vraies Questions qui comptent.md",
+      "fingerprint": {
+        "bytes": 564,
+        "sha256": "109341463f0dc59e508c3611fb19a0475bd936f7997e7af516eb32a133b8c9e2"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/QUi es tu-.md",
+      "fingerprint": {
+        "bytes": 362,
+        "sha256": "df6bef961f9074072264122c96c719f86b11b59363f1c78b68eb4b237291df10"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Quand et ce qu'on meurt en fait.md",
+      "fingerprint": {
+        "bytes": 528,
+        "sha256": "2dd86569239c458a69c66320a63684d28d7daea890ffa43f9f68c505e490c709"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/SCIENCE/Physique Quantique/_Physique quantique.md",
+      "fingerprint": {
+        "bytes": 362,
+        "sha256": "53059632616a01763c7388bb20a03e3d4b7f486151f0a013ccf88090cb37f4d7"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/SCIENCE/Qu'est ce que l avie.md",
+      "fingerprint": {
+        "bytes": 363,
+        "sha256": "f56d5197e09151417f6846f7fe90399e83ff1f4a8ab1d5c222518c08904b6b9e"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/SCIENCE/Rien de nouveau - rien ne se perd.md",
+      "fingerprint": {
+        "bytes": 316,
+        "sha256": "89fc35fc3be5499035d3cc253cab7c381616445440e31428bb512910c6b07b42"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/SCIENCE/Science des Dieux = pas celle des humains.md",
+      "fingerprint": {
+        "bytes": 529,
+        "sha256": "d8ef33bf87ce08f366f70b71bedd08d40b6201b94cba892e6c6ddf8d72187aee"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/SCIENCE/Soleil rouge au coucher, jaune à midi.md",
+      "fingerprint": {
+        "bytes": 585,
+        "sha256": "e834094296e74b804269ca804ec2589a811e0b1b5cab2af9708da91742872f53"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/SCIENCE/Synchro pendules - balanciers - cordes.md",
+      "fingerprint": {
+        "bytes": 308,
+        "sha256": "b82981b42004262e2d5b792a58e0928b4d0de8e9ccff4bc1216fbb1f21a709f1"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/SCIENCE/Temps - relativité - Einstein.md",
+      "fingerprint": {
+        "bytes": 349,
+        "sha256": "19717062899eaeff821398d8653194e0a724219e5e77232e3e3b25f6aa0ce998"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/SCIENCE/Tout est fait à patrtir des éléments de base.md",
+      "fingerprint": {
+        "bytes": 336,
+        "sha256": "bc0fafaf2d1a59188a3971fe17ff8af5871fdb3b2e9e6442ba46967b226adf3b"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/SCIENCE/Univers infini -.md",
+      "fingerprint": {
+        "bytes": 450,
+        "sha256": "b62ecda315d1d261b39aaa8260001f38e3e9a917dd834516c49c8b22dd0cf286"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/SCIENCE/Vide.md",
+      "fingerprint": {
+        "bytes": 285,
+        "sha256": "0e5f5762d225c169d8c0d2d8d519830b9efa46e630b10a2a5543d2cbfc57c28c"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/SCIENCE/Volume glace - volume eau.md",
+      "fingerprint": {
+        "bytes": 350,
+        "sha256": "87e721c0f8aa50f020fd942e76487ae02883eba8fc33fd389c053745eb4ce9f9"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/SCIENCE/Where is the center of universe-.md",
+      "fingerprint": {
+        "bytes": 365,
+        "sha256": "8a0cd2c234c831a59d9c6197c99ca8331eb64b619ccf0193ba028c53d96b8162"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/SCIENCE/_SCIENCE.md",
+      "fingerprint": {
+        "bytes": 1184,
+        "sha256": "a8dfcdc78b7ccfb6cf6d334f4e7b7962730282b7e078d7a0206cc91fc4983da6"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Shiva Shakti.md",
+      "fingerprint": {
+        "bytes": 466,
+        "sha256": "337e03160f7545e8376f3231b66ff56c3edd7d2e7ae4d137405f089cf5182b09"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/_Les Mysteres & Grands Secrets De La Vie.md",
+      "fingerprint": {
+        "bytes": 481,
+        "sha256": "8267da0783e406bcfbc641b7c14658c797e99178ce01c602c669da00cd4e56db"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/LIEUX/_LIEUX.md",
+      "fingerprint": {
+        "bytes": 583,
+        "sha256": "7bfa17ea362291b5acfa88ea4c6870fa2202c89f4347d0e0007f3828975b30ad"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LÉGENDES & MYTHES/Avatar & Prophécie des Andes.md",
+      "fingerprint": {
+        "bytes": 470,
+        "sha256": "c2d3b76f36ca5076c4ef6cc28dfe66398ac5a884fa083b17922bf260de6c41a2"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LÉGENDES & MYTHES/Genèse (Bible-VO).md",
+      "fingerprint": {
+        "bytes": 5045,
+        "sha256": "26dc39d816362071127e8f3f684a83239d65a9440cdc64f7c07ef665ed533455"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LÉGENDES & MYTHES/Moine Zen.md",
+      "fingerprint": {
+        "bytes": 525,
+        "sha256": "d701ede9204e12f4f964cc58128c05da43ef1c2b449e0beb9a70e79a3a4d0d3d"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LÉGENDES & MYTHES/Paradis - Enfer.md",
+      "fingerprint": {
+        "bytes": 575,
+        "sha256": "1c0241d26aa2c72f9294241e4484988bcffbe6743f7d9087380573cf7a9d1df6"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/LÉGENDES & MYTHES/Vedanta analogies, for me and Ludivine.md",
+      "fingerprint": {
+        "bytes": 321,
+        "sha256": "294416ed7a6420f04fec630b439f4223ba626af25ccf457543b9b69b206c0802"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/LÉGENDES & MYTHES/_Légendes & Mythes.md",
+      "fingerprint": {
+        "bytes": 424,
+        "sha256": "f055fb9006563ca685a55d5800ee567a11f2f44bfa63b39053cb998e487ad567"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/PERSONNAGES/Flocon De Neige/Maître = flocon de neige ou plein d'autre formes, ses frères - cousins - lui mêm.md",
+      "fingerprint": {
+        "bytes": 648,
+        "sha256": "0495b88bd9f6d65f3e396d6f591e7e1d0930d62b30aaff8e4ca7b599dc8c1d4e"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/PERSONNAGES/Flocon De Neige/_Flocon de neige.md",
+      "fingerprint": {
+        "bytes": 626,
+        "sha256": "fcfd983826d34b04f2014540a9628fdf24be8d779854fc8e352c0e00ab1cc494"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/PERSONNAGES/Ludivine/Ludivine temper.md",
+      "fingerprint": {
+        "bytes": 308,
+        "sha256": "5b4bff92cb7e44a347054b7b60f674c35e40a166db90a3981749cec9504f6118"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/PERSONNAGES/Ludivine/Tout sur tout.md",
+      "fingerprint": {
+        "bytes": 639,
+        "sha256": "569fc073b7f47266feec2414ecb1dff2cb93cae3f33aa88a9fcdfb10bac86cb4"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/PERSONNAGES/Ludivine/_Ludivine.md",
+      "fingerprint": {
+        "bytes": 571,
+        "sha256": "bd87fc5b5b05456ee96093464f8dcc99f9bd8b372865cb596596da9a6d255bd6"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/PERSONNAGES/Relation Ludivine - Flocon.md",
+      "fingerprint": {
+        "bytes": 541,
+        "sha256": "a6d2da755f09390611ab1423efe2f6e814e1921709fef21810787cbedf21dee6"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/PERSONNAGES/_Personnages.md",
+      "fingerprint": {
+        "bytes": 301,
+        "sha256": "a0d6ac14a7f04429e9a825619fd00cd1f4ad18c96ac728134b4e075f13b6a050"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/QUOTES/Awe Eternity Life Marvel.md",
+      "fingerprint": {
+        "bytes": 509,
+        "sha256": "8077c1f9ca2ffd9cf855e72826792cb594bfa2904f8f144e31fe7637d2c15834"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/QUOTES/Grass Becomes Magnificent World.md",
+      "fingerprint": {
+        "bytes": 566,
+        "sha256": "da16a7bb18cca9e845c9729cb087a54c89da19075f01d4d02fb1f05bc7801cf9"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/QUOTES/Highlights From EBooks/A world in a grain of sand.md",
+      "fingerprint": {
+        "bytes": 458,
+        "sha256": "5a2f5d301672c4dd366fc488a8da26d5658d951288c60db7a8f064662dcd5e6c"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/QUOTES/Highlights From EBooks/Billions of dentrites.md",
+      "fingerprint": {
+        "bytes": 516,
+        "sha256": "50e92fa185ac7cfa40d7e0ecd2a400634be2fdeffb89ec71f609d794b694c309"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/QUOTES/Highlights From EBooks/Emptiness - world inside.md",
+      "fingerprint": {
+        "bytes": 881,
+        "sha256": "8fba404c4ab98ecf774b1409edd92e3f97ae0745588a2e7557aa14c6b4c0c04d"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/QUOTES/Highlights From EBooks/Field of Consciousness - Mystery.md",
+      "fingerprint": {
+        "bytes": 832,
+        "sha256": "38942d7a0caf735ffa741faf94407a84c89d4c8295e5d1676e5eed7c108a4dd2"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/QUOTES/Highlights From EBooks/Interval between thoughts.md",
+      "fingerprint": {
+        "bytes": 662,
+        "sha256": "aaec003174e04c4481976a54e94c65f092e411fffacf2008719eadbf2b5ec160"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/QUOTES/Highlights From EBooks/Made of star stuff.md",
+      "fingerprint": {
+        "bytes": 596,
+        "sha256": "6eca98fa357b9f38f03f426e54cd9d250e855f4a003a221ee2146ea2c43f87f7"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/QUOTES/Highlights From EBooks/One sustnace - rain drops.md",
+      "fingerprint": {
+        "bytes": 638,
+        "sha256": "909a116c772ceaf32d8e6ed48149fca5c077e32cca1fcd9a0398a2821af08c73"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/QUOTES/Highlights From EBooks/Only one substance - Heat-Light-Fire.md",
+      "fingerprint": {
+        "bytes": 481,
+        "sha256": "c5eca004347cbdb0991ac84437a4ae6971090491d68eb9b3f4af365976c99947"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/QUOTES/Highlights From EBooks/Only this.md",
+      "fingerprint": {
+        "bytes": 572,
+        "sha256": "125748c42478599d45560d2f1f502b538f393805ea78ee0a062f0bedab6880df"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/QUOTES/Highlights From EBooks/_Highlights from eBooks.md",
+      "fingerprint": {
+        "bytes": 724,
+        "sha256": "0e53fbff3566e6b58a2abb16ed499d7a8e3ecf8b42ff9b8fbe6ec98dbe2c38e7"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/QUOTES/In ignorance, I am something; in understanding, I am nothing; in love, I am ever.md",
+      "fingerprint": {
+        "bytes": 471,
+        "sha256": "32146698aeee5e50113d7d7fdf99121ceac25e0b2368c85cd7d80cffd689cdde"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/QUOTES/Mystery That It Is.md",
+      "fingerprint": {
+        "bytes": 312,
+        "sha256": "0db81086bcce3ed77cde87246b3cf24e5b534889caa4773770f7aba3ee891c09"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/QUOTES/_Quotes.md",
+      "fingerprint": {
+        "bytes": 526,
+        "sha256": "cc30d9334ac403f84490f3710d7dadf09824cab2a10b89b601eca2f01a8bd93a"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/Atoms Mostly Empty Space.md",
+      "fingerprint": {
+        "bytes": 471,
+        "sha256": "ef1953fd7590ee678a36b2fba66615d3ba7554dc9a1c1ea38d068e751c805cce"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/Body Perfect Hologram Example.md",
+      "fingerprint": {
+        "bytes": 819,
+        "sha256": "b568f6e12c9b87510eafa9a51c60dd166d4b8ecd429fd7d7751b7aa17ba8ba45"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/Brain and stars--100 billion neurones--20p-400 starsbin oir galaxy.md",
+      "fingerprint": {
+        "bytes": 388,
+        "sha256": "6b0f9e6cfbe5a3b02d05b71ac38597bb232cdbb1e94d5512b509445f274f6e99"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/Eau/Snowflake Falls Perfect Speed.md",
+      "fingerprint": {
+        "bytes": 739,
+        "sha256": "014cb9fcc47cc15f453f43bca344c29bb0f051d1b26dd64de55cab3d6af7337b"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/Eau/_Eau.md",
+      "fingerprint": {
+        "bytes": 587,
+        "sha256": "b96d19cd6da22370705d34644b659ca4e0002125c6173a328c7d5740e8c6efe3"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/Genome Information Perfect Copy.md",
+      "fingerprint": {
+        "bytes": 558,
+        "sha256": "f65717e7be62fc67ca9575bc4e60b5ef6f99587bbf9ef418f2c7544af3e09a8a"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/Hydrogen Atoms Billion Year.md",
+      "fingerprint": {
+        "bytes": 369,
+        "sha256": "07c6a3d31999da49d625cdc2e77466cea0814ffc4c879795be4ac21daefc5187"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/Ludivine stats.md",
+      "fingerprint": {
+        "bytes": 213,
+        "sha256": "6a114dcd269e0545d63dce38dca7a5b6416fbfea7963e59ff6dc2d0a7e9b4236"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/Platonic Solids Sacred Forms.md",
+      "fingerprint": {
+        "bytes": 561,
+        "sha256": "62ccfd879a25b020a87d5d885c4b669cda6d4938542ae19efd0b207fd2619e8d"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/Pole Star Never Moves.md",
+      "fingerprint": {
+        "bytes": 538,
+        "sha256": "2a49ef3b0b9b56538fa2a9f4ac4ef4cd8aa383bf4a9ce5873d38df5c5608d04a"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/Space Separates Prevents Collision.md",
+      "fingerprint": {
+        "bytes": 330,
+        "sha256": "395e000838ec7d4e09164115184e3c108ccd16090509763a05134c4ec7b5068d"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/Terre.md",
+      "fingerprint": {
+        "bytes": 723,
+        "sha256": "53cde129121e49fd674b12338e860f6c7251743fc3289adcbe9b941327fb55c3"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/Universe Dense Original Singularity.md",
+      "fingerprint": {
+        "bytes": 609,
+        "sha256": "d1e1397c24e54eb38fac081e0eef32870e9451e51d4357083131135598a5da18"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/Universe Statistics Deepak Chopra.md",
+      "fingerprint": {
+        "bytes": 574,
+        "sha256": "5e2828feb36d9f0345439d923d36ee3df4800b1f9cda25b816cd82b66f1c43da"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/_Science facts.md",
+      "fingerprint": {
+        "bytes": 477,
+        "sha256": "09f583e3ef2e63ca32e6feba7884c77e69e6260445a93120beb22ce82b86d408"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/TEMPLATES/_TEMPLATES.md",
+      "fingerprint": {
+        "bytes": 220,
+        "sha256": "ef75f53877966b709d334f182c4400b31ed8f71094756ced6135b01a40208ae8"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/_--- Multimedia & Research ---.md",
+      "fingerprint": {
+        "bytes": 566,
+        "sha256": "1c9d519098ddfcf8ed556ee03fe89e5b8a5c0bc43b67c9d3411662fbedfcb1e6"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "--- RESEARCH ---/_--- RESEARCH ---.md",
+      "fingerprint": {
+        "bytes": 464,
+        "sha256": "240ec673de0497892c0b43038c43419eb5a409113bfc94a8a8315b3b2bc38e98"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": true
+    },
+    {
+      "path": "_ARCHITECTURE_SERIE.md",
+      "fingerprint": {
+        "bytes": 5434,
+        "sha256": "438d8223aa358c8c466b8a9defca14ae87f92ccc8e33b7e838434bd194eacdf0"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "_AUDIT_COMPLET.md",
+      "fingerprint": {
+        "bytes": 8619,
+        "sha256": "8225add4e86f89faf3d52af224eabbb0a27836b240dd8c82b7995de02eb98d37"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "_CREDO_MATRIX.md",
+      "fingerprint": {
+        "bytes": 5744,
+        "sha256": "890156dc7514a83dc516a6f32bd756fd6b3b7b65df86c375bcd472d9d9d1010e"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "_FORMES_MATRIX.md",
+      "fingerprint": {
+        "bytes": 6628,
+        "sha256": "6eab4014a649596ebc48b04ddc09cdb5e07d354a4ec26e75e5466279dfa1a626"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "_HISTOIRES_MATRIX.md",
+      "fingerprint": {
+        "bytes": 9994,
+        "sha256": "e8a90cf4d39f00d6c9654f32665bd3955588ee3c05106b84714d2129d52cda61"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "_MESSAGES_FONDAMENTAUX.md",
+      "fingerprint": {
+        "bytes": 5314,
+        "sha256": "578e21cace04e64c99e3dc14d472c3a839711c76594f9d2f0d84998df1c0143b"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "_RAPPORT_COMPLET_2026.md",
+      "fingerprint": {
+        "bytes": 15840,
+        "sha256": "cbf280edec449984fd34618c2098fd5318176b8d8fe5571a02569499127c6bbc"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "_README_VAULT.md",
+      "fingerprint": {
+        "bytes": 2609,
+        "sha256": "25d5e7bca5255ce27f79f2a15da106d564b64f9f0f3f2f923ae933bcf0e73b5c"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "_YAML_SCHEMA.md",
+      "fingerprint": {
+        "bytes": 2499,
+        "sha256": "1796418c9872b49b5b1cb07d4f729ad780a0aebaeb55ced02d0c474b5d7c3dcd"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    },
+    {
+      "path": "🗺️ MIND MAP — Ludivine.md",
+      "fingerprint": {
+        "bytes": 4226,
+        "sha256": "f9ddf29512577c0de49fc9cfb9285f5f50a7c6091d4e5f81713427d2206dc712"
+      },
+      "full_working_word_sequence_hits": [],
+      "short_body_unassessable": false
+    }
+  ],
+  "historical_authorship_certified": false
+}

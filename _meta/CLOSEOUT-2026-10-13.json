@@ -1,0 +1,139 @@
+{
+  "checked_at": "2026-10-13T13:24:56.107514+00:00",
+  "scope": "Preservation engineering closure for the known Git snapshot and known current native source, with targeted older collision variants. Not completion of the creative cycle or global creative-capital certification.",
+  "snapshot": {
+    "files_verified": 1952,
+    "manifest_sha256": "47b63485361ca2840c97679285e4e76317632a32232ed08ee3f8a5478f015832",
+    "existing_creative_files_modified": 0
+  },
+  "independent_existing_snapshot_byte_comparisons": {
+    "apple_selected_commit_files": 82,
+    "native_media_files": 10,
+    "total": 92,
+    "mismatches": 0
+  },
+  "current_native_archive": {
+    "files": 1088,
+    "source_bytes": 94001058,
+    "archive_bytes": 60611248,
+    "archive_sha256": "6e4148eef56271df45c7ebd19fe43d8415e4acce10d12375cc8245877a87dc3d",
+    "archive_path": "_recovery/native-source-2026-10-13.zip",
+    "receipt_sha256": "3d672c0111b893c5fb074bf058930b81b076ea8ad9031693ccdfe72030fa31cb"
+  },
+  "collision_recovery": {
+    "uuid_nodes": 4,
+    "versioned_readable_views": 8,
+    "source_copies": 11,
+    "source_versions": [
+      "2019",
+      "2026"
+    ],
+    "entry": "_recovery/collisions/INDEX.md",
+    "manifest_sha256": "003a748e8a67afdab6e7727a48f36923fac7e34cbd803906a5d3ef6ad3560eaf",
+    "addressing_collision_resolved_in_recovery_layer": true,
+    "original_two_shared_files_unchanged": true
+  },
+  "native_text_review": {
+    "index_uuid_nodes": 1417,
+    "distinct_existing_note_paths": 1415,
+    "nodes_with_textual_components": 899,
+    "metadata_only_nodes": 518,
+    "components": 1066,
+    "component_comparison_categories": {
+      "normalized_substring_present": 855,
+      "not_present_as_normalized_substring": 169,
+      "empty": 21,
+      "short_unassessable": 21
+    },
+    "nodes_with_unmatched_projection": 166,
+    "native_cache_comparison_categories": {
+      "normalized_agreement": 1011,
+      "normalized_difference": 46,
+      "missing": 9
+    },
+    "nodes_with_cache_projection_difference": 46,
+    "report_sha256": "689a24b71b12341c192d5bd70beab00ac309233d356947ed57ab00c866990078",
+    "reproduced_per_component_results_identical": true,
+    "render_failures": 0
+  },
+  "native_reference_recovery": {
+    "nodes": 192,
+    "raw_source_components": 219,
+    "entry": "_recovery/native-references/INDEX.md",
+    "manifest_sha256": "17d711379d5eb1d5e3e84e531377d087a0e233670ff1b4308a7f773e8861050f",
+    "two_projections_preserved_for_cache_differences": true
+  },
+  "residual_categories": [
+    {
+      "category": "historical_extraction_operational_receipt",
+      "count": 1,
+      "unit": "missing identifiable archive/script/run receipt",
+      "blocks_current_recovery": false,
+      "proof": "Historical stage remains unknown; new archive clearly labelled new preservation capture."
+    },
+    {
+      "category": "native_reader_vs_search_cache_disagreements",
+      "count": 46,
+      "unit": "UUIDs",
+      "blocks_source_preservation": false,
+      "proof": "Both readable projections retained plus raw source bytes; rich-format and editorial acceptance not certified."
+    },
+    {
+      "category": "outside_index_markdown_without_identified_exact_duplicate",
+      "count": 385,
+      "unit": "Markdown files",
+      "blocks_access": false,
+      "proof": "Retained original Git artifacts; no independent external authorship/source attribution asserted."
+    },
+    {
+      "category": "outside_index_normalized_duplicate_candidates",
+      "count": 40,
+      "unit": "Markdown files",
+      "blocks_access": false,
+      "proof": "Full-body normalized equality is a candidate relation, not authorship proof; no duplicates deleted."
+    },
+    {
+      "category": "outside_index_generated_indexes_and_canvases",
+      "count": 6,
+      "unit": "files",
+      "blocks_access": false,
+      "proof": "Three JSON and three canvas artifacts retained, not certified as Scrivener text outputs."
+    },
+    {
+      "category": "audio_transcription_derivation",
+      "count": 1,
+      "unit": "Markdown transcription",
+      "blocks_media_preservation": false,
+      "proof": "Audio bytes independently verified; transcript semantic fidelity not certified."
+    },
+    {
+      "category": "native_pdf_node_without_payload",
+      "count": 1,
+      "unit": "UUID",
+      "uuid": "3EAB7605-76F6-4DF7-9937-40E6F628A055",
+      "blocks_current_archive": false,
+      "proof": "Current source Data folder empty and historical index has_content=false; no lost PDF inferred."
+    },
+    {
+      "category": "other_source_packages_and_external_media",
+      "count": null,
+      "unit": "outside this bounded current-source closure",
+      "proof": "Sources are not decommissioned or deleted; no global historical acquisition or completeness claim."
+    }
+  ],
+  "tests_passed": 45,
+  "canonical_resume": "_meta/RESUME.md",
+  "creative_capital_completeness_certified": false,
+  "historical_extraction_proven": false,
+  "merge_performed": false,
+  "deployment_performed": false,
+  "source_deletion_performed": false,
+  "new_oauth_permission_created": false,
+  "previously_published_files_byte_comparison": {
+    "files_checked": 1973,
+    "only_changed_file": "_meta/README.md",
+    "purpose": "additive canonical reprise link",
+    "missing": 0
+  },
+  "generated_local_links_checked": 739
+}

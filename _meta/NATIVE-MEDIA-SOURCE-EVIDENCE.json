@@ -1,0 +1,160 @@
+{
+  "checked_at": "2026-10-12T01:51:57.432193+00:00",
+  "method": "Raw Google Drive file bytes; SHA-256 and sizes matched snapshot; no conversion.",
+  "source_package_id": "1uApLyowRmsY6r7i_NxnJrDTYZnXlRBvZ",
+  "source_package_name": "1-LUDIVINE SCR TEST 2026.2.scriv",
+  "files": [
+    {
+      "path": "assets/Ludivine stats.png",
+      "source_path": "01113B2F-8C48-4A37-9B1C-727BDAA50A97/content.png",
+      "file_id": "1pYug0RexsGGbZWw8OsYtvxO-pgNQGGoM"
+    },
+    {
+      "path": "assets/Vedanta analogies, for me and .pdf",
+      "source_path": "C13BF130-CB18-44CB-8A8F-3D49D15892AA/content.pdf",
+      "file_id": "1uYV7IL-HW0qvLWbULKbHaS4ztZ82MneL"
+    },
+    {
+      "path": "assets/Snowflake_by_Teakster.jpg",
+      "source_path": "C6176662-31D2-432F-A3CE-EC423F6E3F18/content.jpg",
+      "file_id": "1gRmxxKl4r1VOdgUCXqiZQvFX_dLw7pKi"
+    },
+    {
+      "path": "assets/Ludivine Window very small.jpg",
+      "source_path": "25D5AB06-8B32-4078-8617-10B9D52182D7/content.jpg",
+      "file_id": "1hEM-i6SqZ2tDp3j8_zTvoSq9LhChhCuZ"
+    },
+    {
+      "path": "assets/Ludivine.jpg",
+      "source_path": "03D60A22-FC28-43CF-BDA6-29059A49EC4C/content.jpg",
+      "file_id": "1gtEOR_1SaqRD2T8cHcm_UizDWMmtWxwc"
+    },
+    {
+      "path": "assets/Snowflake Ys.png",
+      "source_path": "C77BD13F-B81D-4E43-ACBD-89201765DB83/content.png",
+      "file_id": "1XBUcU-tlkzq6KIbF3LYXWs6BoUAMbAAF"
+    },
+    {
+      "path": "assets/Monde de Ludivine - small.jpg",
+      "source_path": "64666E48-0350-432B-876D-1A51C2903B67/content.jpg",
+      "file_id": "1E519LkZwh-lQToCQB2Jzlqh7qfhL4V9_"
+    },
+    {
+      "path": "assets/Tip- View your notes in map vi.webarchive",
+      "source_path": "A899C25D-A9F0-4E0E-A053-F438E134B47C/content.webarchive",
+      "file_id": "11WdlOLPoqakHLi1q8ONVcPqrwvUcriPj"
+    },
+    {
+      "path": "assets/New Photo.png",
+      "source_path": "CCAD1C86-F8BE-4DF8-9720-258453AA0F3C/content.png",
+      "file_id": "1ru2jCvQ-YjBzP8mzbB57lh8y4ToasrPN"
+    },
+    {
+      "path": "assets/New Audio Note.mov",
+      "source_path": "14B56FF0-C406-4522-A1CF-B1F346A55F95/content.mov",
+      "file_id": "1b8M5aAmSVkmLgBPGS7fPs1PmEPgQFTGY"
+    }
+  ],
+  "source_files": [
+    {
+      "uuid": "01113B2F-8C48-4A37-9B1C-727BDAA50A97",
+      "file_id": "1pYug0RexsGGbZWw8OsYtvxO-pgNQGGoM",
+      "source_path": "01113B2F-8C48-4A37-9B1C-727BDAA50A97/content.png",
+      "bytes": 167443,
+      "sha256": "148734e9c20dbe039583888d9169fc518549c7fcfa1c2ab8a4a273c8abb16545",
+      "snapshot_paths": [
+        "assets/Ludivine stats.png"
+      ]
+    },
+    {
+      "uuid": "C13BF130-CB18-44CB-8A8F-3D49D15892AA",
+      "file_id": "1uYV7IL-HW0qvLWbULKbHaS4ztZ82MneL",
+      "source_path": "C13BF130-CB18-44CB-8A8F-3D49D15892AA/content.pdf",
+      "bytes": 10086826,
+      "sha256": "644830874b88f7ee54b9925717bd761e8d0814199708f050742d76f6cf4ff318",
+      "snapshot_paths": [
+        "assets/Vedanta analogies, for me and .pdf"
+      ]
+    },
+    {
+      "uuid": "C6176662-31D2-432F-A3CE-EC423F6E3F18",
+      "file_id": "1gRmxxKl4r1VOdgUCXqiZQvFX_dLw7pKi",
+      "source_path": "C6176662-31D2-432F-A3CE-EC423F6E3F18/content.jpg",
+      "bytes": 126446,
+      "sha256": "29a00543cd432733841d460cf3ade9135d2baec3631ffadc15ca01e44592438e",
+      "snapshot_paths": [
+        "assets/Snowflake_by_Teakster.jpg"
+      ]
+    },
+    {
+      "uuid": "25D5AB06-8B32-4078-8617-10B9D52182D7",
+      "file_id": "1hEM-i6SqZ2tDp3j8_zTvoSq9LhChhCuZ",
+      "source_path": "25D5AB06-8B32-4078-8617-10B9D52182D7/content.jpg",
+      "bytes": 159248,
+      "sha256": "6f4532cafb7e1cb5b79f82219f9b6fd85f71515baafdfcd31309dac9b1894e52",
+      "snapshot_paths": [
+        "assets/Ludivine Window very small.jpg"
+      ]
+    },
+    {
+      "uuid": "03D60A22-FC28-43CF-BDA6-29059A49EC4C",
+      "file_id": "1gtEOR_1SaqRD2T8cHcm_UizDWMmtWxwc",
+      "source_path": "03D60A22-FC28-43CF-BDA6-29059A49EC4C/content.jpg",
+      "bytes": 114633,
+      "sha256": "19085a0c81adb7efdf3c2c514b5d851235e186309484daca3933204cc3c48954",
+      "snapshot_paths": [
+        "assets/Ludivine.jpg"
+      ]
+    },
+    {
+      "uuid": "C77BD13F-B81D-4E43-ACBD-89201765DB83",
+      "file_id": "1XBUcU-tlkzq6KIbF3LYXWs6BoUAMbAAF",
+      "source_path": "C77BD13F-B81D-4E43-ACBD-89201765DB83/content.png",
+      "bytes": 3684064,
+      "sha256": "b6cea2c751f30916f071a7a6438eb6021b430f1e0502670c6e0af03d9d05356f",
+      "snapshot_paths": [
+        "assets/Snowflake Ys.png"
+      ]
+    },
+    {
+      "uuid": "64666E48-0350-432B-876D-1A51C2903B67",
+      "file_id": "1E519LkZwh-lQToCQB2Jzlqh7qfhL4V9_",
+      "source_path": "64666E48-0350-432B-876D-1A51C2903B67/content.jpg",
+      "bytes": 141482,
+      "sha256": "6a76047bc999f4906437a2b68b9a17930b81372d23abb229255da550197c7d91",
+      "snapshot_paths": [
+        "assets/Monde de Ludivine - small.jpg"
+      ]
+    },
+    {
+      "uuid": "A899C25D-A9F0-4E0E-A053-F438E134B47C",
+      "file_id": "11WdlOLPoqakHLi1q8ONVcPqrwvUcriPj",
+      "source_path": "A899C25D-A9F0-4E0E-A053-F438E134B47C/content.webarchive",
+      "bytes": 96288,
+      "sha256": "fdcd38e494429b0c1fcb24604f1f51f9f23338b8f5770b7a23fcecb8abec4d7e",
+      "snapshot_paths": [
+        "assets/Tip- View your notes in map vi.webarchive"
+      ]
+    },
+    {
+      "uuid": "CCAD1C86-F8BE-4DF8-9720-258453AA0F3C",
+      "file_id": "1ru2jCvQ-YjBzP8mzbB57lh8y4ToasrPN",
+      "source_path": "CCAD1C86-F8BE-4DF8-9720-258453AA0F3C/content.png",
+      "bytes": 1705305,
+      "sha256": "77ab4dcb2303fe82e3cac73953a8b426b9ba11a143c8c5991cd5b245afc4d7b5",
+      "snapshot_paths": [
+        "assets/New Photo.png"
+      ]
+    },
+    {
+      "uuid": "14B56FF0-C406-4522-A1CF-B1F346A55F95",
+      "file_id": "1b8M5aAmSVkmLgBPGS7fPs1PmEPgQFTGY",
+      "source_path": "14B56FF0-C406-4522-A1CF-B1F346A55F95/content.mov",
+      "bytes": 17791,
+      "sha256": "2b6d13223a6d27278e99ed3fd0a4901b0e02e7ac69016a79fa97fdf3c3408761",
+      "snapshot_paths": [
+        "assets/New Audio Note.mov"
+      ]
+    }
+  ]
+}

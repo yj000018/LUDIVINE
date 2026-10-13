@@ -1,0 +1,59 @@
+{
+  "checked_at": "2026-10-13T14:02:30.521412+00:00",
+  "scope": "Residual verification following fe36797; separate from navigation PR #3.",
+  "tests_passed": 57,
+  "snapshot_files_unchanged_and_verified": 1952,
+  "prior_publication_commit": "fe36797c0e80924fe580ed5aea41f5d4267fba5a",
+  "projection_differences_explained": 46,
+  "extracted_embedded_media": {
+    "png": 27,
+    "jpg": 17,
+    "pdf": 5
+  },
+  "previously_unassigned_markdown_categorized": 385,
+  "full_body_equal_additional": 100,
+  "full_body_equal_total_outside_index": 140,
+  "working_variants": 164,
+  "spoken_audio_available_in_this_container": false,
+  "two_local_audio_decoders_observed_silence": true,
+  "legacy_audio_note_unchanged": true,
+  "historical_authorship_certified": false,
+  "creative_capital_completeness_certified": false,
+  "global_historical_recrawl_performed": false,
+  "source_modification_or_deletion_performed": false,
+  "navigation_pr3_modified": false,
+  "evidence_fingerprints": {
+    "_meta/PROJECTION-RESIDUAL-2026-10-13.json": {
+      "bytes": 113638,
+      "sha256": "95aee18a0c6b1ce13b740362134d7d6966fe59502419b76f018be28bc599d505"
+    },
+    "_meta/OUTSIDE-INDEX-RESIDUAL-2026-10-13.json": {
+      "bytes": 458166,
+      "sha256": "9967fb72bdd0e6bcd0a825377e1458b33b29066b9777a627904aad08e52ed7c1"
+    },
+    "_meta/OUTSIDE-INDEX-PARSER-ERRATUM-2026-10-13.json": {
+      "bytes": 8186,
+      "sha256": "13dab69c31c497d9af0cbde6d5bcb18f083fdcc647a0f469cc47f142a409e971"
+    },
+    "_meta/OUTSIDE-INDEX-TARGETED-OLDER-TITLES-2026-10-13.json": {
+      "bytes": 4046,
+      "sha256": "9354a21ca2b73e40191e3a36171a929f97f67073f5fc9df8707d59b3fb2f79d2"
+    },
+    "_meta/WORKING-VARIANT-DELTA-2026-10-13.json": {
+      "bytes": 188874,
+      "sha256": "a1172d012f69a3d2a874c2f60b9f5fc9f49d99c3507f74c44d7307ff3434aaec"
+    },
+    "_meta/AUDIO-RESIDUAL-2026-10-13.json": {
+      "bytes": 2094,
+      "sha256": "61efbc7a76473f703ad3d1d980532a51ce4f5ccae4ca789122356136fff705c6"
+    },
+    "_meta/EMBEDDED-MEDIA-READABILITY-2026-10-13.json": {
+      "bytes": 16122,
+      "sha256": "623c95e0ee271df35565d933df8f083b40b407575b4239715dfa092f67a691e2"
+    },
+    "_recovery/native-embedded/MANIFEST.json": {
+      "bytes": 36457,
+      "sha256": "86eb8f7ce17520937f9cb647035ea4ab67a6ca941ecaca046c6ea15be5306f1c"
+    }
+  }
+}

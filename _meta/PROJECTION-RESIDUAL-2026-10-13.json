@@ -1,0 +1,4810 @@
+{
+  "scope": "The 46 divergences recorded in CURRENT-TEXT-COMPARISON-2026-10-13.json only.",
+  "classifications": [
+    {
+      "classification": "embedded_object_placeholders_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            19,
+            19
+          ],
+          "cache_span": [
+            19,
+            21
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " #"
+        }
+      ],
+      "embedded_objects": 1,
+      "rich_fidelity_certified": false,
+      "uuid": "9B4D0D44-6471-44DD-B737-C06F5A87E263",
+      "source_path": "_recovery/native-references/9B4D0D44-6471-44DD-B737-C06F5A87E263/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 1786353,
+        "sha256": "98edf06e9d607276560643942fc9154fdc3d96db67f054b1f558bc2b546e23dd"
+      },
+      "working_snapshot_path": "--- LUDIVINE ---/INBOX LUDIVINE/Untitled (9B4D0D44).md"
+    },
+    {
+      "classification": "list_labels_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            0,
+            0
+          ],
+          "cache_span": [
+            0,
+            2
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        }
+      ],
+      "embedded_objects": 0,
+      "rich_fidelity_certified": false,
+      "uuid": "5120AEA6-A760-4568-8EAF-DB690E6C07D4",
+      "source_path": "_recovery/native-references/5120AEA6-A760-4568-8EAF-DB690E6C07D4/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 1760,
+        "sha256": "9c123795c94475a962ec3ffd4332aea1b2a7cd3d3e90caccab7e14d7e36db338"
+      },
+      "working_snapshot_path": "--- LUDIVINE ---/INBOX LUDIVINE/Untitled (5120AEA6).md"
+    },
+    {
+      "classification": "list_labels_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            0,
+            0
+          ],
+          "cache_span": [
+            0,
+            2
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            26,
+            26
+          ],
+          "cache_span": [
+            28,
+            30
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            302,
+            302
+          ],
+          "cache_span": [
+            306,
+            308
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            318,
+            318
+          ],
+          "cache_span": [
+            324,
+            326
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            427,
+            427
+          ],
+          "cache_span": [
+            435,
+            437
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            542,
+            542
+          ],
+          "cache_span": [
+            552,
+            554
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            595,
+            595
+          ],
+          "cache_span": [
+            607,
+            609
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            637,
+            637
+          ],
+          "cache_span": [
+            651,
+            653
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            713,
+            713
+          ],
+          "cache_span": [
+            729,
+            731
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            974,
+            974
+          ],
+          "cache_span": [
+            992,
+            994
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1111,
+            1111
+          ],
+          "cache_span": [
+            1131,
+            1133
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1191,
+            1191
+          ],
+          "cache_span": [
+            1213,
+            1215
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1369,
+            1369
+          ],
+          "cache_span": [
+            1393,
+            1395
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1392,
+            1392
+          ],
+          "cache_span": [
+            1418,
+            1420
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1702,
+            1702
+          ],
+          "cache_span": [
+            1730,
+            1732
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1853,
+            1853
+          ],
+          "cache_span": [
+            1883,
+            1885
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            2235,
+            2235
+          ],
+          "cache_span": [
+            2267,
+            2269
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            2496,
+            2496
+          ],
+          "cache_span": [
+            2530,
+            2532
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        }
+      ],
+      "embedded_objects": 0,
+      "rich_fidelity_certified": false,
+      "uuid": "20C1A585-8595-4D67-BE67-9B9AEBB22C6D",
+      "source_path": "_recovery/native-references/20C1A585-8595-4D67-BE67-9B9AEBB22C6D/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 5063,
+        "sha256": "4ddf4dacb00b91dbb7abd9631ba9abb53803639c7345b367f88b15149fe098e9"
+      },
+      "working_snapshot_path": "--- LUDIVINE ---/INBOX LUDIVINE/Untitled (20C1A585).md"
+    },
+    {
+      "classification": "embedded_object_placeholders_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            12,
+            12
+          ],
+          "cache_span": [
+            12,
+            14
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " #"
+        }
+      ],
+      "embedded_objects": 1,
+      "rich_fidelity_certified": false,
+      "uuid": "D2C764FF-A4EF-4E16-AE30-52423DC1A59D",
+      "source_path": "_recovery/native-references/D2C764FF-A4EF-4E16-AE30-52423DC1A59D/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 412660,
+        "sha256": "0bd3c3af419bd88b1d637cc1af24d0d1e7be4925fc36db641170d3e1a3d2876e"
+      },
+      "working_snapshot_path": "--- LUDIVINE ---/INBOX LUDIVINE/Untitled (D2C764FF).md"
+    },
+    {
+      "classification": "embedded_object_placeholders_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            395,
+            395
+          ],
+          "cache_span": [
+            395,
+            396
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "#"
+        }
+      ],
+      "embedded_objects": 1,
+      "rich_fidelity_certified": false,
+      "uuid": "AC1AD43E-476B-451E-8A49-EA0BD6A7984C",
+      "source_path": "_recovery/native-references/AC1AD43E-476B-451E-8A49-EA0BD6A7984C/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 376486,
+        "sha256": "aa2705e9134a29d6028d1326d0f33c63d21e6819e98f815338d3b24214a3f901"
+      },
+      "working_snapshot_path": "--- LUDIVINE ---/INBOX LUDIVINE/Untitled (AC1AD43E).md"
+    },
+    {
+      "classification": "embedded_object_placeholders_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            215,
+            215
+          ],
+          "cache_span": [
+            215,
+            217
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "# "
+        }
+      ],
+      "embedded_objects": 1,
+      "rich_fidelity_certified": false,
+      "uuid": "0B81CCFD-1BA9-4FAE-8B7B-800AD65FEBC7",
+      "source_path": "_recovery/native-references/0B81CCFD-1BA9-4FAE-8B7B-800AD65FEBC7/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 1941982,
+        "sha256": "fe775ee27d2cdc3d996123f307a378d085f0008fd76fd572c6ac1e94ba09dd05"
+      },
+      "working_snapshot_path": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/A. PARATEXTE — OUVERTURE/LA RENCONTRE (Introduction)/Fenêtre/Heureuse, Fenêtre.md"
+    },
+    {
+      "classification": "embedded_object_placeholders_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            44,
+            44
+          ],
+          "cache_span": [
+            44,
+            46
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " #"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            289,
+            289
+          ],
+          "cache_span": [
+            291,
+            293
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "# "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            329,
+            329
+          ],
+          "cache_span": [
+            333,
+            335
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " #"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            388,
+            388
+          ],
+          "cache_span": [
+            394,
+            396
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "# "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            446,
+            446
+          ],
+          "cache_span": [
+            454,
+            456
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " #"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            509,
+            509
+          ],
+          "cache_span": [
+            519,
+            521
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " #"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            577,
+            577
+          ],
+          "cache_span": [
+            589,
+            590
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "#"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            634,
+            634
+          ],
+          "cache_span": [
+            647,
+            649
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " #"
+        }
+      ],
+      "embedded_objects": 8,
+      "rich_fidelity_certified": false,
+      "uuid": "10F62B67-45C5-4AE5-89D4-809CFF466F05",
+      "source_path": "_recovery/native-references/10F62B67-45C5-4AE5-89D4-809CFF466F05/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 213847,
+        "sha256": "a4709a0cfa99578e1fd003d804f104bf93f88b45bbfd2c3c4c87a6b890c8fb07"
+      },
+      "working_snapshot_path": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/B. DÉCLENCHEMENT - DESCENTE/LA GRANDE CHUTE/Croissance - forme/Flocon de Koch - Fractal.md"
+    },
+    {
+      "classification": "embedded_object_placeholders_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            0,
+            0
+          ],
+          "cache_span": [
+            0,
+            12
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "# # ## # # #"
+        }
+      ],
+      "embedded_objects": 7,
+      "rich_fidelity_certified": false,
+      "uuid": "0B02A8EC-54AA-43CF-B4FE-C5DAC2676185",
+      "source_path": "_recovery/native-references/0B02A8EC-54AA-43CF-B4FE-C5DAC2676185/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 17518456,
+        "sha256": "ad2a678a1f799f2cb62b299cb316a852fa5356ae8c8ac7f81dc079defafb1a10"
+      },
+      "working_snapshot_path": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/B. DÉCLENCHEMENT - DESCENTE/LA GRANDE CHUTE/Croissance - forme/Scans & images.md"
+    },
+    {
+      "classification": "embedded_object_placeholders_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            76,
+            76
+          ],
+          "cache_span": [
+            76,
+            80
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " # #"
+        }
+      ],
+      "embedded_objects": 2,
+      "rich_fidelity_certified": false,
+      "uuid": "D0135080-BF11-4D83-A6C0-2592A4F109C5",
+      "source_path": "_recovery/native-references/D0135080-BF11-4D83-A6C0-2592A4F109C5/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 2408317,
+        "sha256": "93353a844524a2cd6f1aa8ab72dab5c1c7d7afcea6318efc6a4f4532c302a315"
+      },
+      "working_snapshot_path": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/C. TRAVERSÉES - MONDES/LA TOILE D'ARAIGNEE (2 histoires)/_LA TOILE D'ARAIGNEE (2 histoires).md"
+    },
+    {
+      "classification": "embedded_object_placeholders_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            0,
+            0
+          ],
+          "cache_span": [
+            0,
+            1
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "#"
+        }
+      ],
+      "embedded_objects": 1,
+      "rich_fidelity_certified": false,
+      "uuid": "C17AC6B0-1245-4EBA-A4C4-100D42F4F886",
+      "source_path": "_recovery/native-references/C17AC6B0-1245-4EBA-A4C4-100D42F4F886/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 1679455,
+        "sha256": "0a3cc1d3e644d15fbe9fc5b81c0102ec823df0ea87346c70d4d857466a2a587a"
+      },
+      "working_snapshot_path": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/C. TRAVERSÉES - MONDES/LA TOILE D'ARAIGNEE (2 histoires)/Synopsis/1. le nuage de terre/_1. le nuage de terre.md"
+    },
+    {
+      "classification": "embedded_object_placeholders_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            0,
+            0
+          ],
+          "cache_span": [
+            0,
+            1
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "#"
+        }
+      ],
+      "embedded_objects": 1,
+      "rich_fidelity_certified": false,
+      "uuid": "AF9AE218-911C-49EB-8E0F-5E99DD64D875",
+      "source_path": "_recovery/native-references/AF9AE218-911C-49EB-8E0F-5E99DD64D875/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 1175808,
+        "sha256": "95e0984ac20bfa70c4da774544adc318d8047c68e2acb445deb5cf2cb3923ab1"
+      },
+      "working_snapshot_path": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/C. TRAVERSÉES - MONDES/LA TOILE D'ARAIGNEE (2 histoires)/Synopsis/2. Le palais des glaces/_2. Le palais des glaces.md"
+    },
+    {
+      "classification": "list_labels_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            0,
+            0
+          ],
+          "cache_span": [
+            0,
+            1
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "•"
+        }
+      ],
+      "embedded_objects": 0,
+      "rich_fidelity_certified": false,
+      "uuid": "B4A8949C-C14C-40C0-B52F-C2220DD4C784",
+      "source_path": "_recovery/native-references/B4A8949C-C14C-40C0-B52F-C2220DD4C784/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 653,
+        "sha256": "a4393d8e4f4c91e80147448d48565055341ff93d9b4e7b4237b67f3ae7fe009d"
+      },
+      "working_snapshot_path": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/C. TRAVERSÉES - MONDES/LA TOILE D'ARAIGNEE (2 histoires)/Synopsis/2. Le palais des glaces/Les miroirs du monde (les reflets du monde).md"
+    },
+    {
+      "classification": "embedded_object_placeholders_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            76,
+            76
+          ],
+          "cache_span": [
+            76,
+            80
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " # #"
+        }
+      ],
+      "embedded_objects": 2,
+      "rich_fidelity_certified": false,
+      "uuid": "5E798B30-CD79-425A-8ED7-DE4F74B8854B",
+      "source_path": "_recovery/native-references/5E798B30-CD79-425A-8ED7-DE4F74B8854B/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 2408317,
+        "sha256": "d27c3306ad723ae67cec888e7c94dc185dd1a96b1adbb32e841933d290d96e3b"
+      },
+      "working_snapshot_path": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/C. TRAVERSÉES - MONDES/LA TOILE D'ARAIGNEE (2 histoires)/Le miroir du monde/_Le miroir du monde.md"
+    },
+    {
+      "classification": "embedded_object_placeholders_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            41,
+            41
+          ],
+          "cache_span": [
+            41,
+            43
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " #"
+        }
+      ],
+      "embedded_objects": 1,
+      "rich_fidelity_certified": false,
+      "uuid": "9178FC3C-B944-4187-8A95-D94E16460821",
+      "source_path": "_recovery/native-references/9178FC3C-B944-4187-8A95-D94E16460821/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 797501,
+        "sha256": "1821dcb02964a740bfcc690779bffa3984fdc9b45641f957326ca49551d13d98"
+      },
+      "working_snapshot_path": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/C. TRAVERSÉES - MONDES/LE CHANT DU RUISSEAU/_LE CHANT DU RUISSEAU.md"
+    },
+    {
+      "classification": "embedded_object_placeholders_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            41,
+            41
+          ],
+          "cache_span": [
+            41,
+            43
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " #"
+        }
+      ],
+      "embedded_objects": 1,
+      "rich_fidelity_certified": false,
+      "uuid": "E1CC1A86-7345-4903-BBB7-469D7C697304",
+      "source_path": "_recovery/native-references/E1CC1A86-7345-4903-BBB7-469D7C697304/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 797501,
+        "sha256": "1821dcb02964a740bfcc690779bffa3984fdc9b45641f957326ca49551d13d98"
+      },
+      "working_snapshot_path": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/C. TRAVERSÉES - MONDES/LE CHANT DU RUISSEAU/l'art de sculpter les rivières.md"
+    },
+    {
+      "classification": "embedded_object_placeholders_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            530,
+            530
+          ],
+          "cache_span": [
+            530,
+            532
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " #"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            2025,
+            2025
+          ],
+          "cache_span": [
+            2027,
+            2029
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " #"
+        }
+      ],
+      "embedded_objects": 2,
+      "rich_fidelity_certified": false,
+      "uuid": "373E74EA-545C-43C3-B7CD-7670FF8EC317",
+      "source_path": "_recovery/native-references/373E74EA-545C-43C3-B7CD-7670FF8EC317/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 2210341,
+        "sha256": "5551885c042fa5e9a81ce258f03ee01b187def6a097f8460317f2d1482edafec"
+      },
+      "working_snapshot_path": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/C. TRAVERSÉES - MONDES/LES TROUS NOIRS DE RIVIERES/_LES TROUS NOIRS DE RIVIERES.md"
+    },
+    {
+      "classification": "embedded_object_placeholders_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            0,
+            0
+          ],
+          "cache_span": [
+            0,
+            2
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "# "
+        }
+      ],
+      "embedded_objects": 1,
+      "rich_fidelity_certified": false,
+      "uuid": "0C77EB15-4026-4B6E-A1C5-1927F9D6279C",
+      "source_path": "_recovery/native-references/0C77EB15-4026-4B6E-A1C5-1927F9D6279C/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 418297,
+        "sha256": "ad89128165bae01170976183c00420624ca24cd16b4bfa1591f9be380b212f09"
+      },
+      "working_snapshot_path": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/F. TRANSMUTATION - INTÉGRATION/L'ARC EN CIEL - (CONSCIENCE ET PRESENCE)/Téléportation arc-en-ciel.md"
+    },
+    {
+      "classification": "embedded_object_placeholders_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            506,
+            506
+          ],
+          "cache_span": [
+            506,
+            508
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " #"
+        }
+      ],
+      "embedded_objects": 1,
+      "rich_fidelity_certified": false,
+      "uuid": "995F77BF-4B35-4E1E-83A6-9AB686F85461",
+      "source_path": "_recovery/native-references/995F77BF-4B35-4E1E-83A6-9AB686F85461/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 5229632,
+        "sha256": "56c25a67eb802f2b5cab18396d118034962d3ab736f5a988307cadb0dec7924c"
+      },
+      "working_snapshot_path": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/G. CLÔTURE - PASSAGE/LE CADEAU D'ADIEUX (MORT - CONCLUSION)/Cadeau d'adieux/Fin... (-).md"
+    },
+    {
+      "classification": "embedded_object_placeholders_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            716,
+            716
+          ],
+          "cache_span": [
+            716,
+            719
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " ##"
+        }
+      ],
+      "embedded_objects": 2,
+      "rich_fidelity_certified": false,
+      "uuid": "3F639EE3-B308-4AA0-9794-20629EBAD3B0",
+      "source_path": "_recovery/native-references/3F639EE3-B308-4AA0-9794-20629EBAD3B0/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 530801,
+        "sha256": "43151971bc9b9e2c7a6966d79578e4b33154b804499a942feacc8d02d7a83985"
+      },
+      "working_snapshot_path": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/H. PARATEXTE — FERMETURE/I. ANNEXES - HORS-RÉCIT/ZEBULON.md"
+    },
+    {
+      "classification": "embedded_object_placeholders_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            135,
+            135
+          ],
+          "cache_span": [
+            135,
+            137
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " #"
+        }
+      ],
+      "embedded_objects": 1,
+      "rich_fidelity_certified": false,
+      "uuid": "2E70B89F-4835-41CF-BE5F-F7B89088D4C7",
+      "source_path": "_recovery/native-references/2E70B89F-4835-41CF-BE5F-F7B89088D4C7/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 483772,
+        "sha256": "62e602464e385cadcdab0652bb6786f6a611b65cdb598415f660020a8bc33328"
+      },
+      "working_snapshot_path": "--- LUDIVINE ---/EAU/HISTOIRES (EAU)/H. PARATEXTE — FERMETURE/Back Cover.md"
+    },
+    {
+      "classification": "list_labels_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            0,
+            0
+          ],
+          "cache_span": [
+            0,
+            2
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "◆ "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            13,
+            13
+          ],
+          "cache_span": [
+            15,
+            17
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " ◆"
+        }
+      ],
+      "embedded_objects": 0,
+      "rich_fidelity_certified": false,
+      "uuid": "3E6D9C45-8A63-4122-A054-A1C76938E69C",
+      "source_path": "_recovery/native-references/3E6D9C45-8A63-4122-A054-A1C76938E69C/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 753,
+        "sha256": "65b205681699b59a6135958d11046a71dd23f3ed97510656b2cad95bafe4216f"
+      },
+      "working_snapshot_path": "--- LUDIVINE ---/AIR - VENT/Mots forts (AIR).md"
+    },
+    {
+      "classification": "embedded_object_placeholders_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            0,
+            0
+          ],
+          "cache_span": [
+            0,
+            1
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "#"
+        }
+      ],
+      "embedded_objects": 1,
+      "rich_fidelity_certified": false,
+      "uuid": "01CD0DC7-04B1-42DE-A50F-37EA94344CB9",
+      "source_path": "_recovery/native-references/01CD0DC7-04B1-42DE-A50F-37EA94344CB9/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 2769623,
+        "sha256": "707c9ca1a47be957b9e5d2c4d40fbec148facf116c3fb6d70be6c9d3f4954630"
+      },
+      "working_snapshot_path": "--- LUDIVINE ---/ETHER - LUMIERE (Arc en ciel)/HISTOIRES (ETHER)/InfoWeb - from Info to Form.md"
+    },
+    {
+      "classification": "embedded_object_placeholders_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            0,
+            0
+          ],
+          "cache_span": [
+            0,
+            1
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "#"
+        }
+      ],
+      "embedded_objects": 1,
+      "rich_fidelity_certified": false,
+      "uuid": "B8651AB9-C464-4A95-9BAB-7E8330F757ED",
+      "source_path": "_recovery/native-references/B8651AB9-C464-4A95-9BAB-7E8330F757ED/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 3553097,
+        "sha256": "f6e6cd699abc93c7a20c10a4a3779508e0281a798985c29b851095a28e6c771b"
+      },
+      "working_snapshot_path": "--- LUDIVINE ---/ETHER - LUMIERE (Arc en ciel)/HISTOIRES (ETHER)/Espace dedans-dehors de forme - intouché.md"
+    },
+    {
+      "classification": "embedded_object_placeholders_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            0,
+            0
+          ],
+          "cache_span": [
+            0,
+            1
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "#"
+        }
+      ],
+      "embedded_objects": 1,
+      "rich_fidelity_certified": false,
+      "uuid": "513110A3-0204-470A-A2A8-4F0E86A1FCE2",
+      "source_path": "_recovery/native-references/513110A3-0204-470A-A2A8-4F0E86A1FCE2/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 2392777,
+        "sha256": "ed54fd2330f358b1d8ebcd430383108c3d1fece02e36cc39732547ae90ed1fbb"
+      },
+      "working_snapshot_path": "--- LUDIVINE ---/ETHER - LUMIERE (Arc en ciel)/HISTOIRES (ETHER)/Forme n'existe pas.md"
+    },
+    {
+      "classification": "embedded_object_placeholders_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            233,
+            233
+          ],
+          "cache_span": [
+            233,
+            235
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "# "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            438,
+            438
+          ],
+          "cache_span": [
+            440,
+            442
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " #"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1975,
+            1975
+          ],
+          "cache_span": [
+            1979,
+            1981
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "# "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            3380,
+            3380
+          ],
+          "cache_span": [
+            3386,
+            3388
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " #"
+        }
+      ],
+      "embedded_objects": 4,
+      "rich_fidelity_certified": false,
+      "uuid": "471F9C18-7941-4C2C-B15A-064310632589",
+      "source_path": "_recovery/native-references/471F9C18-7941-4C2C-B15A-064310632589/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 3517939,
+        "sha256": "da8447e096f773c27b81322fbb0ad91148246b27802b785cdd75d7af79e4b124"
+      },
+      "working_snapshot_path": "--- LUDIVINE ---/(AUTRES LIVRES)/The Divine Fairy tales/Ferdinand la grenouille-sautante.md"
+    },
+    {
+      "classification": "scrivener_heading_tags_and_list_labels_only",
+      "operations": [
+        {
+          "operation": "delete",
+          "plain_span": [
+            0,
+            11
+          ],
+          "cache_span": [
+            0,
+            0
+          ],
+          "plain_fragment": "<$Scr_H::1>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            27,
+            39
+          ],
+          "cache_span": [
+            16,
+            16
+          ],
+          "plain_fragment": "<!$Scr_H::1>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            193,
+            204
+          ],
+          "cache_span": [
+            170,
+            170
+          ],
+          "plain_fragment": "<$Scr_H::2>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            255,
+            267
+          ],
+          "cache_span": [
+            221,
+            221
+          ],
+          "plain_fragment": "<!$Scr_H::2>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            291,
+            302
+          ],
+          "cache_span": [
+            245,
+            245
+          ],
+          "plain_fragment": "<$Scr_H::3>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "replace",
+          "plain_span": [
+            319,
+            331
+          ],
+          "cache_span": [
+            262,
+            264
+          ],
+          "plain_fragment": "<!$Scr_H::3>",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            357,
+            357
+          ],
+          "cache_span": [
+            290,
+            292
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            393,
+            393
+          ],
+          "cache_span": [
+            328,
+            330
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            422,
+            422
+          ],
+          "cache_span": [
+            359,
+            361
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            530,
+            530
+          ],
+          "cache_span": [
+            469,
+            471
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            537,
+            537
+          ],
+          "cache_span": [
+            478,
+            480
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            540,
+            540
+          ],
+          "cache_span": [
+            483,
+            485
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            545,
+            545
+          ],
+          "cache_span": [
+            490,
+            492
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            556,
+            556
+          ],
+          "cache_span": [
+            503,
+            505
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            652,
+            663
+          ],
+          "cache_span": [
+            601,
+            601
+          ],
+          "plain_fragment": "<$Scr_H::3>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            676,
+            688
+          ],
+          "cache_span": [
+            614,
+            614
+          ],
+          "plain_fragment": "<!$Scr_H::3>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            708,
+            719
+          ],
+          "cache_span": [
+            634,
+            634
+          ],
+          "plain_fragment": "<$Scr_H::2>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            752,
+            764
+          ],
+          "cache_span": [
+            667,
+            667
+          ],
+          "plain_fragment": "<!$Scr_H::2>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            775,
+            775
+          ],
+          "cache_span": [
+            678,
+            680
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            791,
+            791
+          ],
+          "cache_span": [
+            696,
+            698
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            805,
+            805
+          ],
+          "cache_span": [
+            712,
+            714
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            946,
+            957
+          ],
+          "cache_span": [
+            855,
+            855
+          ],
+          "plain_fragment": "<$Scr_H::3>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            968,
+            980
+          ],
+          "cache_span": [
+            866,
+            866
+          ],
+          "plain_fragment": "<!$Scr_H::3>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            995,
+            995
+          ],
+          "cache_span": [
+            881,
+            883
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1007,
+            1007
+          ],
+          "cache_span": [
+            895,
+            897
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            1105,
+            1116
+          ],
+          "cache_span": [
+            995,
+            995
+          ],
+          "plain_fragment": "<$Scr_H::2>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "replace",
+          "plain_span": [
+            1163,
+            1175
+          ],
+          "cache_span": [
+            1042,
+            1044
+          ],
+          "plain_fragment": "<!$Scr_H::2>",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1205,
+            1205
+          ],
+          "cache_span": [
+            1074,
+            1076
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1215,
+            1215
+          ],
+          "cache_span": [
+            1086,
+            1088
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1239,
+            1239
+          ],
+          "cache_span": [
+            1112,
+            1114
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            1364,
+            1375
+          ],
+          "cache_span": [
+            1239,
+            1239
+          ],
+          "plain_fragment": "<$Scr_H::2>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "replace",
+          "plain_span": [
+            1404,
+            1416
+          ],
+          "cache_span": [
+            1268,
+            1270
+          ],
+          "plain_fragment": "<!$Scr_H::2>",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            1453,
+            1464
+          ],
+          "cache_span": [
+            1307,
+            1307
+          ],
+          "plain_fragment": "<$Scr_H::3>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            1474,
+            1486
+          ],
+          "cache_span": [
+            1317,
+            1317
+          ],
+          "plain_fragment": "<!$Scr_H::3>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1518,
+            1518
+          ],
+          "cache_span": [
+            1349,
+            1351
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1528,
+            1528
+          ],
+          "cache_span": [
+            1361,
+            1363
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1541,
+            1541
+          ],
+          "cache_span": [
+            1376,
+            1378
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1545,
+            1545
+          ],
+          "cache_span": [
+            1382,
+            1384
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1551,
+            1551
+          ],
+          "cache_span": [
+            1390,
+            1392
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            1731,
+            1742
+          ],
+          "cache_span": [
+            1572,
+            1572
+          ],
+          "plain_fragment": "<$Scr_H::2>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            1771,
+            1783
+          ],
+          "cache_span": [
+            1601,
+            1601
+          ],
+          "plain_fragment": "<!$Scr_H::2>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1801,
+            1801
+          ],
+          "cache_span": [
+            1619,
+            1621
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1805,
+            1805
+          ],
+          "cache_span": [
+            1625,
+            1627
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            1836,
+            1847
+          ],
+          "cache_span": [
+            1658,
+            1658
+          ],
+          "plain_fragment": "<$Scr_H::3>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            1859,
+            1871
+          ],
+          "cache_span": [
+            1670,
+            1670
+          ],
+          "plain_fragment": "<!$Scr_H::3>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1882,
+            1882
+          ],
+          "cache_span": [
+            1681,
+            1683
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1900,
+            1900
+          ],
+          "cache_span": [
+            1701,
+            1703
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            2016,
+            2027
+          ],
+          "cache_span": [
+            1819,
+            1819
+          ],
+          "plain_fragment": "<$Scr_H::2>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "replace",
+          "plain_span": [
+            2054,
+            2066
+          ],
+          "cache_span": [
+            1846,
+            1848
+          ],
+          "plain_fragment": "<!$Scr_H::2>",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            2089,
+            2089
+          ],
+          "cache_span": [
+            1871,
+            1873
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            2141,
+            2141
+          ],
+          "cache_span": [
+            1925,
+            1927
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            2268,
+            2279
+          ],
+          "cache_span": [
+            2054,
+            2054
+          ],
+          "plain_fragment": "<$Scr_H::2>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "replace",
+          "plain_span": [
+            2295,
+            2307
+          ],
+          "cache_span": [
+            2070,
+            2072
+          ],
+          "plain_fragment": "<!$Scr_H::2>",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            2327,
+            2327
+          ],
+          "cache_span": [
+            2092,
+            2094
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            2383,
+            2394
+          ],
+          "cache_span": [
+            2150,
+            2150
+          ],
+          "plain_fragment": "<$Scr_H::2>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "replace",
+          "plain_span": [
+            2436,
+            2448
+          ],
+          "cache_span": [
+            2192,
+            2194
+          ],
+          "plain_fragment": "<!$Scr_H::2>",
+          "cache_fragment": " 1"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            2494,
+            2494
+          ],
+          "cache_span": [
+            2240,
+            2242
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "2 "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            2528,
+            2528
+          ],
+          "cache_span": [
+            2276,
+            2278
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " 3"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            2583,
+            2583
+          ],
+          "cache_span": [
+            2333,
+            2335
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " 4"
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            2657,
+            2668
+          ],
+          "cache_span": [
+            2409,
+            2409
+          ],
+          "plain_fragment": "<$Scr_H::1>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            2721,
+            2733
+          ],
+          "cache_span": [
+            2462,
+            2462
+          ],
+          "plain_fragment": "<!$Scr_H::1>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            2853,
+            2864
+          ],
+          "cache_span": [
+            2582,
+            2582
+          ],
+          "plain_fragment": "<$Scr_H::2>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            2911,
+            2923
+          ],
+          "cache_span": [
+            2629,
+            2629
+          ],
+          "plain_fragment": "<!$Scr_H::2>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            3180,
+            3191
+          ],
+          "cache_span": [
+            2886,
+            2886
+          ],
+          "plain_fragment": "<$Scr_H::2>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            3237,
+            3249
+          ],
+          "cache_span": [
+            2932,
+            2932
+          ],
+          "plain_fragment": "<!$Scr_H::2>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            3342,
+            3342
+          ],
+          "cache_span": [
+            3025,
+            3027
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            3379,
+            3379
+          ],
+          "cache_span": [
+            3064,
+            3066
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            3435,
+            3446
+          ],
+          "cache_span": [
+            3122,
+            3122
+          ],
+          "plain_fragment": "<$Scr_H::2>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            3481,
+            3493
+          ],
+          "cache_span": [
+            3157,
+            3157
+          ],
+          "plain_fragment": "<!$Scr_H::2>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            3656,
+            3656
+          ],
+          "cache_span": [
+            3320,
+            3322
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            3676,
+            3676
+          ],
+          "cache_span": [
+            3342,
+            3344
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            3694,
+            3694
+          ],
+          "cache_span": [
+            3362,
+            3364
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            3734,
+            3745
+          ],
+          "cache_span": [
+            3404,
+            3404
+          ],
+          "plain_fragment": "<$Scr_H::2>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            3762,
+            3774
+          ],
+          "cache_span": [
+            3421,
+            3421
+          ],
+          "plain_fragment": "<!$Scr_H::2>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            3839,
+            3839
+          ],
+          "cache_span": [
+            3486,
+            3488
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            3861,
+            3861
+          ],
+          "cache_span": [
+            3510,
+            3512
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            3892,
+            3892
+          ],
+          "cache_span": [
+            3543,
+            3545
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            3966,
+            3977
+          ],
+          "cache_span": [
+            3619,
+            3619
+          ],
+          "plain_fragment": "<$Scr_H::2>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            4022,
+            4034
+          ],
+          "cache_span": [
+            3664,
+            3664
+          ],
+          "plain_fragment": "<!$Scr_H::2>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            4104,
+            4104
+          ],
+          "cache_span": [
+            3734,
+            3736
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            4127,
+            4127
+          ],
+          "cache_span": [
+            3759,
+            3761
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            4156,
+            4156
+          ],
+          "cache_span": [
+            3790,
+            3792
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            4235,
+            4246
+          ],
+          "cache_span": [
+            3871,
+            3871
+          ],
+          "plain_fragment": "<$Scr_H::2>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            4271,
+            4283
+          ],
+          "cache_span": [
+            3896,
+            3896
+          ],
+          "plain_fragment": "<!$Scr_H::2>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            4411,
+            4422
+          ],
+          "cache_span": [
+            4024,
+            4024
+          ],
+          "plain_fragment": "<$Scr_H::2>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            4455,
+            4467
+          ],
+          "cache_span": [
+            4057,
+            4057
+          ],
+          "plain_fragment": "<!$Scr_H::2>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            4576,
+            4576
+          ],
+          "cache_span": [
+            4166,
+            4168
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "1 "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            4587,
+            4587
+          ],
+          "cache_span": [
+            4179,
+            4181
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " 2"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            4600,
+            4600
+          ],
+          "cache_span": [
+            4194,
+            4196
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " 3"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            4629,
+            4629
+          ],
+          "cache_span": [
+            4225,
+            4227
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "4 "
+        }
+      ],
+      "embedded_objects": 0,
+      "rich_fidelity_certified": false,
+      "uuid": "2057F999-6716-47B0-A463-8B003F760CD5",
+      "source_path": "_recovery/native-references/2057F999-6716-47B0-A463-8B003F760CD5/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 26184,
+        "sha256": "ddea50a13f4586a5a79e8cebb67f8e83c99ea2ded4c92b83d22757342d782b67"
+      },
+      "working_snapshot_path": "--- MULTIMEDIA & RESEARCH ---/Histoires (idées)/Untitled/_Untitled.md"
+    },
+    {
+      "classification": "scrivener_heading_tags_and_list_labels_only",
+      "operations": [
+        {
+          "operation": "delete",
+          "plain_span": [
+            0,
+            11
+          ],
+          "cache_span": [
+            0,
+            0
+          ],
+          "plain_fragment": "<$Scr_H::1>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            27,
+            39
+          ],
+          "cache_span": [
+            16,
+            16
+          ],
+          "plain_fragment": "<!$Scr_H::1>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            241,
+            252
+          ],
+          "cache_span": [
+            218,
+            218
+          ],
+          "plain_fragment": "<$Scr_H::2>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            289,
+            312
+          ],
+          "cache_span": [
+            255,
+            255
+          ],
+          "plain_fragment": "<!$Scr_H::2><$Scr_H::3>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            318,
+            330
+          ],
+          "cache_span": [
+            261,
+            261
+          ],
+          "plain_fragment": "<!$Scr_H::3>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            346,
+            357
+          ],
+          "cache_span": [
+            277,
+            277
+          ],
+          "plain_fragment": "<$Scr_H::3>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            367,
+            379
+          ],
+          "cache_span": [
+            287,
+            287
+          ],
+          "plain_fragment": "<!$Scr_H::3>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            1108,
+            1119
+          ],
+          "cache_span": [
+            1016,
+            1016
+          ],
+          "plain_fragment": "<$Scr_H::2>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            1146,
+            1170
+          ],
+          "cache_span": [
+            1043,
+            1043
+          ],
+          "plain_fragment": "<!$Scr_H::2> <$Scr_H::3>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            1203,
+            1215
+          ],
+          "cache_span": [
+            1076,
+            1076
+          ],
+          "plain_fragment": "<!$Scr_H::3>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            1709,
+            1720
+          ],
+          "cache_span": [
+            1570,
+            1570
+          ],
+          "plain_fragment": "<$Scr_H::3>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            1751,
+            1763
+          ],
+          "cache_span": [
+            1601,
+            1601
+          ],
+          "plain_fragment": "<!$Scr_H::3>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            2233,
+            2244
+          ],
+          "cache_span": [
+            2071,
+            2071
+          ],
+          "plain_fragment": "<$Scr_H::3>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            2310,
+            2322
+          ],
+          "cache_span": [
+            2137,
+            2137
+          ],
+          "plain_fragment": "<!$Scr_H::3>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            2870,
+            2881
+          ],
+          "cache_span": [
+            2685,
+            2685
+          ],
+          "plain_fragment": "<$Scr_H::3>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            2943,
+            2955
+          ],
+          "cache_span": [
+            2747,
+            2747
+          ],
+          "plain_fragment": "<!$Scr_H::3>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            4145,
+            4156
+          ],
+          "cache_span": [
+            3937,
+            3937
+          ],
+          "plain_fragment": "<$Scr_H::2>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            4208,
+            4221
+          ],
+          "cache_span": [
+            3989,
+            3989
+          ],
+          "plain_fragment": " <!$Scr_H::2>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            4838,
+            4849
+          ],
+          "cache_span": [
+            4606,
+            4606
+          ],
+          "plain_fragment": "<$Scr_H::2>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            4902,
+            4925
+          ],
+          "cache_span": [
+            4659,
+            4659
+          ],
+          "plain_fragment": "<!$Scr_H::2><$Scr_H::3>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            4965,
+            4977
+          ],
+          "cache_span": [
+            4699,
+            4699
+          ],
+          "plain_fragment": "<!$Scr_H::3>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            5599,
+            5610
+          ],
+          "cache_span": [
+            5321,
+            5321
+          ],
+          "plain_fragment": "<$Scr_H::3>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            5670,
+            5682
+          ],
+          "cache_span": [
+            5381,
+            5381
+          ],
+          "plain_fragment": "<!$Scr_H::3>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            7912,
+            7923
+          ],
+          "cache_span": [
+            7611,
+            7611
+          ],
+          "plain_fragment": "<$Scr_H::3>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            7957,
+            7969
+          ],
+          "cache_span": [
+            7645,
+            7645
+          ],
+          "plain_fragment": "<!$Scr_H::3>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            8405,
+            8416
+          ],
+          "cache_span": [
+            8081,
+            8081
+          ],
+          "plain_fragment": "<$Scr_H::3>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            8458,
+            8470
+          ],
+          "cache_span": [
+            8123,
+            8123
+          ],
+          "plain_fragment": "<!$Scr_H::3>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            9441,
+            9452
+          ],
+          "cache_span": [
+            9094,
+            9094
+          ],
+          "plain_fragment": "<$Scr_H::3>",
+          "cache_fragment": ""
+        },
+        {
+          "operation": "delete",
+          "plain_span": [
+            9471,
+            9483
+          ],
+          "cache_span": [
+            9113,
+            9113
+          ],
+          "plain_fragment": "<!$Scr_H::3>",
+          "cache_fragment": ""
+        }
+      ],
+      "embedded_objects": 0,
+      "rich_fidelity_certified": false,
+      "uuid": "719107FD-0897-4BB2-A215-6A162704DFBE",
+      "source_path": "_recovery/native-references/719107FD-0897-4BB2-A215-6A162704DFBE/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 24687,
+        "sha256": "3a1d473b3a164de95d8bef66b6fe74b210d4153408741d676f8c5ff88096628e"
+      },
+      "working_snapshot_path": "--- MULTIMEDIA & RESEARCH ---/Histoires (idées)/Untitled/Untitled (719107FD).md"
+    },
+    {
+      "classification": "embedded_object_placeholders_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            0,
+            0
+          ],
+          "cache_span": [
+            0,
+            2
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "##"
+        }
+      ],
+      "embedded_objects": 2,
+      "rich_fidelity_certified": false,
+      "uuid": "7AAD6A29-F530-49C8-A4F5-5744E6EAECA7",
+      "source_path": "_recovery/native-references/7AAD6A29-F530-49C8-A4F5-5744E6EAECA7/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 664885,
+        "sha256": "36feedaf3a091ad8945960e843cd43361b6d03945a4c26d41480b9204d62bf79"
+      },
+      "working_snapshot_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Mindmap.md"
+    },
+    {
+      "classification": "embedded_object_placeholders_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            0,
+            0
+          ],
+          "cache_span": [
+            0,
+            1
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "#"
+        }
+      ],
+      "embedded_objects": 1,
+      "rich_fidelity_certified": false,
+      "uuid": "76E3F65B-130C-4B0C-A928-019A25A5EE1E",
+      "source_path": "_recovery/native-references/76E3F65B-130C-4B0C-A928-019A25A5EE1E/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 1437001,
+        "sha256": "fa6eea6a5a662779ce04f2e9ff11d75248094b34576ab846500caeef3d391168"
+      },
+      "working_snapshot_path": "--- MULTIMEDIA & RESEARCH ---/5 Elements/Cycle des éléments.md"
+    },
+    {
+      "classification": "list_labels_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            971,
+            971
+          ],
+          "cache_span": [
+            971,
+            973
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "▪ "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1004,
+            1004
+          ],
+          "cache_span": [
+            1006,
+            1008
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "▪ "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1032,
+            1032
+          ],
+          "cache_span": [
+            1036,
+            1038
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " ▪"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1065,
+            1065
+          ],
+          "cache_span": [
+            1071,
+            1073
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "▪ "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1085,
+            1085
+          ],
+          "cache_span": [
+            1093,
+            1095
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " ▪"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1108,
+            1108
+          ],
+          "cache_span": [
+            1118,
+            1120
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " ▪"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1138,
+            1138
+          ],
+          "cache_span": [
+            1150,
+            1152
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "▪ "
+        }
+      ],
+      "embedded_objects": 0,
+      "rich_fidelity_certified": false,
+      "uuid": "578F3E65-7E98-4E39-B614-4602BDDC4BB0",
+      "source_path": "_recovery/native-references/578F3E65-7E98-4E39-B614-4602BDDC4BB0/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 3917,
+        "sha256": "ef047dfb5f2e9d50769a7a8e3d8a099ec9e6d2d87d6d13a9b65960cbddac39dc"
+      },
+      "working_snapshot_path": "--- MULTIMEDIA & RESEARCH ---/5 Elements/Research on 5 elements/Traditions/India.md"
+    },
+    {
+      "classification": "list_labels_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            555,
+            555
+          ],
+          "cache_span": [
+            555,
+            557
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "▪ "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            588,
+            588
+          ],
+          "cache_span": [
+            590,
+            592
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "▪ "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            616,
+            616
+          ],
+          "cache_span": [
+            620,
+            622
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " ▪"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            649,
+            649
+          ],
+          "cache_span": [
+            655,
+            657
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "▪ "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            669,
+            669
+          ],
+          "cache_span": [
+            677,
+            679
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " ▪"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            692,
+            692
+          ],
+          "cache_span": [
+            702,
+            704
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " ▪"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            722,
+            722
+          ],
+          "cache_span": [
+            734,
+            736
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "▪ "
+        }
+      ],
+      "embedded_objects": 0,
+      "rich_fidelity_certified": false,
+      "uuid": "A00D92E6-8920-4B80-90AB-3452F9EB13B0",
+      "source_path": "_recovery/native-references/A00D92E6-8920-4B80-90AB-3452F9EB13B0/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 2105,
+        "sha256": "ea7ac1cb0f9e20f17d52c7392c1e0a945727dc0100da0d7a487adfca062e067e"
+      },
+      "working_snapshot_path": "--- MULTIMEDIA & RESEARCH ---/5 Elements/Research on 5 elements/Traditions/Buddhist.md"
+    },
+    {
+      "classification": "list_labels_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            834,
+            834
+          ],
+          "cache_span": [
+            834,
+            836
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "▪ "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            850,
+            850
+          ],
+          "cache_span": [
+            852,
+            854
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " ▪"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            877,
+            877
+          ],
+          "cache_span": [
+            881,
+            883
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "▪ "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            895,
+            895
+          ],
+          "cache_span": [
+            901,
+            903
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " ▪"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            917,
+            917
+          ],
+          "cache_span": [
+            925,
+            927
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " ▪"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1355,
+            1355
+          ],
+          "cache_span": [
+            1365,
+            1367
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "▪ "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1372,
+            1372
+          ],
+          "cache_span": [
+            1384,
+            1386
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " ▪"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1394,
+            1394
+          ],
+          "cache_span": [
+            1408,
+            1410
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "▪ "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1415,
+            1415
+          ],
+          "cache_span": [
+            1431,
+            1433
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "▪ "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1433,
+            1433
+          ],
+          "cache_span": [
+            1451,
+            1453
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "▪ "
+        }
+      ],
+      "embedded_objects": 0,
+      "rich_fidelity_certified": false,
+      "uuid": "E225F926-5BE0-4014-8D78-B6066FB46560",
+      "source_path": "_recovery/native-references/E225F926-5BE0-4014-8D78-B6066FB46560/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 3642,
+        "sha256": "c1d190717449d8a4bb3bd504ed08657ef3b510deb6eeb3088fbc8628d74f5674"
+      },
+      "working_snapshot_path": "--- MULTIMEDIA & RESEARCH ---/5 Elements/Research on 5 elements/Traditions/China.md"
+    },
+    {
+      "classification": "list_labels_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            119,
+            119
+          ],
+          "cache_span": [
+            119,
+            121
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "▪ "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            160,
+            160
+          ],
+          "cache_span": [
+            162,
+            164
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " ▪"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            204,
+            204
+          ],
+          "cache_span": [
+            208,
+            210
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "▪ "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            242,
+            242
+          ],
+          "cache_span": [
+            248,
+            250
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "▪ "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            276,
+            276
+          ],
+          "cache_span": [
+            284,
+            286
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " ▪"
+        }
+      ],
+      "embedded_objects": 0,
+      "rich_fidelity_certified": false,
+      "uuid": "F7F8920F-C5F6-4452-847C-326BD1EC6421",
+      "source_path": "_recovery/native-references/F7F8920F-C5F6-4452-847C-326BD1EC6421/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 1846,
+        "sha256": "143793a92357372a3238cd141848e4062cf4e392349446f55d5de5e7e2ec340a"
+      },
+      "working_snapshot_path": "--- MULTIMEDIA & RESEARCH ---/5 Elements/Research on 5 elements/Traditions/Japan.md"
+    },
+    {
+      "classification": "list_labels_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            0,
+            0
+          ],
+          "cache_span": [
+            0,
+            2
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            206,
+            206
+          ],
+          "cache_span": [
+            208,
+            212
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• • "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            374,
+            374
+          ],
+          "cache_span": [
+            380,
+            384
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• • "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            418,
+            418
+          ],
+          "cache_span": [
+            428,
+            430
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            448,
+            448
+          ],
+          "cache_span": [
+            460,
+            462
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            486,
+            486
+          ],
+          "cache_span": [
+            500,
+            502
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            574,
+            574
+          ],
+          "cache_span": [
+            590,
+            592
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            606,
+            606
+          ],
+          "cache_span": [
+            624,
+            626
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            641,
+            641
+          ],
+          "cache_span": [
+            661,
+            663
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            680,
+            680
+          ],
+          "cache_span": [
+            702,
+            704
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            781,
+            781
+          ],
+          "cache_span": [
+            805,
+            807
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            810,
+            810
+          ],
+          "cache_span": [
+            836,
+            838
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            896,
+            896
+          ],
+          "cache_span": [
+            924,
+            926
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            947,
+            947
+          ],
+          "cache_span": [
+            977,
+            979
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        }
+      ],
+      "embedded_objects": 0,
+      "rich_fidelity_certified": false,
+      "uuid": "9669F414-D400-45CD-8D11-0353A7A1E08D",
+      "source_path": "_recovery/native-references/9669F414-D400-45CD-8D11-0353A7A1E08D/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 6074,
+        "sha256": "7a8cba985fbfc29111471e3ce28c63c468dcaa422939a0dfadf8a236c51358b0"
+      },
+      "working_snapshot_path": "--- MULTIMEDIA & RESEARCH ---/5 Elements/Research on 5 elements/Elements/Earth.md"
+    },
+    {
+      "classification": "list_labels_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            0,
+            0
+          ],
+          "cache_span": [
+            0,
+            2
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            47,
+            47
+          ],
+          "cache_span": [
+            49,
+            51
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            129,
+            129
+          ],
+          "cache_span": [
+            133,
+            135
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            178,
+            178
+          ],
+          "cache_span": [
+            184,
+            186
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            240,
+            240
+          ],
+          "cache_span": [
+            248,
+            250
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            294,
+            294
+          ],
+          "cache_span": [
+            304,
+            306
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            319,
+            319
+          ],
+          "cache_span": [
+            331,
+            333
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            414,
+            414
+          ],
+          "cache_span": [
+            428,
+            430
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            458,
+            458
+          ],
+          "cache_span": [
+            474,
+            476
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            486,
+            486
+          ],
+          "cache_span": [
+            504,
+            506
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            508,
+            508
+          ],
+          "cache_span": [
+            528,
+            530
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            563,
+            563
+          ],
+          "cache_span": [
+            585,
+            587
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            614,
+            614
+          ],
+          "cache_span": [
+            638,
+            640
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            661,
+            661
+          ],
+          "cache_span": [
+            687,
+            689
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            674,
+            674
+          ],
+          "cache_span": [
+            702,
+            704
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            718,
+            718
+          ],
+          "cache_span": [
+            748,
+            750
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            809,
+            809
+          ],
+          "cache_span": [
+            841,
+            843
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            864,
+            864
+          ],
+          "cache_span": [
+            898,
+            900
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            906,
+            906
+          ],
+          "cache_span": [
+            942,
+            944
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        }
+      ],
+      "embedded_objects": 0,
+      "rich_fidelity_certified": false,
+      "uuid": "95B5FA1E-CD10-4D1E-A2EE-C92CEC32DEE7",
+      "source_path": "_recovery/native-references/95B5FA1E-CD10-4D1E-A2EE-C92CEC32DEE7/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 6713,
+        "sha256": "3d65e069b1a97fd15ae26948c3a73736fd5070a224bece95386254dd1d747052"
+      },
+      "working_snapshot_path": "--- MULTIMEDIA & RESEARCH ---/5 Elements/Research on 5 elements/Elements/Fire.md"
+    },
+    {
+      "classification": "list_labels_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            0,
+            0
+          ],
+          "cache_span": [
+            0,
+            2
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            19,
+            19
+          ],
+          "cache_span": [
+            21,
+            23
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            71,
+            71
+          ],
+          "cache_span": [
+            75,
+            77
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            115,
+            115
+          ],
+          "cache_span": [
+            121,
+            123
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            153,
+            153
+          ],
+          "cache_span": [
+            161,
+            163
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            175,
+            175
+          ],
+          "cache_span": [
+            185,
+            187
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            243,
+            243
+          ],
+          "cache_span": [
+            255,
+            257
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            253,
+            253
+          ],
+          "cache_span": [
+            267,
+            269
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            273,
+            273
+          ],
+          "cache_span": [
+            289,
+            291
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            543,
+            543
+          ],
+          "cache_span": [
+            561,
+            563
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            577,
+            577
+          ],
+          "cache_span": [
+            597,
+            599
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            705,
+            705
+          ],
+          "cache_span": [
+            727,
+            729
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            781,
+            781
+          ],
+          "cache_span": [
+            805,
+            807
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            869,
+            869
+          ],
+          "cache_span": [
+            895,
+            897
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            953,
+            953
+          ],
+          "cache_span": [
+            981,
+            983
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            986,
+            986
+          ],
+          "cache_span": [
+            1016,
+            1018
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1042,
+            1042
+          ],
+          "cache_span": [
+            1074,
+            1076
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1069,
+            1069
+          ],
+          "cache_span": [
+            1103,
+            1105
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1186,
+            1186
+          ],
+          "cache_span": [
+            1222,
+            1224
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1218,
+            1218
+          ],
+          "cache_span": [
+            1256,
+            1258
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1235,
+            1235
+          ],
+          "cache_span": [
+            1275,
+            1277
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1263,
+            1263
+          ],
+          "cache_span": [
+            1305,
+            1307
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1297,
+            1297
+          ],
+          "cache_span": [
+            1341,
+            1343
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1533,
+            1533
+          ],
+          "cache_span": [
+            1579,
+            1581
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1592,
+            1592
+          ],
+          "cache_span": [
+            1640,
+            1642
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1645,
+            1645
+          ],
+          "cache_span": [
+            1695,
+            1697
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        }
+      ],
+      "embedded_objects": 0,
+      "rich_fidelity_certified": false,
+      "uuid": "AA434E53-A51E-49BF-846E-6E8DE629DC4C",
+      "source_path": "_recovery/native-references/AA434E53-A51E-49BF-846E-6E8DE629DC4C/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 8530,
+        "sha256": "9b9bdd6341ccb6d920a50f4df3cf60db8d358e88926ef6e3a4aa33f3da9d23c4"
+      },
+      "working_snapshot_path": "--- MULTIMEDIA & RESEARCH ---/5 Elements/Research on 5 elements/Elements/AIr.md"
+    },
+    {
+      "classification": "list_labels_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            0,
+            0
+          ],
+          "cache_span": [
+            0,
+            2
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            27,
+            27
+          ],
+          "cache_span": [
+            29,
+            31
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            42,
+            42
+          ],
+          "cache_span": [
+            46,
+            48
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            50,
+            50
+          ],
+          "cache_span": [
+            56,
+            58
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            71,
+            71
+          ],
+          "cache_span": [
+            79,
+            81
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            110,
+            110
+          ],
+          "cache_span": [
+            120,
+            122
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            155,
+            155
+          ],
+          "cache_span": [
+            167,
+            169
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            350,
+            350
+          ],
+          "cache_span": [
+            364,
+            366
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            489,
+            489
+          ],
+          "cache_span": [
+            505,
+            507
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            503,
+            503
+          ],
+          "cache_span": [
+            521,
+            523
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            616,
+            616
+          ],
+          "cache_span": [
+            636,
+            638
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            645,
+            645
+          ],
+          "cache_span": [
+            667,
+            669
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            706,
+            706
+          ],
+          "cache_span": [
+            730,
+            732
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            783,
+            783
+          ],
+          "cache_span": [
+            809,
+            811
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        }
+      ],
+      "embedded_objects": 0,
+      "rich_fidelity_certified": false,
+      "uuid": "C828EFCF-EA10-4F11-A42D-B62DD9A71F58",
+      "source_path": "_recovery/native-references/C828EFCF-EA10-4F11-A42D-B62DD9A71F58/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 5518,
+        "sha256": "dc9b52e6423ccc7ab669664d84aceedb1f1f236da07535658abb2e3330fc0950"
+      },
+      "working_snapshot_path": "--- MULTIMEDIA & RESEARCH ---/5 Elements/Research on 5 elements/Elements/Water.md"
+    },
+    {
+      "classification": "list_labels_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            883,
+            883
+          ],
+          "cache_span": [
+            883,
+            885
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            945,
+            945
+          ],
+          "cache_span": [
+            947,
+            949
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1034,
+            1034
+          ],
+          "cache_span": [
+            1038,
+            1040
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1158,
+            1158
+          ],
+          "cache_span": [
+            1164,
+            1166
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1223,
+            1223
+          ],
+          "cache_span": [
+            1231,
+            1233
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1358,
+            1358
+          ],
+          "cache_span": [
+            1368,
+            1370
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1374,
+            1374
+          ],
+          "cache_span": [
+            1386,
+            1388
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1412,
+            1412
+          ],
+          "cache_span": [
+            1426,
+            1428
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1504,
+            1504
+          ],
+          "cache_span": [
+            1520,
+            1522
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1539,
+            1539
+          ],
+          "cache_span": [
+            1557,
+            1559
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            1636,
+            1636
+          ],
+          "cache_span": [
+            1656,
+            1660
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• • "
+        }
+      ],
+      "embedded_objects": 0,
+      "rich_fidelity_certified": false,
+      "uuid": "5A574C6B-92EC-4B8F-98EF-2ECA52F9E601",
+      "source_path": "_recovery/native-references/5A574C6B-92EC-4B8F-98EF-2ECA52F9E601/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 4821,
+        "sha256": "a19566edd9a35681473cfad6b2ed616ddb7bc96ec148a8c494b691c9c35bc632"
+      },
+      "working_snapshot_path": "--- MULTIMEDIA & RESEARCH ---/5 Elements/Research on 5 elements/Elements/Ether.md"
+    },
+    {
+      "classification": "embedded_object_placeholders_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            0,
+            0
+          ],
+          "cache_span": [
+            0,
+            1
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "#"
+        }
+      ],
+      "embedded_objects": 1,
+      "rich_fidelity_certified": false,
+      "uuid": "1ABAAAE1-B624-45C3-9682-00DFFF9BB53B",
+      "source_path": "_recovery/native-references/1ABAAAE1-B624-45C3-9682-00DFFF9BB53B/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 81618,
+        "sha256": "cff9204813f244b8f9a52e5e182cbe06f29a0b9036fabc611142edf19bdc9c48"
+      },
+      "working_snapshot_path": "--- BUSINESS & ACTIONS ---/TODO/_TODO.md"
+    },
+    {
+      "classification": "list_labels_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            0,
+            0
+          ],
+          "cache_span": [
+            0,
+            2
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "✓ "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            15,
+            15
+          ],
+          "cache_span": [
+            17,
+            19
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "✓ "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            25,
+            25
+          ],
+          "cache_span": [
+            29,
+            31
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " ✓"
+        }
+      ],
+      "embedded_objects": 0,
+      "rich_fidelity_certified": false,
+      "uuid": "5380AA80-4790-4E12-9438-4ABC4683EDC8",
+      "source_path": "_recovery/native-references/5380AA80-4790-4E12-9438-4ABC4683EDC8/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 847,
+        "sha256": "ab9efaae886c8cdb69339651c34dd5022b5e3d69e2ef17a75d1ddc8a43269e82"
+      },
+      "working_snapshot_path": "--- BUSINESS & ACTIONS ---/TODO/eBook Publishing/_eBook Publishing.md"
+    },
+    {
+      "classification": "embedded_object_placeholders_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            5,
+            5
+          ],
+          "cache_span": [
+            5,
+            7
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " #"
+        }
+      ],
+      "embedded_objects": 1,
+      "rich_fidelity_certified": false,
+      "uuid": "B1CA9AF2-895E-4294-99A1-6A4B64ED16FE",
+      "source_path": "_recovery/native-references/B1CA9AF2-895E-4294-99A1-6A4B64ED16FE/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 2228233,
+        "sha256": "c8b04b4446c276537d866ebdb12768cb46c4d42b8210192dc67eb30d78092611"
+      },
+      "working_snapshot_path": "--- BUSINESS & ACTIONS ---/TODO/eBook Publishing/Choose publishing system/Blurb.md"
+    },
+    {
+      "classification": "embedded_object_placeholders_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            0,
+            0
+          ],
+          "cache_span": [
+            0,
+            1
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "#"
+        }
+      ],
+      "embedded_objects": 1,
+      "rich_fidelity_certified": false,
+      "uuid": "00FCC19F-6350-4C0A-A549-631D04909AF0",
+      "source_path": "_recovery/native-references/00FCC19F-6350-4C0A-A549-631D04909AF0/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 3575657,
+        "sha256": "a2b19afc5eabc3ef30732c7fa3dd8c3a6a47149656cd9579ba95ba2a7c7669b0"
+      },
+      "working_snapshot_path": "--- BUSINESS & ACTIONS ---/TODO/eBook Publishing/Choose publishing system/Unbound.md"
+    },
+    {
+      "classification": "embedded_object_placeholders_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            342,
+            342
+          ],
+          "cache_span": [
+            342,
+            344
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " #"
+        }
+      ],
+      "embedded_objects": 1,
+      "rich_fidelity_certified": false,
+      "uuid": "FFB54C96-FA50-4A78-9A4C-00D086048C5A",
+      "source_path": "_recovery/native-references/FFB54C96-FA50-4A78-9A4C-00D086048C5A/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 2036452,
+        "sha256": "171fff3dc4e0246523c58a71182b58387f7d89754ffc124fdc1e45676dff4fc8"
+      },
+      "working_snapshot_path": "--- BUSINESS & ACTIONS ---/MARKETING/Title - Ludivine &/Other titles/_Other titles.md"
+    },
+    {
+      "classification": "control_character_only",
+      "operations": [
+        {
+          "operation": "delete",
+          "plain_span": [
+            349,
+            350
+          ],
+          "cache_span": [
+            349,
+            349
+          ],
+          "plain_fragment": "\b",
+          "cache_fragment": ""
+        }
+      ],
+      "embedded_objects": 0,
+      "rich_fidelity_certified": false,
+      "uuid": "1B5AE706-7BC0-413B-A9BB-72A72BE4DDA8",
+      "source_path": "_recovery/native-references/1B5AE706-7BC0-413B-A9BB-72A72BE4DDA8/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 955,
+        "sha256": "b453c8a6e1c3b63fe4ae9a5b179da1f532a89d734ca0a6efe8bbc0da41a4b3d9"
+      },
+      "working_snapshot_path": "--- BUSINESS & ACTIONS ---/MARKETING/Web Site - MyLudivine.com/Web site - Ludivine.com.md"
+    },
+    {
+      "classification": "list_labels_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            0,
+            0
+          ],
+          "cache_span": [
+            0,
+            2
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            20,
+            20
+          ],
+          "cache_span": [
+            22,
+            24
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            50,
+            50
+          ],
+          "cache_span": [
+            54,
+            56
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            56,
+            56
+          ],
+          "cache_span": [
+            62,
+            64
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            103,
+            103
+          ],
+          "cache_span": [
+            111,
+            113
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            107,
+            107
+          ],
+          "cache_span": [
+            117,
+            119
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            115,
+            115
+          ],
+          "cache_span": [
+            127,
+            129
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            143,
+            143
+          ],
+          "cache_span": [
+            157,
+            159
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            157,
+            157
+          ],
+          "cache_span": [
+            173,
+            175
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " •"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            175,
+            175
+          ],
+          "cache_span": [
+            193,
+            197
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "• • "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            184,
+            184
+          ],
+          "cache_span": [
+            206,
+            208
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " ◦"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            207,
+            207
+          ],
+          "cache_span": [
+            231,
+            233
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "◦ "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            226,
+            226
+          ],
+          "cache_span": [
+            252,
+            254
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "◦ "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            243,
+            243
+          ],
+          "cache_span": [
+            271,
+            273
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " ◦"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            270,
+            270
+          ],
+          "cache_span": [
+            300,
+            302
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "◦ "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            286,
+            286
+          ],
+          "cache_span": [
+            318,
+            320
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " ◦"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            306,
+            306
+          ],
+          "cache_span": [
+            340,
+            342
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "◦ "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            315,
+            315
+          ],
+          "cache_span": [
+            351,
+            353
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " ◦"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            331,
+            331
+          ],
+          "cache_span": [
+            369,
+            371
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "◦ "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            337,
+            337
+          ],
+          "cache_span": [
+            377,
+            379
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " ◦"
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            351,
+            351
+          ],
+          "cache_span": [
+            393,
+            395
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "◦ "
+        },
+        {
+          "operation": "insert",
+          "plain_span": [
+            360,
+            360
+          ],
+          "cache_span": [
+            404,
+            406
+          ],
+          "plain_fragment": "",
+          "cache_fragment": " ◦"
+        }
+      ],
+      "embedded_objects": 0,
+      "rich_fidelity_certified": false,
+      "uuid": "9B4B3F87-0810-4F57-B5E6-A35EBD7EB552",
+      "source_path": "_recovery/native-references/9B4B3F87-0810-4F57-B5E6-A35EBD7EB552/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 5423,
+        "sha256": "d7974efde05039d3688f9f3e129fc86500dba54d91a577c126a22a29cea53530"
+      },
+      "working_snapshot_path": "--- BUSINESS & ACTIONS ---/MARKETING/Web Site - MyLudivine.com/Site Map/GENERAL SECTIONS.md"
+    },
+    {
+      "classification": "embedded_object_placeholders_only",
+      "operations": [
+        {
+          "operation": "insert",
+          "plain_span": [
+            0,
+            0
+          ],
+          "cache_span": [
+            0,
+            1
+          ],
+          "plain_fragment": "",
+          "cache_fragment": "#"
+        }
+      ],
+      "embedded_objects": 1,
+      "rich_fidelity_certified": false,
+      "uuid": "3CB38E41-9CFA-4059-8339-EE88F414FEC3",
+      "source_path": "_recovery/native-references/3CB38E41-9CFA-4059-8339-EE88F414FEC3/source/content.rtf",
+      "source_fingerprint": {
+        "bytes": 3065587,
+        "sha256": "57c3dcb7b8f07ecee1b0b230b11daa03bf466e98ae6a39b2c839d64f897aa832"
+      },
+      "working_snapshot_path": "--- BUSINESS & ACTIONS ---/MARKETING/Marketing/Marketing ideas.md"
+    }
+  ],
+  "categories": {
+    "embedded_object_placeholders_only": 28,
+    "list_labels_only": 15,
+    "scrivener_heading_tags_and_list_labels_only": 2,
+    "control_character_only": 1
+  },
+  "extracted_media": {
+    "png": 27,
+    "jpg": 17,
+    "pdf": 5
+  },
+  "embedded_manifest_sha256": "86eb8f7ce17520937f9cb647035ea4ab67a6ca941ecaca046c6ea15be5306f1c",
+  "lexical_loss_demonstrated": false,
+  "rich_fidelity_certified": false
+}

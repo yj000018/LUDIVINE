@@ -1,0 +1,5345 @@
+{
+  "scope": "Only the 164 unresolved working/source-attribution variants after exact classifications. Closest same-name candidate is a comparison suggestion, never proof of identity or historical authorship.",
+  "method": "Word tokens after removing frontmatter, first heading, wikilink labels and optional appended Credo-navigation section. Source and working files remain byte-identical; token omissions are differences between two preserved files, not loss of the underlying source.",
+  "categories": {
+    "no_same_name_candidate": 20,
+    "working_substitutions_or_revisions": 36,
+    "same_prose_word_tokens": 29,
+    "working_additions_only": 79
+  },
+  "files": [
+    {
+      "path": "--- LUDIVINE ---/EAU/IDEES (EAU)/Abundance Overflows in Nature.md",
+      "target_fingerprint": {
+        "bytes": 860,
+        "sha256": "bcc08fe0f5d6832af0e7012cfa43d0ea027c872335b1684d214ba3490040855c"
+      },
+      "candidate_identity_certified": false,
+      "delta_category": "no_same_name_candidate"
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/💡 Arbre & Croissance.md",
+      "target_fingerprint": {
+        "bytes": 1636,
+        "sha256": "9bec2b8e4f9e4d96f7c01e703428abb4473208b7d0c36ad76327162935b8c91a"
+      },
+      "candidate_identity_certified": false,
+      "delta_category": "no_same_name_candidate"
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/💡 Corps & Densité.md",
+      "target_fingerprint": {
+        "bytes": 1188,
+        "sha256": "c05df3634ab116ca4c293641aaf5d655b0cb5a01421e5072fb0360edadfc226e"
+      },
+      "candidate_identity_certified": false,
+      "delta_category": "no_same_name_candidate"
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/💡 Divers.md",
+      "target_fingerprint": {
+        "bytes": 1045,
+        "sha256": "dd48a381a5ca686a8ff38c26e1166163b922d6cb07790e4bb225aa73d7b9b222"
+      },
+      "candidate_identity_certified": false,
+      "delta_category": "no_same_name_candidate"
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/💡 Enracinement & Incarnation.md",
+      "target_fingerprint": {
+        "bytes": 2196,
+        "sha256": "6b985c2622a40f6fe08a968161406557e51a679e4e8c1d5e769dcaa970262851"
+      },
+      "candidate_identity_certified": false,
+      "delta_category": "no_same_name_candidate"
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/💡 Transformation Cocoon.md",
+      "target_fingerprint": {
+        "bytes": 873,
+        "sha256": "1ddeabbefb42bd66204e97826433860f03aa37745b9106eae4ca36ffb5c7e79b"
+      },
+      "candidate_identity_certified": false,
+      "delta_category": "no_same_name_candidate"
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Formes & non-formes.md",
+      "target_fingerprint": {
+        "bytes": 533,
+        "sha256": "a001d6bafb63adf04cd5fd1cbf0d475aff9f7fb8a7b5b66daf87ecb6aa32a26f"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "4288CBD5-E056-4DF5-B940-7F5F16BB018D",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/5 Elements/Formes & non-formes.md",
+        "body_similarity": 0.982592,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 390,
+        "sha256": "44edaa145992da9338767f4f4a5f2589f69c04f5af7e1ced8a281d95a0e98e98"
+      },
+      "word_sequence_similarity": 0.924731,
+      "candidate_count": 1,
+      "delta_category": "working_substitutions_or_revisions",
+      "removed_token_occurrences": 3,
+      "added_token_occurrences": 4,
+      "operations": [
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "flocon"
+          ],
+          "working_tokens": [
+            "le",
+            "Flocon"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "nuage"
+          ],
+          "working_tokens": [
+            "Nuage"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "Ether"
+          ],
+          "working_tokens": [
+            "Éther"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Interdépendance Des 5 Éléments/Formes éléments toujours définie par autres éléments.md",
+      "target_fingerprint": {
+        "bytes": 660,
+        "sha256": "1a66765beef64acd2d7aa5af479a494bf32437dbc96a58d04c69af18dc2148ed"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "E9F1A0BC-C66E-47AA-A5C8-B600072312B5",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/5 Elements/Interdépendance des 5 éléments/Formes éléments toujours définie par autres éléments.md",
+        "body_similarity": 0.984615,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 505,
+        "sha256": "2da2eee3cb1dce9cdb3a96cbc36585814dc7dfda24cb138abd57f22cd5738e99"
+      },
+      "word_sequence_similarity": 0.934579,
+      "candidate_count": 1,
+      "delta_category": "working_substitutions_or_revisions",
+      "removed_token_occurrences": 3,
+      "added_token_occurrences": 4,
+      "operations": [
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "nuages"
+          ],
+          "working_tokens": [
+            "Nuages"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "flocon"
+          ],
+          "working_tokens": [
+            "le",
+            "Flocon"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "Ether"
+          ],
+          "working_tokens": [
+            "Éther"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Elements/AIr.md",
+      "target_fingerprint": {
+        "bytes": 7017,
+        "sha256": "8b7afc26f466119d9b647d94c0d07f95f4458a4889ceb178747b284d7a06dce7"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "AA434E53-A51E-49BF-846E-6E8DE629DC4C",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/5 Elements/Research on 5 elements/Elements/AIr.md",
+        "body_similarity": 0.996049,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 6892,
+        "sha256": "57a69f56fea8e45378bedfa8990b726f6e4777ed43d33fc0095e2409d8344099"
+      },
+      "word_sequence_similarity": 0.998618,
+      "candidate_count": 4,
+      "delta_category": "working_substitutions_or_revisions",
+      "removed_token_occurrences": 2,
+      "added_token_occurrences": 1,
+      "operations": [
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "life",
+            "communication"
+          ],
+          "working_tokens": [
+            "lifecommunication"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Elements/Earth.md",
+      "target_fingerprint": {
+        "bytes": 3884,
+        "sha256": "a6362e168bc9237058f890b33d69c08223ead0beae56cd7f724e3a7039bdc698"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "9669F414-D400-45CD-8D11-0353A7A1E08D",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/5 Elements/Research on 5 elements/Elements/Earth.md",
+        "body_similarity": 0.99544,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 3783,
+        "sha256": "7b45fcdc843e92afaf1c5d9b1f0d8fa6bf1143b0dff7af00f22608fa4b76b359"
+      },
+      "word_sequence_similarity": 0.99742,
+      "candidate_count": 3,
+      "delta_category": "working_substitutions_or_revisions",
+      "removed_token_occurrences": 2,
+      "added_token_occurrences": 1,
+      "operations": [
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "brown",
+            "home"
+          ],
+          "working_tokens": [
+            "brownhome"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Elements/Ether.md",
+      "target_fingerprint": {
+        "bytes": 2166,
+        "sha256": "35b3d20fce2bfc9cc3ee5d94c2f08f7fdaebc825c807b571c407362ec12371b4"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "5A574C6B-92EC-4B8F-98EF-2ECA52F9E601",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/5 Elements/Research on 5 elements/Elements/Ether.md",
+        "body_similarity": 0.990349,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 2019,
+        "sha256": "ae8a0689112c782185b389f4aa05bdda95b7b68e6df2ce0930cdba7b72178383"
+      },
+      "word_sequence_similarity": 0.979381,
+      "candidate_count": 3,
+      "delta_category": "working_substitutions_or_revisions",
+      "removed_token_occurrences": 6,
+      "added_token_occurrences": 6,
+      "operations": [
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "ether"
+          ],
+          "working_tokens": [
+            "Éther"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "aether"
+          ],
+          "working_tokens": [
+            "aEther"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "Aether"
+          ],
+          "working_tokens": [
+            "AEther"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "aether"
+          ],
+          "working_tokens": [
+            "aEther"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "Aether"
+          ],
+          "working_tokens": [
+            "AEther"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "éther"
+          ],
+          "working_tokens": [
+            "Éther"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Elements/Fire.md",
+      "target_fingerprint": {
+        "bytes": 5086,
+        "sha256": "e01845003e4e505fc08f7e80e248600a2bd16d653d181200b473bd07822bb5eb"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "95B5FA1E-CD10-4D1E-A2EE-C92CEC32DEE7",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/5 Elements/Research on 5 elements/Elements/Fire.md",
+        "body_similarity": 0.995213,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 4964,
+        "sha256": "f9c51a459f943e57a101630458b2c09e831753d4194cfb170d8387141e18ce1d"
+      },
+      "word_sequence_similarity": 0.992472,
+      "candidate_count": 2,
+      "delta_category": "working_substitutions_or_revisions",
+      "removed_token_occurrences": 7,
+      "added_token_occurrences": 5,
+      "operations": [
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "together"
+          ],
+          "working_tokens": [
+            "togEther"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "energy",
+            "strong"
+          ],
+          "working_tokens": [
+            "energystrong"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "God",
+            "red"
+          ],
+          "working_tokens": [
+            "Godred"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "ethereal"
+          ],
+          "working_tokens": [
+            "Ethereal"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "aether"
+          ],
+          "working_tokens": [
+            "aEther"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Elements/Others/Metal.md",
+      "target_fingerprint": {
+        "bytes": 316,
+        "sha256": "e4e409ca7ef9b4760af0e1984cf5e98332085e7186604f02d9481e6bf1f301b2"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "63375F9F-6503-423E-864A-90C2F5112ECC",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/5 Elements/Research on 5 elements/Elements/Others/Metal.md",
+        "body_similarity": 0.995434,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 208,
+        "sha256": "ac2c3f49a23d52def6febbeceaa29249714bc15003ca45d64ff5deb951fc1cd3"
+      },
+      "word_sequence_similarity": 0.909091,
+      "candidate_count": 1,
+      "delta_category": "working_substitutions_or_revisions",
+      "removed_token_occurrences": 2,
+      "added_token_occurrences": 1,
+      "operations": [
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "too",
+            "strong"
+          ],
+          "working_tokens": [
+            "toostrong"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Elements/Others/Wood.md",
+      "target_fingerprint": {
+        "bytes": 314,
+        "sha256": "f3d92794a01a72870fcc0f72127f5823f99cb029a865aabd406e9dd6852c32d7"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "A3F7F621-DE35-470E-B3A4-1DDC8A6BDCDA",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/5 Elements/Research on 5 elements/Elements/Others/Wood.md",
+        "body_similarity": 0.995434,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 206,
+        "sha256": "68f9e174429d992f594602c3b60b8b58d0958b8c7d163d28130b95fbbee0536b"
+      },
+      "word_sequence_similarity": 0.909091,
+      "candidate_count": 1,
+      "delta_category": "working_substitutions_or_revisions",
+      "removed_token_occurrences": 2,
+      "added_token_occurrences": 1,
+      "operations": [
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "wood",
+            "energy"
+          ],
+          "working_tokens": [
+            "woodenergy"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Elements/Water.md",
+      "target_fingerprint": {
+        "bytes": 4238,
+        "sha256": "76ec64c4fb547b11b8a1211e68961cb372024089565924177ce32c032b1e662e"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "C828EFCF-EA10-4F11-A42D-B62DD9A71F58",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/5 Elements/Research on 5 elements/Elements/Water.md",
+        "body_similarity": 0.996103,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 4131,
+        "sha256": "bdd8e834546cc7ec1001b4333069435eeeeffa606ba4081c4902729c72e127c1"
+      },
+      "word_sequence_similarity": 0.992941,
+      "candidate_count": 2,
+      "delta_category": "working_substitutions_or_revisions",
+      "removed_token_occurrences": 6,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "much",
+            "water"
+          ],
+          "working_tokens": [
+            "muchwater"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "Goddess",
+            "healing"
+          ],
+          "working_tokens": [
+            "Goddesshealing"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "emotion",
+            "color"
+          ],
+          "working_tokens": [
+            "emotioncolor"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Traditions/Buddhist.md",
+      "target_fingerprint": {
+        "bytes": 1104,
+        "sha256": "af8e452ba52ecf64d467d5714191406baad671daa9c953dca9b67f6e0c372a1d"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "A00D92E6-8920-4B80-90AB-3452F9EB13B0",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/5 Elements/Research on 5 elements/Traditions/Buddhist.md",
+        "body_similarity": 0.990488,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 970,
+        "sha256": "05f8db60bbe97d2731f937e591a0d823f8efd0d7855db07d783f66e24efa7e73"
+      },
+      "word_sequence_similarity": 0.991597,
+      "candidate_count": 1,
+      "delta_category": "working_substitutions_or_revisions",
+      "removed_token_occurrences": 1,
+      "added_token_occurrences": 1,
+      "operations": [
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "Ether"
+          ],
+          "working_tokens": [
+            "Éther"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Traditions/China.md",
+      "target_fingerprint": {
+        "bytes": 1861,
+        "sha256": "df7aea619467dfdb611f6a183d8d271588b76602fa72ecd942143db0e6346545"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "E225F926-5BE0-4014-8D78-B6066FB46560",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/5 Elements/Research on 5 elements/Traditions/China.md",
+        "body_similarity": 0.990631,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 1756,
+        "sha256": "a5dd43dbb984b6ca189478a8326b6ad2227cfd79ce874e00de5bb017b3950a45"
+      },
+      "word_sequence_similarity": 1.0,
+      "candidate_count": 1,
+      "delta_category": "same_prose_word_tokens",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 0,
+      "operations": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Traditions/India.md",
+      "target_fingerprint": {
+        "bytes": 1894,
+        "sha256": "ebff703743f468b751157ca54fab64285850a14f61a86222e715753be4912337"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "578F3E65-7E98-4E39-B614-4602BDDC4BB0",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/5 Elements/Research on 5 elements/Traditions/India.md",
+        "body_similarity": 0.992638,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 1755,
+        "sha256": "545a5b558027a6d78bdd45d6464e50a62cab9c50054dd9c2314b4533886bba50"
+      },
+      "word_sequence_similarity": 0.981061,
+      "candidate_count": 1,
+      "delta_category": "working_substitutions_or_revisions",
+      "removed_token_occurrences": 5,
+      "added_token_occurrences": 5,
+      "operations": [
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "aether"
+          ],
+          "working_tokens": [
+            "aEther"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "Aether_"
+          ],
+          "working_tokens": [
+            "AEther_"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "ether"
+          ],
+          "working_tokens": [
+            "Éther"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "ether"
+          ],
+          "working_tokens": [
+            "Éther"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "Ether"
+          ],
+          "working_tokens": [
+            "Éther"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Traditions/Japan.md",
+      "target_fingerprint": {
+        "bytes": 639,
+        "sha256": "442409ea76a0d961c4b58076e640501abf166a509f54d98f039b52816fd8a35e"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "F7F8920F-C5F6-4452-847C-326BD1EC6421",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/5 Elements/Research on 5 elements/Traditions/Japan.md",
+        "body_similarity": 0.984848,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 514,
+        "sha256": "5e3d11e2905edf5d1ea04e95c680d6b1028e6ead2c5812226f28ca1c606f9e0e"
+      },
+      "word_sequence_similarity": 0.982759,
+      "candidate_count": 1,
+      "delta_category": "working_substitutions_or_revisions",
+      "removed_token_occurrences": 1,
+      "added_token_occurrences": 1,
+      "operations": [
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "Aether_"
+          ],
+          "working_tokens": [
+            "AEther_"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Rêves Des Elements/Reve Eau.md",
+      "target_fingerprint": {
+        "bytes": 751,
+        "sha256": "a4b0bb7e7271abffe408bb029a6278bb8d209833ad404f59f7e5fc8e002ea8a2"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "A28C743C-2833-4A9D-AE15-BBF15A878C43",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/5 Elements/Rêves des Elements/Reve Eau.md",
+        "body_similarity": 0.993062,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 619,
+        "sha256": "57a654609aae5320f810cd1d4714e5cd76bad02a6eed1492a729b091045982f6"
+      },
+      "word_sequence_similarity": 0.970414,
+      "candidate_count": 1,
+      "delta_category": "working_substitutions_or_revisions",
+      "removed_token_occurrences": 2,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "flocon"
+          ],
+          "working_tokens": [
+            "le",
+            "Flocon"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "nuages"
+          ],
+          "working_tokens": [
+            "Nuages"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/GENERAL/Fil Rouge/Clefs de structure.md",
+      "target_fingerprint": {
+        "bytes": 543,
+        "sha256": "fbbeed22cfab916cbfce72134ddeda03a9b037f542194eb9f9d25fbab9f51c57"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "A8DC4CE4-2433-404E-BE44-3F1B9D9DDB29",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/GENERAL/Fil Rouge/Clefs de structure.md",
+        "body_similarity": 0.974729,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 425,
+        "sha256": "e562b5275f9370f66b24519dc0d0b99262dcc70c6abcfe38a39ebf69039e7566"
+      },
+      "word_sequence_similarity": 1.0,
+      "candidate_count": 1,
+      "delta_category": "same_prose_word_tokens",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 0,
+      "operations": []
+    },
+    {
+      "path": "--- RESEARCH ---/GENERAL/Fil Rouge/Red Line.md",
+      "target_fingerprint": {
+        "bytes": 672,
+        "sha256": "c9d9fc3191c9bff9e4a5796baf0b0352149af6b682df07d1b18a112c42a0b27e"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "60441670-FD41-42EC-B3FF-F13FD56CA937",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/GENERAL/Fil Rouge/RED LINE.md",
+        "body_similarity": 0.984169,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 500,
+        "sha256": "ff4795feb58e331b7e835aa744262f19fd55d45ee6badeb571baebcaca7d0aa6"
+      },
+      "word_sequence_similarity": 1.0,
+      "candidate_count": 1,
+      "delta_category": "same_prose_word_tokens",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 0,
+      "operations": []
+    },
+    {
+      "path": "--- RESEARCH ---/GENERAL/Themes Principaux/Dieu.md",
+      "target_fingerprint": {
+        "bytes": 2487,
+        "sha256": "fbc812d173d76712186c08f8d9a5195a2e8981ecacb761b4903728d02b8b4f01"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "DD95D481-9436-41CD-B3FF-01D13D141177",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/GENERAL/Themes principaux/Dieu.md",
+        "body_similarity": 0.999075,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 2316,
+        "sha256": "1d68b25996f40509a7b624196532280f6e2978d4f1040aee3e38847f7f1549a2"
+      },
+      "word_sequence_similarity": 0.997361,
+      "candidate_count": 1,
+      "delta_category": "working_substitutions_or_revisions",
+      "removed_token_occurrences": 1,
+      "added_token_occurrences": 1,
+      "operations": [
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "nuages"
+          ],
+          "working_tokens": [
+            "Nuages"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/GENERAL/Themes Principaux/Themes principaux.md",
+      "target_fingerprint": {
+        "bytes": 817,
+        "sha256": "a4fc383b1c8e123042bb821d90c0b5a8f4bd621bd6d11eb9174a3c703e11e080"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "D067F62E-734D-4AD0-BCAD-16327517D03F",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/GENERAL/Themes principaux/Themes principaux.md",
+        "body_similarity": 0.958963,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 632,
+        "sha256": "29966eef2bd8d56c6162ecfdcf7d846d20ab757d1a135bda1b5ada44f928450c"
+      },
+      "word_sequence_similarity": 0.984127,
+      "candidate_count": 1,
+      "delta_category": "working_substitutions_or_revisions",
+      "removed_token_occurrences": 1,
+      "added_token_occurrences": 1,
+      "operations": [
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "nuages"
+          ],
+          "working_tokens": [
+            "Nuages"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/3 niveaux.md",
+      "target_fingerprint": {
+        "bytes": 1491,
+        "sha256": "e95e629802ea3ac1d0e392f1e4a3dd6e488587511bc9ba145549c992a1f4cca5"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "79CC0DCC-9CED-4A0C-9444-1D19AE16D586",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/Histoires (idées)/3 niveaux.md",
+        "body_similarity": 0.639805,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 654,
+        "sha256": "22c6801a9c38dbaa2bf1833ac0acd8e6f1d28d04f75594d23e830361fd5b9cdb"
+      },
+      "word_sequence_similarity": 0.977011,
+      "candidate_count": 1,
+      "delta_category": "working_substitutions_or_revisions",
+      "removed_token_occurrences": 2,
+      "added_token_occurrences": 2,
+      "operations": [
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "2"
+          ],
+          "working_tokens": [
+            "1"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "3"
+          ],
+          "working_tokens": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Mexico - mer divine.md",
+      "target_fingerprint": {
+        "bytes": 312,
+        "sha256": "86e9faaf105d4e6d1bf31611275fefba6e14840b9d57fe04ba4a97c8f18949a6"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "4F69A452-E71A-4CF2-AC90-BC8FA771CE72",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/Histoires (idées)/Mexico - mer divine.md",
+        "body_similarity": 0.785185,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 186,
+        "sha256": "f42aeea232c7dcd707a0b5094b02e11af3183593b6526aa53b340e8d50400a25"
+      },
+      "word_sequence_similarity": 0.869565,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Notes",
+            "d",
+            "auteur"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Réalité = --.md",
+      "target_fingerprint": {
+        "bytes": 3066,
+        "sha256": "76fe6c9e6c60ef79358955f88ea9a41165cfdc60d4a4cc64269e08b4ed617283"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "FEEFC131-163E-4B4F-AE2B-154FD1FE8C66",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/Histoires (idées)/Réalité = --.md",
+        "body_similarity": 0.883089,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 2332,
+        "sha256": "c946a62471fbc98944d803996c2f97aa6592e660e95214d1e7bd861f9d701a81"
+      },
+      "word_sequence_similarity": 0.988539,
+      "candidate_count": 1,
+      "delta_category": "working_substitutions_or_revisions",
+      "removed_token_occurrences": 3,
+      "added_token_occurrences": 5,
+      "operations": [
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "goutte",
+            "flocon"
+          ],
+          "working_tokens": [
+            "Goutte",
+            "le",
+            "Flocon"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "flocon"
+          ],
+          "working_tokens": [
+            "le",
+            "Flocon"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Soleil-Lumière toujours présent.md",
+      "target_fingerprint": {
+        "bytes": 1137,
+        "sha256": "2c1e96ef1117e0dfb6604e015af17f35d3a0d6dc24ad47dd67bfeda67beae8a3"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "949BF599-D761-4701-B78D-C1161451BBE9",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/Histoires (idées)/Soleil-Lumière toujours présent.md",
+        "body_similarity": 0.226164,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 264,
+        "sha256": "0cce927782711c6c9de7bea20a1b40dfbddf0a937ae90ef51a367078f5a71335"
+      },
+      "word_sequence_similarity": 0.888889,
+      "candidate_count": 1,
+      "delta_category": "working_substitutions_or_revisions",
+      "removed_token_occurrences": 1,
+      "added_token_occurrences": 4,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Notes",
+            "d",
+            "auteur"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "nuages"
+          ],
+          "working_tokens": [
+            "Nuages"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Untitled/Lights on River Handwritten.md",
+      "target_fingerprint": {
+        "bytes": 11741,
+        "sha256": "b9cc47791632503596de1d8664ef8047c7264ae40ffc1082745f789d6561a956"
+      },
+      "candidate_identity_certified": false,
+      "delta_category": "no_same_name_candidate"
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Untitled/Lights on River Refined.md",
+      "target_fingerprint": {
+        "bytes": 7038,
+        "sha256": "20f72a5093af0d7d68f0b246e6a2503133ec7c4562265a4085fc9d8017bc0524"
+      },
+      "candidate_identity_certified": false,
+      "delta_category": "no_same_name_candidate"
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Untitled/Lights on River Transcription.md",
+      "target_fingerprint": {
+        "bytes": 6191,
+        "sha256": "3c541b62dbec988424af2498d0cc1874d6d458efb57b4fce40339d3fbdba68b9"
+      },
+      "candidate_identity_certified": false,
+      "delta_category": "no_same_name_candidate"
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/A. ÉVEIL - CONSCIENCE--•/Now - rien à faire.md",
+      "target_fingerprint": {
+        "bytes": 1134,
+        "sha256": "49c7e016b6b792844b5810649e25a02e298cb207f7abefecd3b8ac5227955dd1"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "50CD50BA-299D-4BAE-BD3F-E7EBD26C7586",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/IDEES GENERALES/A. ÉVEIL - CONSCIENCE--•/Now - rien à faire.md",
+        "body_similarity": 0.989937,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 977,
+        "sha256": "5a19d3b0b7744dbe3d9e47824c5997db3aa6c7ccf5a7da2176a16c211d4e25b8"
+      },
+      "word_sequence_similarity": 1.0,
+      "candidate_count": 1,
+      "delta_category": "same_prose_word_tokens",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 0,
+      "operations": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/A. ÉVEIL - CONSCIENCE--•/Qui suis-je.md",
+      "target_fingerprint": {
+        "bytes": 705,
+        "sha256": "74eccff585fad4bd328d8aaab4730fff57a447a057f37c799321818592699e53"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "78FD5A16-4CBC-4FA1-A0C5-EED7A3674235",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/IDEES GENERALES/A. ÉVEIL - CONSCIENCE--•/Qui suis-je.md",
+        "body_similarity": 0.986807,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 512,
+        "sha256": "4511dd7a053c5404d3463f58406433246f0fc2d3f9378080af9a1e3b4f00c099"
+      },
+      "word_sequence_similarity": 0.985714,
+      "candidate_count": 1,
+      "delta_category": "working_substitutions_or_revisions",
+      "removed_token_occurrences": 1,
+      "added_token_occurrences": 1,
+      "operations": [
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "égo"
+          ],
+          "working_tokens": [
+            "Égo"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/A. ÉVEIL - CONSCIENCE--•/You can NOT not make it! (become alive - aware) --- so RELAX and ENJOY --).md",
+      "target_fingerprint": {
+        "bytes": 601,
+        "sha256": "a54c865078a9822b828a9be248fbb8295c570e5f3dc3e5806f4e17211df3519e"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "7E03E23F-2D93-4707-911B-A2E7DDC2BE96",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/IDEES GENERALES/A. ÉVEIL - CONSCIENCE--•/You can NOT not make it! (become alive - aware) --- so RELAX and ENJOY --).md",
+        "body_similarity": 0.987342,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 480,
+        "sha256": "f0fdb7f82a52a54eed5718d099643f55d2bd6b388dbf4853e03baf8e9b400e37"
+      },
+      "word_sequence_similarity": 1.0,
+      "candidate_count": 1,
+      "delta_category": "same_prose_word_tokens",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 0,
+      "operations": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/A. ÉVEIL - CONSCIENCE--•/_A. Éveil - Conscience--•.md",
+      "target_fingerprint": {
+        "bytes": 443,
+        "sha256": "f4f6ea59946188179e7ca626153d43c0def74b0f841488f0a5e1548b1051d154"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "F05FB0F2-A12D-4AD1-BD31-5860102F3971",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/IDEES GENERALES/A. ÉVEIL - CONSCIENCE--•/_A. ÉVEIL - CONSCIENCE--•.md",
+        "body_similarity": 0.993151,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 288,
+        "sha256": "35d19a40501e6760614db55e96b920c7969836dcbdaa31830ada3cee3cf06440"
+      },
+      "word_sequence_similarity": 1.0,
+      "candidate_count": 1,
+      "delta_category": "same_prose_word_tokens",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 0,
+      "operations": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/B. ILLUSION - RÉALITÉ--•/Coupé de la réalité.md",
+      "target_fingerprint": {
+        "bytes": 825,
+        "sha256": "5e11aa889557897cfc8df7c7adda5168a7223539014ac3771bb88c6ddfbebe62"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "A87D1184-2CAA-4AC7-B384-71D674904836",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/IDEES GENERALES/B. ILLUSION - RÉALITÉ--•/Coupé de la réalité.md",
+        "body_similarity": 0.981891,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 674,
+        "sha256": "9660e1a8f8f13aa87e35d3bf0043eabfb652127597ca38f9fc9493c769c90039"
+      },
+      "word_sequence_similarity": 1.0,
+      "candidate_count": 1,
+      "delta_category": "same_prose_word_tokens",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 0,
+      "operations": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/B. ILLUSION - RÉALITÉ--•/Dieu joue à cache cache.md",
+      "target_fingerprint": {
+        "bytes": 438,
+        "sha256": "33a77f1d96c2527bb62363e9526cbce9c913023fffd853e4efa729350552f3f6"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "CDDD62C1-EF6E-4790-A806-5AE1120FE44D",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/IDEES GENERALES/B. ILLUSION - RÉALITÉ--•/Dieu joue à cache cache.md",
+        "body_similarity": 0.984615,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 348,
+        "sha256": "9f7c5cc14a8b4188da59021ef077007c9ac8f2fbc14ea7eda42c7a93f40891e4"
+      },
+      "word_sequence_similarity": 1.0,
+      "candidate_count": 1,
+      "delta_category": "same_prose_word_tokens",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 0,
+      "operations": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/B. ILLUSION - RÉALITÉ--•/God is only one thought away.md",
+      "target_fingerprint": {
+        "bytes": 681,
+        "sha256": "0e406d85e34e134a8da08404a24108c325111fdd0f3285b72148cb0792bd12f1"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "1F320DFC-F766-45D4-A9FA-913EE698049A",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/IDEES GENERALES/B. ILLUSION - RÉALITÉ--•/God is only one thought away.md",
+        "body_similarity": 0.979167,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 553,
+        "sha256": "44909466677c9fede5345ff0e98025ecf7ec4859d16a604277fc9c9015c7e94f"
+      },
+      "word_sequence_similarity": 1.0,
+      "candidate_count": 1,
+      "delta_category": "same_prose_word_tokens",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 0,
+      "operations": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/B. ILLUSION - RÉALITÉ--•/Vitre-Miroir- Reflets - illusion - réalité.md",
+      "target_fingerprint": {
+        "bytes": 523,
+        "sha256": "d54aea972859c3969861b3d4fd3bf99a7890fe84f16fff827e7e7b93c9674633"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "62A39897-63D4-4BBA-A8F2-DF65C09E22B6",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/IDEES GENERALES/B. ILLUSION - RÉALITÉ--•/Vitre-Miroir- Reflets - illusion - réalité.md",
+        "body_similarity": 0.979275,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 389,
+        "sha256": "83d423ab56d55062c7358c747fe10d74302716f21571a761f9fff2956f8132ba"
+      },
+      "word_sequence_similarity": 1.0,
+      "candidate_count": 1,
+      "delta_category": "same_prose_word_tokens",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 0,
+      "operations": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/B. ILLUSION - RÉALITÉ--•/_B. Illusion - Réalité--•.md",
+      "target_fingerprint": {
+        "bytes": 423,
+        "sha256": "4b08a904bd9f59356d0cace7d21e8d1cf5f4f2f309c3b54407f0b82eeae8da07"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "8CBFA6E4-8D80-46BF-8BD0-53BC68A36D20",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/IDEES GENERALES/B. ILLUSION - RÉALITÉ--•/_B. ILLUSION - RÉALITÉ--•.md",
+        "body_similarity": 0.993827,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 311,
+        "sha256": "8474e486412068e4c8e1a3666e70dfebae68f6269aaf14cde73a65792ec7029a"
+      },
+      "word_sequence_similarity": 1.0,
+      "candidate_count": 1,
+      "delta_category": "same_prose_word_tokens",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 0,
+      "operations": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/C. ÊTRE - IDENTITÉ--•/Etre sois (sois-même) pour etre finalement le Sois (l'Ètre).md",
+      "target_fingerprint": {
+        "bytes": 463,
+        "sha256": "45fc2c8f60f105d9d76a4b5bcf0c905f0ba7efe11d8446499bfbd95cc7711880"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "F14C8124-04A0-45D9-934E-817FF168532C",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/IDEES GENERALES/C. ÊTRE - IDENTITÉ--•/Etre sois (sois-même) pour etre finalement le Sois (l'Ètre).md",
+        "body_similarity": 0.955556,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 311,
+        "sha256": "e34a91175f9282f42216d29fc7eda32be8f8fd46bc892bfc547de37b624fddda"
+      },
+      "word_sequence_similarity": 1.0,
+      "candidate_count": 1,
+      "delta_category": "same_prose_word_tokens",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 0,
+      "operations": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/C. ÊTRE - IDENTITÉ--•/Reconnaître l'ETRE de la personne.md",
+      "target_fingerprint": {
+        "bytes": 439,
+        "sha256": "9d568ac84cb7dc2233473e5a3dffaf5a49af7534609a31172ff36ce9395c174f"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "611D5700-D351-497C-BAE9-9646CF3A6522",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/IDEES GENERALES/C. ÊTRE - IDENTITÉ--•/Reconnaître l'ETRE de la personne.md",
+        "body_similarity": 0.978102,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 310,
+        "sha256": "da937fd97a8428aa2c5e67c3c53a7ff60f59fdcd8ef427fc8bf4b077b0a424f4"
+      },
+      "word_sequence_similarity": 1.0,
+      "candidate_count": 1,
+      "delta_category": "same_prose_word_tokens",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 0,
+      "operations": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/C. ÊTRE - IDENTITÉ--•/_C. Être - Identité--•.md",
+      "target_fingerprint": {
+        "bytes": 417,
+        "sha256": "1f57e3c14f63c83a2e6aec1942a92f507ffde728dfca3f3b00f75a79259fd2c9"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "20B75AD3-8838-4A9C-BBEC-37C549442097",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/IDEES GENERALES/C. ÊTRE - IDENTITÉ--•/_C. ÊTRE - IDENTITÉ--•.md",
+        "body_similarity": 0.993377,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 291,
+        "sha256": "9082c533ec5d2d0e6a3019825b0531681843ae2b9f8797ad4672dd4698ea5c54"
+      },
+      "word_sequence_similarity": 1.0,
+      "candidate_count": 1,
+      "delta_category": "same_prose_word_tokens",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 0,
+      "operations": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/D. VIE - MOUVEMENT--•/Aimer ce quôn fait, pas l'inverse.md",
+      "target_fingerprint": {
+        "bytes": 397,
+        "sha256": "00572b492443b22985bfba921a29c697ee6eaabbef496706d8f7ee687661a843"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "00057D2E-A21C-4E73-B340-E52B37A980CE",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/IDEES GENERALES/D. VIE - MOUVEMENT--•/Aimer ce quôn fait, pas l'inverse.md",
+        "body_similarity": 0.969388,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 265,
+        "sha256": "b2f0f8ebed9fceee9e071f93646ba334c0ac1e5174294f705fac655e7f88fd0b"
+      },
+      "word_sequence_similarity": 1.0,
+      "candidate_count": 1,
+      "delta_category": "same_prose_word_tokens",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 0,
+      "operations": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/D. VIE - MOUVEMENT--•/Chat aligné avec l'univers.md",
+      "target_fingerprint": {
+        "bytes": 483,
+        "sha256": "d622bc4d7e2b27ecbb52ea4f47b43e966216adcba3074f25da7a9d284f209718"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "20370C4C-7D65-447F-88D2-A9D8639C4078",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/IDEES GENERALES/D. VIE - MOUVEMENT--•/Chat aligné avec l'univers.md",
+        "body_similarity": 0.975155,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 315,
+        "sha256": "0ea64fce33e26bde7ad71d76c33e77e72a6337ba1d691e6184873cb7a533aa56"
+      },
+      "word_sequence_similarity": 1.0,
+      "candidate_count": 1,
+      "delta_category": "same_prose_word_tokens",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 0,
+      "operations": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/D. VIE - MOUVEMENT--•/_D. Vie - Mouvement--•.md",
+      "target_fingerprint": {
+        "bytes": 427,
+        "sha256": "e890ede065ce439da6bf6520033b93de415942cc0838edfd3d52e3bcbb0c65b5"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "3307982A-73D1-48F2-BE93-AE2BD7A58E1D",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/IDEES GENERALES/D. VIE - MOUVEMENT--•/_D. VIE - MOUVEMENT--•.md",
+        "body_similarity": 0.993939,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 302,
+        "sha256": "fa0cc7315025f24663316f88846d388aca5343a1f34d3d96bb56be842a027ab6"
+      },
+      "word_sequence_similarity": 1.0,
+      "candidate_count": 1,
+      "delta_category": "same_prose_word_tokens",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 0,
+      "operations": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/E. UNITÉ - AMOUR--•/We are all one.md",
+      "target_fingerprint": {
+        "bytes": 521,
+        "sha256": "34104e54d8457452bf3ae35b24f6f717f46ec58bd527ab09d9d6134d5d89675c"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "C5F4DF5D-0840-4D79-BD83-6C241C8DC0BC",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/IDEES GENERALES/E. UNITÉ - AMOUR--•/We are all one.md",
+        "body_similarity": 0.986799,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 433,
+        "sha256": "57307880963af1bb1e985fd833c145ee191057aa29c8819bf69609073a0d79cb"
+      },
+      "word_sequence_similarity": 1.0,
+      "candidate_count": 2,
+      "delta_category": "same_prose_word_tokens",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 0,
+      "operations": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/E. UNITÉ - AMOUR--•/_E. Unité - Amour--•.md",
+      "target_fingerprint": {
+        "bytes": 350,
+        "sha256": "9733a936cd3eaf9289f0dbf863dde0ba4d19fad441230300fa6cada69da2d6d7"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "BAB9C068-FBCE-4B5A-A54B-C5F911E25C23",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/IDEES GENERALES/E. UNITÉ - AMOUR--•/_E. UNITÉ - AMOUR--•.md",
+        "body_similarity": 0.987654,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 217,
+        "sha256": "7e557e430d5fdc49636a804f3cdd1573334d3cf4c8d9c4a799065a417d9cf771"
+      },
+      "word_sequence_similarity": 1.0,
+      "candidate_count": 1,
+      "delta_category": "same_prose_word_tokens",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 0,
+      "operations": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/F. SPIRITUALITÉ - RELIGION--•/Force vs Power.md",
+      "target_fingerprint": {
+        "bytes": 1934,
+        "sha256": "aa337dc0d7cc767676c0ac2bdac332559023ca220afe29ebfb43ee93f58f79c7"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "F1316CE2-2C25-4DB1-A295-F53725EF0437",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/IDEES GENERALES/F. SPIRITUALITÉ - RELIGION--•/Force vs Power.md",
+        "body_similarity": 0.999354,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 1753,
+        "sha256": "19b7ca2c84a569e1ab8c7acef55a8d42992498a901461b0b813c3506579002b8"
+      },
+      "word_sequence_similarity": 1.0,
+      "candidate_count": 2,
+      "delta_category": "same_prose_word_tokens",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 0,
+      "operations": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/F. SPIRITUALITÉ - RELIGION--•/Religions = couvrent divers stades de croissance de l'humain.md",
+      "target_fingerprint": {
+        "bytes": 694,
+        "sha256": "c66b11ecf8e8aa9ae45788adfb1e4dad46ed9451db9322642d407030d6641cea"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "CE6FD30E-DE12-461D-AD06-D1DA81B68BF7",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/IDEES GENERALES/F. SPIRITUALITÉ - RELIGION--•/Religions = couvrent divers stades de croissance de l'humain.md",
+        "body_similarity": 0.987654,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 557,
+        "sha256": "aa33c0fe80e6eac6cfd46d104b9609beb38d28dfa4e81db16cdbd676aef10309"
+      },
+      "word_sequence_similarity": 1.0,
+      "candidate_count": 1,
+      "delta_category": "same_prose_word_tokens",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 0,
+      "operations": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/F. SPIRITUALITÉ - RELIGION--•/Seule Vraie Lecon.md",
+      "target_fingerprint": {
+        "bytes": 382,
+        "sha256": "ea527edba223d76581481f68ed09820bfb297afd8618c0ecf3300247060ccb97"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "BAE58CB4-EC95-4D7A-958B-8B7713D79C39",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/IDEES GENERALES/F. SPIRITUALITÉ - RELIGION--•/SEULE VRAIE LECON.md",
+        "body_similarity": 0.966443,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 283,
+        "sha256": "7c761dada2c26c69850c683a55a459685b831aa25241ac87c0b61b8d352c5a47"
+      },
+      "word_sequence_similarity": 1.0,
+      "candidate_count": 1,
+      "delta_category": "same_prose_word_tokens",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 0,
+      "operations": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/F. SPIRITUALITÉ - RELIGION--•/_F. Spiritualité - Religion--•.md",
+      "target_fingerprint": {
+        "bytes": 415,
+        "sha256": "795b9fac60d32ae564ed099ce6c2b52a485826e77ec30812c8250ec9e0854caa"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "F8777C77-A4CE-4A8D-B94C-C75B756DA44B",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/IDEES GENERALES/F. SPIRITUALITÉ - RELIGION--•/_F. SPIRITUALITÉ - RELIGION--•.md",
+        "body_similarity": 0.987261,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 308,
+        "sha256": "3d99e4fdfdb3f4b2736ee3a65d8ab52a70e250afd9e10d04c316df9dbe3ff80c"
+      },
+      "word_sequence_similarity": 1.0,
+      "candidate_count": 1,
+      "delta_category": "same_prose_word_tokens",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 0,
+      "operations": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/G. PRATIQUE - RAPPEL--•/ABC de la Vie & Prière.md",
+      "target_fingerprint": {
+        "bytes": 1006,
+        "sha256": "b34bc6e75d433da9549d1339e55e3e3f69c2250fa45ed749e482613421bf5888"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "7B05CB2B-6FD5-404D-BDEC-3FD22EFA3E0D",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/IDEES GENERALES/G. PRATIQUE - RAPPEL--•/ABC de la Vie & Prière.md",
+        "body_similarity": 0.977712,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 867,
+        "sha256": "0aa46e1df2acbe45eb5b5af58c72c21e7215eef33f60f83952917958742948d6"
+      },
+      "word_sequence_similarity": 0.972222,
+      "candidate_count": 1,
+      "delta_category": "working_substitutions_or_revisions",
+      "removed_token_occurrences": 4,
+      "added_token_occurrences": 2,
+      "operations": [
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "difficulty",
+            "to"
+          ],
+          "working_tokens": [
+            "difficultyto"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "of",
+            "accomplishing"
+          ],
+          "working_tokens": [
+            "ofaccomplishing"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/G. PRATIQUE - RAPPEL--•/MOTO --- STOP… BREATH… SMILE/Stop judging - ne fait rien.md",
+      "target_fingerprint": {
+        "bytes": 517,
+        "sha256": "047bfdf97ec8e52e38790adbb61b9becb734baefb6a45c1265e5be3b5688ade3"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "D75F7D24-A702-42E3-9B33-BE55A95CBFEE",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/IDEES GENERALES/G. PRATIQUE - RAPPEL--•/MOTO --- STOP… BREATH… SMILE/Stop judging - ne fait rien.md",
+        "body_similarity": 0.982609,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 396,
+        "sha256": "32f9f0ea531e2e1f8855069a8520d4c91ee89306b3c710b28f87bf747246aebc"
+      },
+      "word_sequence_similarity": 1.0,
+      "candidate_count": 1,
+      "delta_category": "same_prose_word_tokens",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 0,
+      "operations": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/G. PRATIQUE - RAPPEL--•/MOTO --- STOP… BREATH… SMILE/_Moto --- Stop… Breath… Smile.md",
+      "target_fingerprint": {
+        "bytes": 499,
+        "sha256": "096531d364f6f2b63f858fd93fd5f38509c0c76a437c2d898c8dd4e70d5060ce"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "00BA62E6-5C27-4685-9187-33196330C225",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/IDEES GENERALES/G. PRATIQUE - RAPPEL--•/MOTO --- STOP… BREATH… SMILE/_MOTO --- STOP… BREATH… SMILE.md",
+        "body_similarity": 0.986301,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 382,
+        "sha256": "6cbb24e81ac11d85078ea8985c83d2e0210151c5a5fcbf2b3c755d5d7eba2cfe"
+      },
+      "word_sequence_similarity": 1.0,
+      "candidate_count": 1,
+      "delta_category": "same_prose_word_tokens",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 0,
+      "operations": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/G. PRATIQUE - RAPPEL--•/_G. Pratique - Rappel--•.md",
+      "target_fingerprint": {
+        "bytes": 338,
+        "sha256": "8954ef3f58b7973008cc76be99fa463328a256555127f5cdafffa40368aba7ff"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "EFC401F0-348F-44D0-AEC7-B1B24E23574D",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/IDEES GENERALES/G. PRATIQUE - RAPPEL--•/_G. PRATIQUE - RAPPEL--•.md",
+        "body_similarity": 0.988372,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 228,
+        "sha256": "3d88be9443e4a4466d3beb1e79c7e87e1b378cd457874fe4717d0461c0113f52"
+      },
+      "word_sequence_similarity": 1.0,
+      "candidate_count": 1,
+      "delta_category": "same_prose_word_tokens",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 0,
+      "operations": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/H. RÉFÉRENCES - MÉTAPHORES--•/Apprentissage 100eme singe.md",
+      "target_fingerprint": {
+        "bytes": 424,
+        "sha256": "f2c7cda2e394475830cfdcca18280dfb0e6a97be9c8b2e2b370e1b06dee5c78e"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "D6D9CB03-3C32-470C-8225-FB84D5C44E1D",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/IDEES GENERALES/H. RÉFÉRENCES - MÉTAPHORES--•/Apprentissage 100eme singe.md",
+        "body_similarity": 0.984127,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 302,
+        "sha256": "694557fbdb335854fb7a69d35d76368d20e2aab3bbcefe4c027e89a3150fdecb"
+      },
+      "word_sequence_similarity": 0.938776,
+      "candidate_count": 1,
+      "delta_category": "working_substitutions_or_revisions",
+      "removed_token_occurrences": 1,
+      "added_token_occurrences": 2,
+      "operations": [
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "flocon"
+          ],
+          "working_tokens": [
+            "le",
+            "Flocon"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/H. RÉFÉRENCES - MÉTAPHORES--•/_H. Références - Métaphores--•.md",
+      "target_fingerprint": {
+        "bytes": 352,
+        "sha256": "5f4b0f8aafe92965d7b8c716ae1fe7fc2eea8e745b862abb27791b2a2ce415e7"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "F43C6185-60AB-4AAE-A4B8-0318A6BE86F3",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/IDEES GENERALES/H. RÉFÉRENCES - MÉTAPHORES--•/_H. RÉFÉRENCES - MÉTAPHORES--•.md",
+        "body_similarity": 0.988095,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 239,
+        "sha256": "602988f7782b06a74c98cd870e13a79bac5060e9103216649443e97a978bf0f6"
+      },
+      "word_sequence_similarity": 1.0,
+      "candidate_count": 1,
+      "delta_category": "same_prose_word_tokens",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 0,
+      "operations": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Summary.md",
+      "target_fingerprint": {
+        "bytes": 16577,
+        "sha256": "3704e69543479e816fed56da6dd91d259b93e3384090dff4b554576c5a9f06c4"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "60F5A972-4978-44C1-8492-6FC36EC648F0",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Summary.md",
+        "body_similarity": 0.981647,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 15685,
+        "sha256": "a7645fa98bf36a6369d1b9830974dc9c143b4478c689942c82f8b733bc80f631"
+      },
+      "word_sequence_similarity": 0.989406,
+      "candidate_count": 1,
+      "delta_category": "working_substitutions_or_revisions",
+      "removed_token_occurrences": 25,
+      "added_token_occurrences": 28,
+      "operations": [
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "égo"
+          ],
+          "working_tokens": [
+            "Égo"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "égo"
+          ],
+          "working_tokens": [
+            "Égo"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "es",
+            "complet",
+            "tel",
+            "que",
+            "tu",
+            "es"
+          ],
+          "working_tokens": [
+            "Es",
+            "Complet",
+            "Tel",
+            "Que"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "es",
+            "suffisant",
+            "tel",
+            "que"
+          ],
+          "working_tokens": [
+            "Es",
+            "Tu",
+            "Es",
+            "Suffisant",
+            "Tel",
+            "Que"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "égoet"
+          ],
+          "working_tokens": [
+            "Égoet"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "n"
+          ],
+          "working_tokens": [
+            "N"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "a",
+            "pas",
+            "de",
+            "temps"
+          ],
+          "working_tokens": [
+            "A",
+            "Pas",
+            "De",
+            "Temps"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "passé",
+            "et",
+            "le",
+            "future",
+            "n"
+          ],
+          "working_tokens": [
+            "Passé",
+            "Et",
+            "Le",
+            "Future",
+            "N"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "Ether"
+          ],
+          "working_tokens": [
+            "Éther"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "diversité"
+          ],
+          "working_tokens": [
+            "Diversité"
+          ]
+        },
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/5 Elements.md",
+      "target_fingerprint": {
+        "bytes": 978,
+        "sha256": "1f78508a595c3c110ec2f951c6c9c1d813ff550a32070f9307108cbabcc24dd1"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "98F91936-FCD9-4E83-8F1C-D3EDB2870EC2",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/5 Elements.md",
+        "body_similarity": 0.190981,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 186,
+        "sha256": "ff485760b1280232174bd619e091e1109dd982f5ea03cb5aeb6df433709ce3d7"
+      },
+      "word_sequence_similarity": 0.833333,
+      "candidate_count": 1,
+      "delta_category": "working_substitutions_or_revisions",
+      "removed_token_occurrences": 1,
+      "added_token_occurrences": 5,
+      "operations": [
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "Ether"
+          ],
+          "working_tokens": [
+            "Éther",
+            "Liens",
+            "Histoires",
+            "Idées",
+            "Métaphores"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Abandonnes-toi/Sois humble.md",
+      "target_fingerprint": {
+        "bytes": 1092,
+        "sha256": "1f97eb7e1d545937e1fa589d00f48c6d5a0967b0200817529b7ed341b537ae80"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "7245348A-AF5E-4C0B-8045-274593C55507",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Abandonnes-toi/Sois humble.md",
+        "body_similarity": 0.563923,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 447,
+        "sha256": "aa7c5f09ac094f7ee78bfbe8add98351d786b2e4e084719a3749cc673fe7cba2"
+      },
+      "word_sequence_similarity": 0.97479,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Agit toujours depuis cet espace de quiétude à l’in.md",
+      "target_fingerprint": {
+        "bytes": 1147,
+        "sha256": "5841b9be1e839c34f642c398c0d3d67b3248cd656d4b7083e0d3ec86803315c4"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "72AA11B5-EE59-4D23-B780-D95C355C4DDF",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Agit toujours depuis cet espace de quiétude à l’in.md",
+        "body_similarity": 0.319911,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 356,
+        "sha256": "e329aa4ce63797a332998223cd283bb1a67f3641bc3391fcbb15f6e232681b53"
+      },
+      "word_sequence_similarity": 0.928571,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 4,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées",
+            "Métaphores"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Apprend à écouter des autres cerveaux - le coeur e.md",
+      "target_fingerprint": {
+        "bytes": 1151,
+        "sha256": "3bfe56ffae1a959533c4ac644ff8b55b0a10e5a4bc66302c2b542f60bd9193ec"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "F58BB6D5-D7EF-443B-A569-40D9DA3B1244",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Apprend à écouter des autres cerveaux - le coeur e.md",
+        "body_similarity": 0.276855,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 328,
+        "sha256": "7709e304d60a40f7e69b21ba8d3078ffb77016c07d4752c9cface38d55f0725f"
+      },
+      "word_sequence_similarity": 0.916667,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 4,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées",
+            "Métaphores"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Ce qui est au-dessus et comme ce qui est en dessou.md",
+      "target_fingerprint": {
+        "bytes": 1282,
+        "sha256": "05e935186b3124b3c111ce13a356e03767ee3ed374354f63fecac7e9cefde974"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "851B2B83-BF11-44AD-8607-AEBC6D72B9B9",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Ce qui est au-dessus et comme ce qui est en dessou.md",
+        "body_similarity": 0.695096,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 692,
+        "sha256": "e5b8f8932fec0be9a5d631b11f77e45d72cd8c57e49b1d493ecc7994915cf5d1"
+      },
+      "word_sequence_similarity": 0.98324,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Comporte-toi toujours comme si tu l’avais déjà, co.md",
+      "target_fingerprint": {
+        "bytes": 1154,
+        "sha256": "aa9e3c545cf28d3add756c96342d2b2872d040673f0d0d3e6b57b50c3ac01d73"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "F534F0C8-D9A1-431C-BA2A-6C83300B212F",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Comporte-toi toujours comme si tu l’avais déjà, co.md",
+        "body_similarity": 0.510358,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 488,
+        "sha256": "dd6cd0a07df30fc6f2bf5c9008c53fb77844e5e1c26efb89c0996fe6ecf93c07"
+      },
+      "word_sequence_similarity": 0.970874,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/C’est seulement un jeu, une pièce de théâtre. Rien.md",
+      "target_fingerprint": {
+        "bytes": 1356,
+        "sha256": "0aadf9224a3eb63305ae36dd2ba8c43629759619aff2ecc0f97140cce7b0ab47"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "A62C25D6-5B10-436B-8C07-01D7F579E68C",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/C’est seulement un jeu, une pièce de théâtre. Rien.md",
+        "body_similarity": 0.380872,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 452,
+        "sha256": "6cbcc3e864831bce2d16d8d9909b4b4a5f8e4ea2cfc867b45fdf21d8f49e6818"
+      },
+      "word_sequence_similarity": 0.958333,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 4,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées",
+            "Métaphores"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Dieu est Amour. L’ Amour est dieu.md",
+      "target_fingerprint": {
+        "bytes": 875,
+        "sha256": "a0f0c7e618000b3c4dc5160d0523c20777a2b2640332b2bc2ffd1532d33a27b9"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "1B0BB37F-68C0-4A12-8759-87FA13FD07C6",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Dieu est Amour. L’ Amour est dieu.md",
+        "body_similarity": 0.212963,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 232,
+        "sha256": "47fbdc80468fdc8d739a161650ad445f567454047517bd0f92b7ab570e8e3363"
+      },
+      "word_sequence_similarity": 0.903226,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Dieu est amour et conscience pur, exprimée au trav.md",
+      "target_fingerprint": {
+        "bytes": 1221,
+        "sha256": "404e0a2d892cfead648a49d2b2b605a7e80dd93aef16ab3cff32cd7f8aa0caed"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "AF8360DA-AB3B-4DDD-9875-E16307E9DB78",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Dieu est amour et conscience pur, exprimée au trav.md",
+        "body_similarity": 0.39802,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 410,
+        "sha256": "43f39c8a3114bc2e60c8e461a0814593759185b17083b61398e449d0ed445093"
+      },
+      "word_sequence_similarity": 0.947368,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 4,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées",
+            "Métaphores"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Dieu n’est pas en dehors de cette ombre dans un pa.md",
+      "target_fingerprint": {
+        "bytes": 1628,
+        "sha256": "1408584d562560a1f46fe5366223b76bc6a16fd762fc383f878d724322b2a8b6"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "DCBDC4A2-7B44-407C-99A1-7F6CC24812EE",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Dieu n’est pas en dehors de cette ombre dans un pa.md",
+        "body_similarity": 0.573241,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 716,
+        "sha256": "85911538f640c7d8fad3023ed19454b66fbd9dbc0e886fd2d0f88fcdd0c25200"
+      },
+      "word_sequence_similarity": 0.981481,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 4,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées",
+            "Métaphores"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Dieu, la vie est toujours en train de te de suppor.md",
+      "target_fingerprint": {
+        "bytes": 1145,
+        "sha256": "d490c424f8a4a87c56244e4b43d1ef564c91837bbaafa135d06c24f04bbca18c"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "E4930E8C-395F-4ECA-B0A8-7D12E253D26D",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Dieu, la vie est toujours en train de te de suppor.md",
+        "body_similarity": 0.372632,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 374,
+        "sha256": "07bb33d9d65c6af1fc6e8db5b0e49572b31897e0145a77813320bef84af5ed21"
+      },
+      "word_sequence_similarity": 0.941176,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 4,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées",
+            "Métaphores"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Dieu, l’amour est toujours présent. C’est tout ce .md",
+      "target_fingerprint": {
+        "bytes": 998,
+        "sha256": "560093d7c666feff1fdfb864106b07b34f8676b03aa5a59e05fe1be0bd861e67"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "99E23B6B-3C08-40C2-B7DA-7A84DC59619E",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Dieu, l’amour est toujours présent. C’est tout ce .md",
+        "body_similarity": 0.325397,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 342,
+        "sha256": "e0c0068464d60b9af20b84c9c69657ed4c10b5b01935bc4eebe8a691d87298e3"
+      },
+      "word_sequence_similarity": 0.945455,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Donne en retour et partage ta lumière, la lumière.md",
+      "target_fingerprint": {
+        "bytes": 1196,
+        "sha256": "2f388db06513a3234cf3c6d8c4834a7f4d46c087f02101ac26e7bff2e840ad03"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "15AFCF42-7797-48E3-8C7D-3389EA05B884",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Donne en retour et partage ta lumière, la lumière.md",
+        "body_similarity": 0.356779,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 382,
+        "sha256": "c6f6bba89e448d0cec7620e0eaf24a074606e4bbb848c378e8d869facc0eb84d"
+      },
+      "word_sequence_similarity": 0.941176,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 4,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées",
+            "Métaphores"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Faire - Laisser Faire/Fait de ton mieux, l’univers fera le reste. Do yo.md",
+      "target_fingerprint": {
+        "bytes": 922,
+        "sha256": "f6dc5eafcb067659747e3e562d049434ce41e663a5ef2946f9c14ee0650aeab4"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "01F52294-A00C-4818-83A5-96EDD1EF4812",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Faire - Laisser Faire/Fait de ton mieux, l’univers fera le reste. Do yo.md",
+        "body_similarity": 0.425703,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 363,
+        "sha256": "540185614621165558ce4d626b3dffe6a1c0b63ca2aa8ccc4716e080f50b8b0e"
+      },
+      "word_sequence_similarity": 0.955224,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Faire - Laisser Faire/Il n’y a pas de plan, pas d’objectifs, pas de plac.md",
+      "target_fingerprint": {
+        "bytes": 1096,
+        "sha256": "b6d2ebd8459d584bcb0635d7479dddd14558dc2c319b4d8536a067312bf98a1b"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "F07B40C2-2FA0-437D-8AEF-A8098EDED734",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Faire - Laisser Faire/Il n’y a pas de plan, pas d’objectifs, pas de plac.md",
+        "body_similarity": 0.593365,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 532,
+        "sha256": "21c5e59ec76dbfe06a9de6db2251eea8c236bf30eb15bc3bcb51d788c8121183"
+      },
+      "word_sequence_similarity": 0.977778,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Faire - Laisser Faire/Il n’y a rien que tu puisses faire. Il n’y a rien .md",
+      "target_fingerprint": {
+        "bytes": 1251,
+        "sha256": "6fd0bb47bb273ffc0c9e29aa5c9a27d9d9b07c5aa3731305e197ae2cab73784c"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "88D3D6AE-8804-41A3-B4F5-A584808BE22B",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Faire - Laisser Faire/Il n’y a rien que tu puisses faire. Il n’y a rien .md",
+        "body_similarity": 0.468806,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 480,
+        "sha256": "8d9f466063acd0db0bebde4a9d9bd955d6950629298dcb4fb52bf1c4ac763f1a"
+      },
+      "word_sequence_similarity": 0.96875,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 4,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées",
+            "Métaphores"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Faire - Laisser Faire/Il n’y a rien à faire soit simplement et laisse le.md",
+      "target_fingerprint": {
+        "bytes": 1162,
+        "sha256": "9eec5053709395f052f6172da68e393c6427c7b54b99fbb8aac32d5f85ac3bfd"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "35635A79-B5E4-495A-A02B-45B98556539F",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Faire - Laisser Faire/Il n’y a rien à faire soit simplement et laisse le.md",
+        "body_similarity": 0.393075,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 402,
+        "sha256": "5affd379824c84090309d65fab31c6bba6f9b03a48a9afe42afd98fa0c81a54d"
+      },
+      "word_sequence_similarity": 0.952381,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 4,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées",
+            "Métaphores"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Faire - Laisser Faire/Il n’y a rien à faire, mais ça ne veut pas dire qu.md",
+      "target_fingerprint": {
+        "bytes": 1119,
+        "sha256": "ef06d0eb23765f956f8dd198a0d8afd2567303a95954d2a055789c542ad228ce"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "3244EBCB-BBED-4848-9C6A-6B4F9CFF9B6D",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Faire - Laisser Faire/Il n’y a rien à faire, mais ça ne veut pas dire qu.md",
+        "body_similarity": 0.314943,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 348,
+        "sha256": "ff848ea1d8be696f07e8ac56053f462771aa7229b8ca8a4ec742ca24546c7f8c"
+      },
+      "word_sequence_similarity": 0.947368,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 4,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées",
+            "Métaphores"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Faire - Laisser Faire/Il n’y a rien à faire. Laisse faire à travers toi.md",
+      "target_fingerprint": {
+        "bytes": 1259,
+        "sha256": "fd26ee325ea928cb0e52aa2c800708a7a3b20d136c6ab8ec2b338b845416a692"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "F8CC9786-486D-419A-A1AA-289D560619C9",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Faire - Laisser Faire/Il n’y a rien à faire. Laisse faire à travers toi.md",
+        "body_similarity": 0.468806,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 488,
+        "sha256": "6c8bc9ea5ea93ed70b55dc0a5efe1767d49b7f91b1f9a2b96a6ed7ee4ad26c63"
+      },
+      "word_sequence_similarity": 0.964286,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 4,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées",
+            "Métaphores"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Faire - Laisser Faire/Rien à faire.md",
+      "target_fingerprint": {
+        "bytes": 1357,
+        "sha256": "888e1e5df05dab16db44fb88887cf3cbac287cad9688b9400aac413c885eec5e"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "DFA666DB-6EC2-418E-B064-F8259B33DFB8",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Faire - Laisser Faire/Rien à faire.md",
+        "body_similarity": 0.609436,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 590,
+        "sha256": "d39078678a01b9bb6b1f3d8dd311af92152e8a679a5e3dd57fd2c44358e7e017"
+      },
+      "word_sequence_similarity": 0.978947,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 4,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées",
+            "Métaphores"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Faire - Laisser Faire/Tu vas y arriver, nécessairement, assurément. Aucu.md",
+      "target_fingerprint": {
+        "bytes": 1175,
+        "sha256": "d6d1701aeb77fc6219bfad3a8e983b5ebb70747f97f5448b56ef20e5e24807e3"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "14FB6DAB-38B2-49FC-A8DC-3A501DDC7A14",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Faire - Laisser Faire/Tu vas y arriver, nécessairement, assurément. Aucu.md",
+        "body_similarity": 0.393075,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 404,
+        "sha256": "f5818137ccdbc9a1098b1914c5fade0639443373533e4c029738ad57015774f6"
+      },
+      "word_sequence_similarity": 0.9375,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 4,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées",
+            "Métaphores"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Faire - Laisser Faire/Voler plus vite, travailler plus dur, faire plus, .md",
+      "target_fingerprint": {
+        "bytes": 1412,
+        "sha256": "950b86eaf646bbaddaf7ea76a401ad888e17097b44c813fb17e3ec8bf8ab9c7a"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "F370159C-A437-4B11-AB56-F40B35E20B6F",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Faire - Laisser Faire/Voler plus vite, travailler plus dur, faire plus, .md",
+        "body_similarity": 0.587828,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 634,
+        "sha256": "fe9867842807f2f9552460adf14f90e2cbf81d989adb97b56c3ebfd4ffca3f2e"
+      },
+      "word_sequence_similarity": 0.972222,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 4,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées",
+            "Métaphores"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Focalise-toi sur le divin, sur le plus haut et le .md",
+      "target_fingerprint": {
+        "bytes": 1159,
+        "sha256": "358b1e52429217fb6e51d4393a21513df44d5536d292c1dd9f10926a3708cd82"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "70CFBD3D-48CD-413D-BF92-3010D04D03C1",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Focalise-toi sur le divin, sur le plus haut et le .md",
+        "body_similarity": 0.301604,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 336,
+        "sha256": "71b54125a5a5a3619abc2b97627d02e405fbacecee4bda4a07a6c9faadbff4f2"
+      },
+      "word_sequence_similarity": 0.933333,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 4,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées",
+            "Métaphores"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Focalise-toi sur le vaste, sur l’éternel, le divin.md",
+      "target_fingerprint": {
+        "bytes": 1283,
+        "sha256": "0dc42df7aed655ac1b8ae1bc4a94084f9dbf25d2f4399d5db03f3a2608665ba5"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "826099BF-9D64-45BC-B37E-25159D6E39D7",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Focalise-toi sur le vaste, sur l’éternel, le divin.md",
+        "body_similarity": 0.436583,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 462,
+        "sha256": "77cc67d9c2e79e3088f5ac746ca8a481cae2912cb6ec8e8d828302f50f69bf28"
+      },
+      "word_sequence_similarity": 0.96,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 4,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées",
+            "Métaphores"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Force vs. Power.md",
+      "target_fingerprint": {
+        "bytes": 984,
+        "sha256": "3bd5dd19f073ba88da2f8c884ea834686b470b36b667110e9579d7b17607a0df"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "6C943B67-6D53-46A1-849F-F0511B9623E2",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Force vs. Power.md",
+        "body_similarity": 0.450431,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 334,
+        "sha256": "eec0e9392ee864978bf53e59251038dbb3cbfa9dffc468c2afdefc8fc408b873"
+      },
+      "word_sequence_similarity": 0.945455,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Harmonise les vibrations de tes corps, pour les sy.md",
+      "target_fingerprint": {
+        "bytes": 1067,
+        "sha256": "0df93eba5e1e22290fa7e4372bd171a08940b4ece2aed1cf11c04e2026817b51"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "0005B9D1-7275-4E47-8B78-BD3206D171C9",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Harmonise les vibrations de tes corps, pour les sy.md",
+        "body_similarity": 0.446206,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 402,
+        "sha256": "469a5feb235d55ba1e3a4c0e3a4e0a76b872ac314f7c5a0d1cfeae4b96b0d552"
+      },
+      "word_sequence_similarity": 0.957746,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Heureux & Sage = inter-reliés.md",
+      "target_fingerprint": {
+        "bytes": 1323,
+        "sha256": "d53b0828ca043d7310546ea00e8397e419a2587f3b70650f5e78bd245138c244"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "CB204E6B-D75B-4800-ACB5-B34BB2DA45F7",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Heureux & Sage = inter-reliés.md",
+        "body_similarity": 0.6375,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 642,
+        "sha256": "6e2deb1b9857aec66f217c8a30720a916f59b6f27489974a962923fe59ae8cc3"
+      },
+      "word_sequence_similarity": 0.982249,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Honore la vie dans toutes ses formes - énergie, se.md",
+      "target_fingerprint": {
+        "bytes": 1096,
+        "sha256": "48300dc41a14e8f2d5e8836caffd005672bec1310c390931e678f4466bb7da55"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "BB0C4240-15B3-45A2-AFC3-33F6951C6199",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Honore la vie dans toutes ses formes - énergie, se.md",
+        "body_similarity": 0.495951,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 444,
+        "sha256": "832e449c919a9b45f2f63e35c0ff24db96b8aa31cfebf923a53e2392c8953978"
+      },
+      "word_sequence_similarity": 0.963855,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Il N’y A Pas De Temps. Le Passé Et Le Future N’exi/Le futur n’arrivera jamais - il est une projection.md",
+      "target_fingerprint": {
+        "bytes": 1076,
+        "sha256": "1ab34e591ec4f30ef8002a7a0cac8dfea248f1d3d2279c537c71a012cbfa446c"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "FAD83988-AD03-4E1A-B64C-6D0F7E9C4708",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Il n’y a pas de temps. Le passé et le future n’exi/Le futur n’arrivera jamais - il est une projection.md",
+        "body_similarity": 0.432609,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 406,
+        "sha256": "f4c960ccfd14728cfe43187727bc265633673483da8bcdc5ed8570bf7c1b4326"
+      },
+      "word_sequence_similarity": 0.96,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Il N’y A Pas De Temps. Le Passé Et Le Future N’exi/Le passé n’existe plus, n’a jamais existé. Tu n’es.md",
+      "target_fingerprint": {
+        "bytes": 866,
+        "sha256": "8a8672515008a16966cfdfaa761e66ab87b0ebf9353067becaaca80b6e510b65"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "580DAA55-971D-4B3F-863F-CB567326E5A2",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Il n’y a pas de temps. Le passé et le future n’exi/Le passé n’existe plus, n’a jamais existé. Tu n’es.md",
+        "body_similarity": 0.520588,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 410,
+        "sha256": "7a2d9d8a1ec1727c5ac5c1b00077d981dcbbc27381eed9b1ee46c31604c0bfea"
+      },
+      "word_sequence_similarity": 0.96,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Il n’y a pas de fin à l’expérience de l’amour, à l.md",
+      "target_fingerprint": {
+        "bytes": 1185,
+        "sha256": "a1657041ee023743c1f0e9f2289160909bfc0dacdcc2491aca26215bdb626390"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "A74B4B08-2236-4ACB-8703-A5E98160B60B",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Il n’y a pas de fin à l’expérience de l’amour, à l.md",
+        "body_similarity": 0.487361,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 482,
+        "sha256": "25ab240f2ca57c8e7e0dfdbf3a19f574bbfaa2f0b787d6c78a1e0058ee1cb943"
+      },
+      "word_sequence_similarity": 0.973913,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Il n’y a pas de pêcher de punition - le péché orig.md",
+      "target_fingerprint": {
+        "bytes": 1260,
+        "sha256": "420bf6c655d9272dbca689d55c4e2fecd91406b99d23612a2f948be1a2074c75"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "F3D0D34B-F163-471A-BF73-32F811F38C27",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Il n’y a pas de pêcher de punition - le péché orig.md",
+        "body_similarity": 0.578333,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 578,
+        "sha256": "7f9cd0869066277865fea119a1a9597398366da54e8fde67140e65e20d9e5c70"
+      },
+      "word_sequence_similarity": 0.979021,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Il n’y a que l’amour. L’expérience de l’amour et l.md",
+      "target_fingerprint": {
+        "bytes": 1130,
+        "sha256": "58c57f852c89d25fa8134936df0e92affcd985cb0a218f29e5dfa3ce3db0e198"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "76B67C5F-4438-4FC7-84CD-9E1C3616F1B5",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Il n’y a que l’amour. L’expérience de l’amour et l.md",
+        "body_similarity": 0.492032,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 490,
+        "sha256": "b7947a5756d546867ae4da3aed727f80663a6adf28fe97fc08df62f50bda6d8b"
+      },
+      "word_sequence_similarity": 0.973913,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Il n’y a qu’une question au moment de la mort - « .md",
+      "target_fingerprint": {
+        "bytes": 1100,
+        "sha256": "b3d493b41d25d4bea248eb7f284de0be6ea6990d59b4665aeec7c39959d178fc"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "314EBA46-542E-47C9-ADB9-AD5BFA295F16",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Il n’y a qu’une question au moment de la mort - « .md",
+        "body_similarity": 0.492339,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 466,
+        "sha256": "85e98e835ef7875ac598718257c8e5e9c17377dfd6549a8ab591c44c17d5bc4c"
+      },
+      "word_sequence_similarity": 0.970874,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Il n’y a rien d’autre que CELA, TAT, Dieu, l’Amour.md",
+      "target_fingerprint": {
+        "bytes": 1266,
+        "sha256": "427a735fd23460f2524625a84e81bf9556860d54d429e07afa6fa8dd231b900f"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "DB06E1DD-9E9F-4165-8D8C-B7D4BA1514C7",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Il n’y a rien d’autre que CELA, TAT, Dieu, l’Amour.md",
+        "body_similarity": 0.444241,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 468,
+        "sha256": "beb9f2d0a6ae93530097d04f88112a1084f832febd9d268048d9f45003646dde"
+      },
+      "word_sequence_similarity": 0.962963,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 4,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées",
+            "Métaphores"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Il n’y a rien d’autre que ce qui est. Il y a tant .md",
+      "target_fingerprint": {
+        "bytes": 1264,
+        "sha256": "076a378a9dfe4a5215ca39a7b69194d80c2f61c816eef51b9bbaa98e7417ee43"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "FA0602EB-7923-4BD1-BD60-DE6087C6D0E0",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Il n’y a rien d’autre que ce qui est. Il y a tant .md",
+        "body_similarity": 0.438078,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 458,
+        "sha256": "2f998a889abb1632fde10e8f78e8572cb6c3754baeced9992b11d4dfc5b8b0ba"
+      },
+      "word_sequence_similarity": 0.964286,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 4,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées",
+            "Métaphores"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/La lumière et l’énergie de la vie traverse ton cor.md",
+      "target_fingerprint": {
+        "bytes": 1472,
+        "sha256": "65954335241212bf75097499e7c0b33144e2bef1ca9d7f4e02031c5e9c627bfd"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "12275ACF-89AA-46A0-9CFE-086927F2D57E",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/La lumière et l’énergie de la vie traverse ton cor.md",
+        "body_similarity": 0.563211,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 650,
+        "sha256": "cb8c3e3bd0f69803bedf4143e79873bd602fc924be84c588eb0bb8621158edea"
+      },
+      "word_sequence_similarity": 0.976744,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 4,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées",
+            "Métaphores"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/La mort n’existe pas. C’est l’opposé de la naissa.md",
+      "target_fingerprint": {
+        "bytes": 1197,
+        "sha256": "13a8646787641c05465bc0944ad3e226f4515c70217d240d7916b4556e914b0f"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "3BE056A7-CDBB-4808-8FAF-7814E298A841",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/La mort n’existe pas. C’est l’opposé de la naissa.md",
+        "body_similarity": 0.524254,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 519,
+        "sha256": "97588ea61f02d16d60143f246a4c5b0872d5ff18920884b8afb5e53511a4cdd8"
+      },
+      "word_sequence_similarity": 0.977099,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/La seule véritable différence entre toi et moi, c’.md",
+      "target_fingerprint": {
+        "bytes": 1053,
+        "sha256": "c96970303b54d077d2af99678e4c31f54f5aeb6e5a412dc167f6325c833340b1"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "6D955BDD-F987-47A0-9FBA-D5C29CD75B2F",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/La seule véritable différence entre toi et moi, c’.md",
+        "body_similarity": 0.396752,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 382,
+        "sha256": "5cf84eebe2d1ed2aa6438829a801c46f18aec4d2181c94dffd5b65a0bdd0d294"
+      },
+      "word_sequence_similarity": 0.957746,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Le plus profond tu explore, embrasse, accueil ton .md",
+      "target_fingerprint": {
+        "bytes": 1210,
+        "sha256": "8af2538bc75ba8c0b4f858e424fd35b33171699b6f2abc0e29c6dc2ac73880ac"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "54DAD8CC-FF2C-4D51-9952-8687B2E09006",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Le plus profond tu explore, embrasse, accueil ton .md",
+        "body_similarity": 0.38439,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 396,
+        "sha256": "617bacbdbc234e96f2283e89dfec6c9460526ca0c5fa80e7a754b47816addd13"
+      },
+      "word_sequence_similarity": 0.941176,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 4,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées",
+            "Métaphores"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Le plus vide est disponible tu es (Petit soi), le .md",
+      "target_fingerprint": {
+        "bytes": 1251,
+        "sha256": "8a59c31ce46d5ff91f76c34c8df9c40c7830ffacc4248e953e4961152f84a736"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "096C2FB8-2831-41F8-BDAA-A9EC6DFC8FBE",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Le plus vide est disponible tu es (Petit soi), le .md",
+        "body_similarity": 0.429644,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 436,
+        "sha256": "1cb99b3f9ca2f1b363148e87a516109f61665f1de2594e169729f497233ce84e"
+      },
+      "word_sequence_similarity": 0.954545,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 4,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées",
+            "Métaphores"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Le présent se trouve à l’intersection des forces o.md",
+      "target_fingerprint": {
+        "bytes": 1080,
+        "sha256": "258742323acb3ebfd7407e320eb1580bd8d4f6cd75cee51ea7fb932478de9443"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "E0F8C2E2-26CF-4721-B2E0-BEC7AAEF2AF0",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Le présent se trouve à l’intersection des forces o.md",
+        "body_similarity": 0.430131,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 410,
+        "sha256": "98c353136ef01ca7d7cd38942fd1f8f9ca65b0ad39e3ea3bedd18d8c1567bbcd"
+      },
+      "word_sequence_similarity": 0.955224,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Le travail émotionnel est similaire au travail éne.md",
+      "target_fingerprint": {
+        "bytes": 1173,
+        "sha256": "26e248f38861df13597348240a71a8b0629a1b7979c112aedfc95ae2262c9678"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "2C3C422B-CFF0-4830-9A0F-27F946CCA378",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Le travail émotionnel est similaire au travail éne.md",
+        "body_similarity": 0.395538,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 402,
+        "sha256": "4510813f9c87d244ef06a200567a160e2cf1c29ecf581ab2d739288eaeff61df"
+      },
+      "word_sequence_similarity": 0.923077,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 4,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées",
+            "Métaphores"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Le voyage - apprendra à l’ego à se rendre à ce qu’.md",
+      "target_fingerprint": {
+        "bytes": 1053,
+        "sha256": "38994c2cea2a3c93d137c2b76db7618cebe6b1dcd8666cac6493691235cf28a7"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "35D6C0F0-C59F-4AE2-BEC9-2DC0857176DC",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Le voyage - apprendra à l’ego à se rendre à ce qu’.md",
+        "body_similarity": 0.374101,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 382,
+        "sha256": "0970b9d3861ca5b6dc9efb53c770d01ea942bf3703ba4f4c0b85a0b1b23e4bd3"
+      },
+      "word_sequence_similarity": 0.936709,
+      "candidate_count": 1,
+      "delta_category": "working_substitutions_or_revisions",
+      "removed_token_occurrences": 1,
+      "added_token_occurrences": 4,
+      "operations": [
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "égo"
+          ],
+          "working_tokens": [
+            "Égo"
+          ]
+        },
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Le voyage - nettoyer son karma - mettre la conscie.md",
+      "target_fingerprint": {
+        "bytes": 1225,
+        "sha256": "e58a4df43ad8e967f11c96b2ba53f5cb30719659c913de2584fb56a3d024aa48"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "9C5FC4A2-9EE2-46D2-9588-60048C1882D9",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Le voyage - nettoyer son karma - mettre la conscie.md",
+        "body_similarity": 0.420952,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 422,
+        "sha256": "41c49258a23a11cc46c1a53d8472d6ca94a4a8b0abf2ee6515956adb0c9392ef"
+      },
+      "word_sequence_similarity": 0.941176,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 4,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées",
+            "Métaphores"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Les désirs viennent de l’ego - tu ne seras jamais .md",
+      "target_fingerprint": {
+        "bytes": 1381,
+        "sha256": "139d27e9ade8526a7f123e92c5d1d841abb57435ae21238674ae140784b8f385"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "6B56A992-5C7B-4187-8FD0-A2067B77FA67",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Les désirs viennent de l’ego - tu ne seras jamais .md",
+        "body_similarity": 0.560472,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 608,
+        "sha256": "127a130b0ed8eaaae98bcd4c038875e46d3518e7b627e4f71bfe70ab8b21e54c"
+      },
+      "word_sequence_similarity": 0.97561,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 4,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées",
+            "Métaphores"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Liberes toi de ton karma, des schémas répétitifs q.md",
+      "target_fingerprint": {
+        "bytes": 1860,
+        "sha256": "5d1e3962a7fb5d754d57ca4c2aeea229acae49a219e82e2dc935bb2ca77a3a9b"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "A72AE1B5-F1CA-4ADF-9626-1B56A18C5A55",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Liberes toi de ton karma, des schémas répétitifs q.md",
+        "body_similarity": 0.662605,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 940,
+        "sha256": "a5a8f6266483c10ca825a949a9caa2e7e7f78dc834aab060f487cf9f7c341f83"
+      },
+      "word_sequence_similarity": 0.982456,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 4,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées",
+            "Métaphores"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/L’esprit créé Maya. L’éveil et simplement voir à t.md",
+      "target_fingerprint": {
+        "bytes": 1169,
+        "sha256": "512d9c6b7fe7a36955bd82b5713acb3718262f938391bfb036906e1aaf77ecf0"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "873FA018-0537-4D4D-8360-C51130F764B1",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/L’esprit créé Maya. L’éveil et simplement voir à t.md",
+        "body_similarity": 0.490414,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 474,
+        "sha256": "b1d512f1c5290db1ec4b8e833df7661718181330a92ec648696e09c3ab2a41c2"
+      },
+      "word_sequence_similarity": 0.969697,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/L’univers est parfait tel qu’il est rien n’a besoi.md",
+      "target_fingerprint": {
+        "bytes": 936,
+        "sha256": "d898086a8353d195e06cd849e9b2549683e0cef110ec0e5b3d961dd09a898f34"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "DE4A5C16-4067-48A5-9457-111023326F4F",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/L’univers est parfait tel qu’il est rien n’a besoi.md",
+        "body_similarity": 0.371889,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 346,
+        "sha256": "8bfd98d8352cc1b58c88046a04dcf39b127f6e9dd1115723e1089f5d549d047f"
+      },
+      "word_sequence_similarity": 0.949153,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/L’univers est un grand son OM qui vibre, avec une .md",
+      "target_fingerprint": {
+        "bytes": 1392,
+        "sha256": "091bd5a1517cf4ea5758d05469ff1a1fd559ba318e4fd3a5952507c5377734eb"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "9D4520F8-F933-412B-80A2-37776834D8A2",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/L’univers est un grand son OM qui vibre, avec une .md",
+        "body_similarity": 0.457098,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 512,
+        "sha256": "8824185a2a003f5c9710c829d5374da79bbebee3bb4620bad49333bfb18ceeb6"
+      },
+      "word_sequence_similarity": 0.965517,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 4,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées",
+            "Métaphores"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/L’âme n’a pas peur de mourir elle sait qu’elle est.md",
+      "target_fingerprint": {
+        "bytes": 972,
+        "sha256": "4b349c4e01dbddece682b0f32e3293cd5c3c62b1f9b5b0e371d15f273492b19e"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "4F78D5EF-9CB8-4568-AA28-0607E79F70BB",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/L’âme n’a pas peur de mourir elle sait qu’elle est.md",
+        "body_similarity": 0.33109,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 348,
+        "sha256": "063a0a619f8734dd46e956839105aabc0dbf4f15c97edd85fd5585b582dc30d7"
+      },
+      "word_sequence_similarity": 0.949153,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Nous n’existons seulement que parce que-à cause et.md",
+      "target_fingerprint": {
+        "bytes": 1462,
+        "sha256": "cf5e495cb0c5e079657a591549f3a498111e52bf5a72cb78b5a051c73cbad127"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "E3E3E199-C5BB-4D42-8897-161462107930",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Nous n’existons seulement que parce que-à cause et.md",
+        "body_similarity": 0.743831,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 866,
+        "sha256": "6aee10a2a750857633b024796ba20204519ef1ad27af87e5b5fe0ec25bbcceb2"
+      },
+      "word_sequence_similarity": 0.986784,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Nous somme sles mailles du “Pull de Dieu”. Indispe.md",
+      "target_fingerprint": {
+        "bytes": 1159,
+        "sha256": "38bb34a7f72bb5165ff6b0a140fdc1a746fc99d035f906076746e49ceacb4a5e"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "1EA4B8FD-DF0A-4F46-A20B-1EA1B4F235D1",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Nous somme sles mailles du “Pull de Dieu”. Indispe.md",
+        "body_similarity": 0.510358,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 488,
+        "sha256": "acb82e79c5cac907d9d1398b25f0b13d0d4cc05057474af8ad3f09447e6922df"
+      },
+      "word_sequence_similarity": 0.968421,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Nous sommes tous un, nous sommes l’amour. La sépar.md",
+      "target_fingerprint": {
+        "bytes": 1053,
+        "sha256": "e10b1a4cdc14093b942efa19009ebd72c19fc0811334483781f1d9efbce5d3b6"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "03358F71-B2BC-4E47-B0D8-3C74997D4783",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Nous sommes tous un, nous sommes l’amour. La sépar.md",
+        "body_similarity": 0.342365,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 346,
+        "sha256": "b89f86c67f60e997c075c3823056748a18bd1ec712ed11137dd15f4c39dcacf7"
+      },
+      "word_sequence_similarity": 0.941176,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Partages ton Amour.md",
+      "target_fingerprint": {
+        "bytes": 1104,
+        "sha256": "955c9ff0662faeaa4b517ba06dff018f00b7781eb2784d5e3cad507586444fb0"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "0D783E2F-E141-48A7-9759-39B7B09F47D0",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Partages ton Amour.md",
+        "body_similarity": 0.324716,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 284,
+        "sha256": "87c005727d288fcf13ccb54b85c5e8e4cc9e9ca12696acad8fdf34732278db14"
+      },
+      "word_sequence_similarity": 0.931034,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 4,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées",
+            "Métaphores"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Pas d'opposé à la Vie.md",
+      "target_fingerprint": {
+        "bytes": 846,
+        "sha256": "0e0e058cf3b99ef30a314fb7555861e645750a4732b2901c8e1509c1f5b3afe1"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "135294AE-A974-428B-A16F-AD5FF8864880",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Pas d'opposé à la Vie.md",
+        "body_similarity": 0.178512,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 193,
+        "sha256": "15fd482d55150baae3cb581d0942a41f5e2c6d8ede0d531a34c5baeab1ce9a4c"
+      },
+      "word_sequence_similarity": 0.896552,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Purifier des canaux d’énergie, ton corps, tes émot.md",
+      "target_fingerprint": {
+        "bytes": 1415,
+        "sha256": "d078643b3f7dfc3fc6651923308839af9789a9cd419c07e5536ef139789be0f9"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "D0FCE8BA-B67B-4C27-A474-B3EC5B7E0352",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Purifier des canaux d’énergie, ton corps, tes émot.md",
+        "body_similarity": 0.57953,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 630,
+        "sha256": "9e0e25ce465b7055252244302f342368b81fbc1ab79f6fe0713aa624282f62b1"
+      },
+      "word_sequence_similarity": 0.972222,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 4,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées",
+            "Métaphores"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Que ton ego s’abandonne à ton à - quand ton égo to.md",
+      "target_fingerprint": {
+        "bytes": 1111,
+        "sha256": "386aadc18ece12e94127850e9d6925e75fa605f61ddcaf01fee25bf803e7774c"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "F3B4397B-CC88-40FF-B8DD-AACB0358CA54",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Que ton ego s’abandonne à ton à - quand ton égo to.md",
+        "body_similarity": 0.462343,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 440,
+        "sha256": "4dbb9827e6d6bce506a6dc77ee076e9d7f1ecbaf61e450003bc52031b25554c9"
+      },
+      "word_sequence_similarity": 0.91954,
+      "candidate_count": 1,
+      "delta_category": "working_substitutions_or_revisions",
+      "removed_token_occurrences": 2,
+      "added_token_occurrences": 5,
+      "operations": [
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "égo"
+          ],
+          "working_tokens": [
+            "Égo"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "égo"
+          ],
+          "working_tokens": [
+            "Égo"
+          ]
+        },
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Reverse Everything Big Flip.md",
+      "target_fingerprint": {
+        "bytes": 4414,
+        "sha256": "1535a59c1c48c6ed900abc06268feeee39d1144dded51ce622d9802b5846dbe1"
+      },
+      "candidate_identity_certified": false,
+      "delta_category": "no_same_name_candidate"
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Reverse Everything Consciousness Floats.md",
+      "target_fingerprint": {
+        "bytes": 4462,
+        "sha256": "2ab03050638b47a3b414824d3fc78d56af4b80c43be07542f48505c260e95d46"
+      },
+      "candidate_identity_certified": false,
+      "delta_category": "no_same_name_candidate"
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Rien ne se perd, tout se transforme. L amort n’exi.md",
+      "target_fingerprint": {
+        "bytes": 1129,
+        "sha256": "773750de580161d9e451ee05b3a84ca3bed997c035af551f66932e31ea1b4b54"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "A42BF204-321D-4629-B09B-6D6C376291EB",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Rien ne se perd, tout se transforme. L amort n’exi.md",
+        "body_similarity": 0.516066,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 484,
+        "sha256": "b1e754be25b7640a18769916710358edba72b8ce96be2a77520bcd2f71e6e6ec"
+      },
+      "word_sequence_similarity": 0.971963,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Sois Libre/Créé ta vie.md",
+      "target_fingerprint": {
+        "bytes": 857,
+        "sha256": "28eb31c2e9e27a2194b2735a12dc5425e47d7e06d296ae6714a9ca80afd266b3"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "D4691A3B-976C-4347-B05D-A01BDB4DE7A6",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Sois libre/Créé ta vie.md",
+        "body_similarity": 0.408276,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 272,
+        "sha256": "50cc39c466b4b38c35af78495f14b14668d30600bd1556eaddee5f2dec3111ef"
+      },
+      "word_sequence_similarity": 0.95082,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Soit doux avec toi-même.md",
+      "target_fingerprint": {
+        "bytes": 862,
+        "sha256": "f057aeb485e59e7d543b173f0323f5a1827b8a11e06592af68bc6bc1991e82c8"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "DBC9546B-02EA-46FA-A357-6E2BFC7669CD",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Soit doux avec toi-même.md",
+        "body_similarity": 0.158576,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 188,
+        "sha256": "50f5c24d6a1c6b436354456f6be1bb24dd38c6412b6bb3992a8913c3be1d29ed"
+      },
+      "word_sequence_similarity": 0.869565,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Soit humble. L’ego est fier. Soit simple et direct.md",
+      "target_fingerprint": {
+        "bytes": 1039,
+        "sha256": "a47bb90f750581def769b72341edb7f295381d9ca8f9d3dc97b89a6a8c7d121f"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "D6B13F53-9212-4990-AFFB-729FD05653E4",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Soit humble. L’ego est fier. Soit simple et direct.md",
+        "body_similarity": 0.373494,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 368,
+        "sha256": "3fef5163df3fac6b55c88fec28113e3159c0ea9e3efcc751c37dec7a997eac78"
+      },
+      "word_sequence_similarity": 0.952381,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/There is no “me”.md",
+      "target_fingerprint": {
+        "bytes": 920,
+        "sha256": "f199e02ab042f86c5ce6f88120cecbbd500bd48a69f2ed0dc6606d28fc5ecd12"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "4DA10D24-B761-4D45-A9AB-5270A569F31F",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/There is no “me”.md",
+        "body_similarity": 0.301075,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 246,
+        "sha256": "8e514b276181e1f2ff5feed57e87796d6949abea195e449f43699ea90b3c0ce7"
+      },
+      "word_sequence_similarity": 0.930233,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Ton ego - l’esprit plus les émotions plus le corps.md",
+      "target_fingerprint": {
+        "bytes": 1234,
+        "sha256": "04bf896e23f9826ef50f7f28e59d86221026b8a1b45fe88f7791af3b698c7592"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "FCC342C2-C0AA-4F07-98F8-14D68994C74D",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Ton ego - l’esprit plus les émotions plus le corps.md",
+        "body_similarity": 0.540493,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 518,
+        "sha256": "9c1eafd739609b59649105541509bde5a3f155b7e4b0626d3b75ed40f10a10b0"
+      },
+      "word_sequence_similarity": 0.972973,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tout est Illusion - Maya - le ciel et la mer ne so.md",
+      "target_fingerprint": {
+        "bytes": 1675,
+        "sha256": "40d1a929b7571171eedaecc572c5817dbb443cda1975bc0f4cdb4e264920e133"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "6D40D1F5-2B07-4B32-89D7-F918244AFB0E",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tout est Illusion - Maya - le ciel et la mer ne so.md",
+        "body_similarity": 0.546171,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 692,
+        "sha256": "c22b7bea969a6049a4eae0393409bdf7fe27d219e3dbb780ff7af4958aab0aba"
+      },
+      "word_sequence_similarity": 0.978723,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 4,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées",
+            "Métaphores"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Toute forme est appelé à disparaître.md",
+      "target_fingerprint": {
+        "bytes": 907,
+        "sha256": "229a665a53e4cf92f0a4ccd6e9f7954276d62621202c32688668793ace2fcd63"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "7376FC99-5AE3-4FBA-BE2F-8A930C677C1F",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Toute forme est appelé à disparaître.md",
+        "body_similarity": 0.236967,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 244,
+        "sha256": "6dfd207cc9ff33f83d3e2880a45e2014ce1fa030e49da00ec794eff0b29ab8de"
+      },
+      "word_sequence_similarity": 0.869565,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Toutes les parties de toi-même doivent être reconn.md",
+      "target_fingerprint": {
+        "bytes": 1289,
+        "sha256": "2a9eeabb81685b7ef8d2089c9e39e3f0dd59f9ed432cffbc4838b91e8f80ce9f"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "08C0FDB2-7ACC-41CB-820B-499820933644",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Toutes les parties de toi-même doivent être reconn.md",
+        "body_similarity": 0.50416,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 516,
+        "sha256": "5e9d0cb224237c6b0f772b745028a82d66c6577357d3cbc8cde2e0d5e3414980"
+      },
+      "word_sequence_similarity": 0.956522,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 4,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées",
+            "Métaphores"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu as une part d’ombre qui fait parti de ton écho.md",
+      "target_fingerprint": {
+        "bytes": 1294,
+        "sha256": "079f5d668bf3b666dd0f296578ec9d7680ebe9bb4accc6d169a9178092eec509"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "1A0FC106-47E6-4312-A596-3D117383683A",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu as une part d’ombre qui fait parti de ton écho.md",
+        "body_similarity": 0.458369,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 480,
+        "sha256": "11e1663c28f6a773c8f360f9c909ed0f1a03bf4668df16305c5f67a1b774721b"
+      },
+      "word_sequence_similarity": 0.965517,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 4,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées",
+            "Métaphores"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu crées un ensemble d’expériences absolument parf.md",
+      "target_fingerprint": {
+        "bytes": 1258,
+        "sha256": "850c9870137e22abc711a41bdf82418bb960b93b8c8466a702ee011003d82839"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "24515AE3-AF07-4DCF-8731-38E8722FE380",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu crées un ensemble d’expériences absolument parf.md",
+        "body_similarity": 0.450271,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 468,
+        "sha256": "8c5843ceaa13fb35934b27a4ff19b4bb1bfae7356afcc96b656882ee72e8db18"
+      },
+      "word_sequence_similarity": 0.95,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 4,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées",
+            "Métaphores"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu es en voyage pour te rappeler qui tu es vraime.md",
+      "target_fingerprint": {
+        "bytes": 1220,
+        "sha256": "571bb5f1829fc87db8e5bc928defe060614df8bfc1a16ed2b59b911def202fd0"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "A1F7ABA2-63B3-41FF-BC74-46D5E36BFFA5",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu es en voyage pour te rappeler qui tu es vraime.md",
+        "body_similarity": 0.651757,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 629,
+        "sha256": "1d73dc7fa2034f7b4a54c3190ad7a851c86e67ef2d908296932f471f53fc9cb3"
+      },
+      "word_sequence_similarity": 0.978102,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu es essentiel à Dieu, essentiel à l’ensemble de .md",
+      "target_fingerprint": {
+        "bytes": 946,
+        "sha256": "d5181bfdde0cefe66c9b5d5a1d11103a29d477edf17cf33ed128469cf2c8e6eb"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "23A633D2-49E2-4051-828A-A2E75B7D179A",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu es essentiel à Dieu, essentiel à l’ensemble de .md",
+        "body_similarity": 0.437746,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 382,
+        "sha256": "ba79ab6f8af5b983784474262bdb01e7b5ed516a630b611ea4bbcc94bce15329"
+      },
+      "word_sequence_similarity": 0.957746,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu es infniment plus que ce que tu crois être.md",
+      "target_fingerprint": {
+        "bytes": 950,
+        "sha256": "9919ad1b68301cdd26155b2cbaf2dfbaec94d944c2e81ba5af70919e1b3f7fda"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "11BD5BE9-B5DC-4AE4-A54A-9BD76127F831",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu es infniment plus que ce que tu crois être.md",
+        "body_similarity": 0.287709,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 288,
+        "sha256": "1635a051edf8d6668aab5b4f0b409eff1e3d8b9c62b631ddccaac2287ba7b9b2"
+      },
+      "word_sequence_similarity": 0.933333,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu ne peux expérimenter l’univers, le réel, le div.md",
+      "target_fingerprint": {
+        "bytes": 1245,
+        "sha256": "151bfa8673d188ab8451f43abbb8cb56bc0152b5c1d8fbe3992afccbdf008e5f"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "64616D5E-E46A-4714-9E5C-2A9C7A3787E7",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu ne peux expérimenter l’univers, le réel, le div.md",
+        "body_similarity": 0.559233,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 552,
+        "sha256": "ff6cb43d6fc5ac4a7868794f6061355468f21174d52ba3b3be574e5d8ff4c58d"
+      },
+      "word_sequence_similarity": 0.97479,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu ne peux pas te libérer du réel se par toi-même.md",
+      "target_fingerprint": {
+        "bytes": 1389,
+        "sha256": "eb8ef30c327026099979034b0ff425203c352ddd1ca8a7124a63290c02c7e0c1"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "E49C6E61-E888-49BE-BAF3-5D912B3702DC",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu ne peux pas te libérer du réel se par toi-même.md",
+        "body_similarity": 0.661784,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 709,
+        "sha256": "70fdc4c127fc2573aee1d685d88fb8b89be5d598e2451baa891fae16da5cbc75"
+      },
+      "word_sequence_similarity": 0.984127,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu ne peux pas « ne pas y arriver » (à t’éveiller).md",
+      "target_fingerprint": {
+        "bytes": 1090,
+        "sha256": "4a12ddce53a89de9ad97758b5101880e194c12951de4ca18c4f6b27af04f0922"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "076A2BDB-14E1-406B-BC94-2B50E25AB4B8",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu ne peux pas « ne pas y arriver » (à t’éveiller).md",
+        "body_similarity": 0.443686,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 428,
+        "sha256": "9fd77b0f380ec427a95999f888d9fc9b6a2062004af065d9317be4febf668338"
+      },
+      "word_sequence_similarity": 0.963855,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu n’as pas à sauver les autres ou à sauver le mon.md",
+      "target_fingerprint": {
+        "bytes": 1299,
+        "sha256": "e049070eaef20164de3cc017ac88cb120800424beac5c116a1d24f7c161f0c50"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "CA37F0B7-B110-4D5F-9ED9-7146813FF5AB",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu n’as pas à sauver les autres ou à sauver le mon.md",
+        "body_similarity": 0.632607,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 644,
+        "sha256": "1f0e74d4fe8dac1dad805fce65b5832fcb081c0b8172cfe3b9df3cdbb4930821"
+      },
+      "word_sequence_similarity": 0.982036,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu n’est pas ton corps, mais c’est dans le corps q.md",
+      "target_fingerprint": {
+        "bytes": 1009,
+        "sha256": "7f94f01f1daf063f4a0471fa837bc8e306eb5e252e7887d1101e6ce2dc0b8850"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "3903F15E-218D-4FE6-95B5-D3698CAF9B1F",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu n’est pas ton corps, mais c’est dans le corps q.md",
+        "body_similarity": 0.494145,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 426,
+        "sha256": "6dc0df0f0991200edccd8cf61200f63a1b91bd7f39cd15b5f4e8a00891d22d55"
+      },
+      "word_sequence_similarity": 0.969697,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu n’est pas ton mental, tes pensées, cette voix d.md",
+      "target_fingerprint": {
+        "bytes": 1376,
+        "sha256": "f05c8dde8e5d6e104c8696527e3fc9ed092a2282beea8a9ca7ccc407e353001a"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "2C420A50-FFC0-4EFD-915C-67A40039E4B3",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu n’est pas ton mental, tes pensées, cette voix d.md",
+        "body_similarity": 0.543964,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 586,
+        "sha256": "0309ddf05c9999f6f66287d7afb20c38a0d46209ce8820c9357759ad499ee19f"
+      },
+      "word_sequence_similarity": 0.945946,
+      "candidate_count": 1,
+      "delta_category": "working_substitutions_or_revisions",
+      "removed_token_occurrences": 2,
+      "added_token_occurrences": 6,
+      "operations": [
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "égoet"
+          ],
+          "working_tokens": [
+            "Égoet"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "égoet"
+          ],
+          "working_tokens": [
+            "Égoet"
+          ]
+        },
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées",
+            "Métaphores"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu oublies la source dans le but de revenir vers e.md",
+      "target_fingerprint": {
+        "bytes": 1219,
+        "sha256": "7df03e4408b998c7a457e6a54ed7fb62c304338cf4650d9fce355e17815a2c43"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "F9F29F65-3B39-4BB0-861A-21F747B9B31E",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu oublies la source dans le but de revenir vers e.md",
+        "body_similarity": 0.438078,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 434,
+        "sha256": "974187a6fde2496a8f1bdb690cf7bf74877edc1f0b34f1057abcd63afe9759ff"
+      },
+      "word_sequence_similarity": 0.958333,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 4,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées",
+            "Métaphores"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu peux toujours, en tout temps, aimer, expériment.md",
+      "target_fingerprint": {
+        "bytes": 961,
+        "sha256": "dffe758576e00510c300ebbd6b469ed25df4dbfc77a3a20fc6db45e6a98f52c4"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "7BB41DEC-4949-4764-B91A-FEEC39ABA13A",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu peux toujours, en tout temps, aimer, expériment.md",
+        "body_similarity": 0.325397,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 326,
+        "sha256": "91673836dc09bd2fec54ea4d723a585a7bde9a461da73dca17e09fac27fe1cd3"
+      },
+      "word_sequence_similarity": 0.930233,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Victime -- -disciple.md",
+      "target_fingerprint": {
+        "bytes": 892,
+        "sha256": "0f7a132ae05641a1ef26ee974736719e0001d8277be5e7eff67a6fc5ec6b6e62"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "022F6882-7707-4815-AB3C-7FD50E82E6C4",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Victime -- -disciple.md",
+        "body_similarity": 0.429319,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 296,
+        "sha256": "6f4215f5f3cb71dd6ab327d8903066b3c5944d17ceb8acda9b49f67252f36008"
+      },
+      "word_sequence_similarity": 0.949153,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/_Credo Y.md",
+      "target_fingerprint": {
+        "bytes": 6060,
+        "sha256": "ffdda3baa1c84bab8944d12c88e34c9ae9d0dbe999489752998eda47f0b28c21"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "101AAAB5-1C67-4CAE-9B7C-22BD91482F21",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/_Credo Y.md",
+        "body_similarity": 0.945482,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 5409,
+        "sha256": "74d9975c5d9f5a64f229213aa48cb84da49c1ceaca9d40106e74d4e8e290963f"
+      },
+      "word_sequence_similarity": 0.8,
+      "candidate_count": 1,
+      "delta_category": "working_additions_only",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "insert",
+          "source_tokens": [],
+          "working_tokens": [
+            "Liens",
+            "Histoires",
+            "Idées"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/2 Emotions - Forces Only.md",
+      "target_fingerprint": {
+        "bytes": 288,
+        "sha256": "e0e0c679d7df5a0df6e17a991e531cedc648500f52fdfa86141cb381a9fd623d"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "DECC0B8D-5BC4-4A66-91A5-7A7A5CE5E9F8",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/2 EMOTIONS - FORCES ONLY.md",
+        "body_similarity": 0.964286,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 165,
+        "sha256": "e7fa98c72961360d3dbedc42f7ff832226d9216c13c14e3fccdf18450b444a83"
+      },
+      "word_sequence_similarity": 1.0,
+      "candidate_count": 1,
+      "delta_category": "same_prose_word_tokens",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 0,
+      "operations": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Ame.md",
+      "target_fingerprint": {
+        "bytes": 731,
+        "sha256": "433499b53db879b0aa5910444ee932d59d7e7ba2860a8a8c245408252c2f721b"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "EC123E71-51A2-4AD9-8516-6D2F6A47980D",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Ame.md",
+        "body_similarity": 0.998833,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 534,
+        "sha256": "39a5145d7f1b84456b25e9910438affade5e6f2105abe67cff2b6bd1131ef4e4"
+      },
+      "word_sequence_similarity": 0.980132,
+      "candidate_count": 1,
+      "delta_category": "working_substitutions_or_revisions",
+      "removed_token_occurrences": 2,
+      "added_token_occurrences": 1,
+      "operations": [
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "fear",
+            "you"
+          ],
+          "working_tokens": [
+            "fearyou"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Energy Bodies.md",
+      "target_fingerprint": {
+        "bytes": 670,
+        "sha256": "29ec4626554ecbc09ed71acee69b8b33f933ebb58ed1df76aac90509974e0a81"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "8477E3B9-37FB-40F6-9290-A47BE72EB97F",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/ENERGY BODIES.md",
+        "body_similarity": 0.998617,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 487,
+        "sha256": "91ee4ce06612d0084108d82e8aa35b38c3cac3bb11930528e6120f02d1176003"
+      },
+      "word_sequence_similarity": 0.972477,
+      "candidate_count": 1,
+      "delta_category": "working_substitutions_or_revisions",
+      "removed_token_occurrences": 2,
+      "added_token_occurrences": 1,
+      "operations": [
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "formes",
+            "sickess"
+          ],
+          "working_tokens": [
+            "formessickess"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Life & Death.md",
+      "target_fingerprint": {
+        "bytes": 476,
+        "sha256": "385eba4d8d9ea026d1d4a181bbf8958124b99cff93052d985a9e4dda3178862a"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "300B7453-2A56-46FC-91E1-7F840122D8F2",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/LIFE & DEATH.md",
+        "body_similarity": 0.997831,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 343,
+        "sha256": "17c91b531b272c009133094b4864c28d5344bee04f117bc99d4a628797b7beea"
+      },
+      "word_sequence_similarity": 0.957746,
+      "candidate_count": 1,
+      "delta_category": "working_substitutions_or_revisions",
+      "removed_token_occurrences": 2,
+      "added_token_occurrences": 1,
+      "operations": [
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "opening",
+            "path"
+          ],
+          "working_tokens": [
+            "openingpath"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/MACRO-MICRO-COSME.md",
+      "target_fingerprint": {
+        "bytes": 356,
+        "sha256": "aafc06067db42e07748dd0d4d4e9c9ee8283d7683a0d4152b1e016a6680fec0d"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "6B53D858-5432-4804-9AEC-908D7D67D629",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/MACRO-MICRO-COSME.md",
+        "body_similarity": 0.990909,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 233,
+        "sha256": "3ed517480c67abff0dfeccb660a38a2bebce41dd4b8996aac067f280d506045a"
+      },
+      "word_sequence_similarity": 1.0,
+      "candidate_count": 1,
+      "delta_category": "same_prose_word_tokens",
+      "removed_token_occurrences": 0,
+      "added_token_occurrences": 0,
+      "operations": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/MORT ET TRANSMUTATIONS/Etre et ne pas être - égo.md",
+      "target_fingerprint": {
+        "bytes": 353,
+        "sha256": "41f7ef8229b17acec311449c773fcf58049814c8fd4d41e9d2c0bce82c665cc2"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "EBB76662-B903-4354-981F-50334A65516C",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/MORT ET TRANSMUTATIONS/Etre et ne pas être - égo.md",
+        "body_similarity": 0.918605,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 229,
+        "sha256": "2fc4e5a99554397e9935aafead807d3f608224c932c7b9dca430e0eb997033fc"
+      },
+      "word_sequence_similarity": 0.666667,
+      "candidate_count": 1,
+      "delta_category": "working_substitutions_or_revisions",
+      "removed_token_occurrences": 6,
+      "added_token_occurrences": 6,
+      "operations": [
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "goutte"
+          ],
+          "working_tokens": [
+            "Goutte"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "flocon",
+            "égo",
+            "mer"
+          ],
+          "working_tokens": [
+            "le",
+            "Flocon",
+            "Égomer"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "nuage"
+          ],
+          "working_tokens": [
+            "Nuage"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "égo"
+          ],
+          "working_tokens": [
+            "Égo"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/MORT ET TRANSMUTATIONS/Pourquoi tout ce cycle -.md",
+      "target_fingerprint": {
+        "bytes": 524,
+        "sha256": "041210fbff6c5a6e80d8d56251dcb4e44bbf29c6894bf85bf77739314c086987"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "992619C0-82E0-44E8-9D3E-0711448994F8",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/MORT ET TRANSMUTATIONS/Pourquoi tout ce cycle -.md",
+        "body_similarity": 0.993258,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 365,
+        "sha256": "c7aa533f556f116551ac36445c48cdd3de16b07179277bb1ddf5ab24e4f83b48"
+      },
+      "word_sequence_similarity": 0.876712,
+      "candidate_count": 1,
+      "delta_category": "working_substitutions_or_revisions",
+      "removed_token_occurrences": 6,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "conscience",
+            "pour"
+          ],
+          "working_tokens": [
+            "consciencepour"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "incaré",
+            "appréhender"
+          ],
+          "working_tokens": [
+            "incaréappréhender"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "divin",
+            "pour"
+          ],
+          "working_tokens": [
+            "divinpour"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Master Web All Linked.md",
+      "target_fingerprint": {
+        "bytes": 1331,
+        "sha256": "9c890bc2703765011de8e49e84cd8aa03688ee3a46353939d495201a0ae21ab4"
+      },
+      "candidate_identity_certified": false,
+      "delta_category": "no_same_name_candidate"
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/QUi es tu-.md",
+      "target_fingerprint": {
+        "bytes": 362,
+        "sha256": "df6bef961f9074072264122c96c719f86b11b59363f1c78b68eb4b237291df10"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "158E6CED-E458-4993-A0FB-E4B7DCE11C31",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/QUi es tu-.md",
+        "body_similarity": 0.94958,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 235,
+        "sha256": "edaf9106537b92d020464180f71872dc87c58e7fed6c229536f40b5c7bb8b1f1"
+      },
+      "word_sequence_similarity": 0.904762,
+      "candidate_count": 1,
+      "delta_category": "working_substitutions_or_revisions",
+      "removed_token_occurrences": 2,
+      "added_token_occurrences": 2,
+      "operations": [
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "goutte"
+          ],
+          "working_tokens": [
+            "Goutte"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "goutte"
+          ],
+          "working_tokens": [
+            "Goutte"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/PERSONNAGES/Flocon De Neige/Maître = flocon de neige ou plein d'autre formes, ses frères - cousins - lui mêm.md",
+      "target_fingerprint": {
+        "bytes": 648,
+        "sha256": "0495b88bd9f6d65f3e396d6f591e7e1d0930d62b30aaff8e4ca7b599dc8c1d4e"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "C1620F47-5D08-4EA4-9169-2E18C73B2A41",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/Personnages/Flocon de neige/Maître = flocon de neige ou plein d'autre formes, ses frères - cousins - lui mêm.md",
+        "body_similarity": 0.976,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 514,
+        "sha256": "ef8ff4cac1787e4f4ac9c568380f1ab1492224a755dcf1994f50c5c61bad19fa"
+      },
+      "word_sequence_similarity": 0.909091,
+      "candidate_count": 1,
+      "delta_category": "working_substitutions_or_revisions",
+      "removed_token_occurrences": 3,
+      "added_token_occurrences": 5,
+      "operations": [
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "flocon",
+            "de",
+            "neige"
+          ],
+          "working_tokens": [
+            "le",
+            "le",
+            "Flocon",
+            "De",
+            "Neige"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/PERSONNAGES/Flocon De Neige/_Flocon de neige.md",
+      "target_fingerprint": {
+        "bytes": 626,
+        "sha256": "fcfd983826d34b04f2014540a9628fdf24be8d779854fc8e352c0e00ab1cc494"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "ABC95AC1-3EE7-49C9-8BBE-B67B3835B36E",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/Personnages/Flocon de neige/_Flocon de neige.md",
+        "body_similarity": 0.966942,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 485,
+        "sha256": "f73a3727aa036f5633a800587e74030e5535d3b3721f85f3d3e8fa18ac37ea16"
+      },
+      "word_sequence_similarity": 0.913043,
+      "candidate_count": 1,
+      "delta_category": "working_substitutions_or_revisions",
+      "removed_token_occurrences": 3,
+      "added_token_occurrences": 5,
+      "operations": [
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "flocon",
+            "de",
+            "neige"
+          ],
+          "working_tokens": [
+            "le",
+            "le",
+            "Flocon",
+            "De",
+            "Neige"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/PERSONNAGES/Ludivine/Ludivine temper.md",
+      "target_fingerprint": {
+        "bytes": 308,
+        "sha256": "5b4bff92cb7e44a347054b7b60f674c35e40a166db90a3981749cec9504f6118"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "39DF0BE8-2873-473B-ABE0-944B5A378EDC",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/Personnages/Ludivine/Ludivine temper.md",
+        "body_similarity": 0.988372,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 208,
+        "sha256": "ad2922b12b968887e48274fc2151c7bb1eac27c4ef5b8ac1749cf3301568b0a7"
+      },
+      "word_sequence_similarity": 0.727273,
+      "candidate_count": 1,
+      "delta_category": "working_substitutions_or_revisions",
+      "removed_token_occurrences": 4,
+      "added_token_occurrences": 2,
+      "operations": [
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "Ingénue",
+            "crédule"
+          ],
+          "working_tokens": [
+            "Ingénuecrédule"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "Passionnée",
+            "veut"
+          ],
+          "working_tokens": [
+            "Passionnéeveut"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/PERSONNAGES/Ludivine/_Ludivine.md",
+      "target_fingerprint": {
+        "bytes": 571,
+        "sha256": "bd87fc5b5b05456ee96093464f8dcc99f9bd8b372865cb596596da9a6d255bd6"
+      },
+      "candidate_identity_certified": false,
+      "candidate": {
+        "uuid": "0CB15728-2B59-4184-BCAA-E5C2DAD9798C",
+        "indexed_path": "--- MULTIMEDIA & RESEARCH ---/Personnages/Ludivine/_Ludivine.md",
+        "body_similarity": 0.995378,
+        "identity_proven": false
+      },
+      "candidate_snapshot_fingerprint": {
+        "bytes": 444,
+        "sha256": "54b834736cd5fafdb1da916918c08ea2aa5b157963cdfa538107bcf560a23e13"
+      },
+      "word_sequence_similarity": 0.861538,
+      "candidate_count": 1,
+      "delta_category": "working_substitutions_or_revisions",
+      "removed_token_occurrences": 6,
+      "added_token_occurrences": 3,
+      "operations": [
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "Ingénue",
+            "crédule"
+          ],
+          "working_tokens": [
+            "Ingénuecrédule"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "Ingénue",
+            "crédule"
+          ],
+          "working_tokens": [
+            "Ingénuecrédule"
+          ]
+        },
+        {
+          "operation": "replace",
+          "source_tokens": [
+            "Passionnée",
+            "veut"
+          ],
+          "working_tokens": [
+            "Passionnéeveut"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "--- RESEARCH ---/QUOTES/Grass Becomes Magnificent World.md",
+      "target_fingerprint": {
+        "bytes": 566,
+        "sha256": "da16a7bb18cca9e845c9729cb087a54c89da19075f01d4d02fb1f05bc7801cf9"
+      },
+      "candidate_identity_certified": false,
+      "delta_category": "no_same_name_candidate"
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/Body Perfect Hologram Example.md",
+      "target_fingerprint": {
+        "bytes": 819,
+        "sha256": "b568f6e12c9b87510eafa9a51c60dd166d4b8ecd429fd7d7751b7aa17ba8ba45"
+      },
+      "candidate_identity_certified": false,
+      "delta_category": "no_same_name_candidate"
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/Eau/Snowflake Falls Perfect Speed.md",
+      "target_fingerprint": {
+        "bytes": 739,
+        "sha256": "014cb9fcc47cc15f453f43bca344c29bb0f051d1b26dd64de55cab3d6af7337b"
+      },
+      "candidate_identity_certified": false,
+      "delta_category": "no_same_name_candidate"
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/Platonic Solids Sacred Forms.md",
+      "target_fingerprint": {
+        "bytes": 561,
+        "sha256": "62ccfd879a25b020a87d5d885c4b669cda6d4938542ae19efd0b207fd2619e8d"
+      },
+      "candidate_identity_certified": false,
+      "delta_category": "no_same_name_candidate"
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/Pole Star Never Moves.md",
+      "target_fingerprint": {
+        "bytes": 538,
+        "sha256": "2a49ef3b0b9b56538fa2a9f4ac4ef4cd8aa383bf4a9ce5873d38df5c5608d04a"
+      },
+      "candidate_identity_certified": false,
+      "delta_category": "no_same_name_candidate"
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/Universe Dense Original Singularity.md",
+      "target_fingerprint": {
+        "bytes": 609,
+        "sha256": "d1e1397c24e54eb38fac081e0eef32870e9451e51d4357083131135598a5da18"
+      },
+      "candidate_identity_certified": false,
+      "delta_category": "no_same_name_candidate"
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/Universe Statistics Deepak Chopra.md",
+      "target_fingerprint": {
+        "bytes": 574,
+        "sha256": "5e2828feb36d9f0345439d923d36ee3df4800b1f9cda25b816cd82b66f1c43da"
+      },
+      "candidate_identity_certified": false,
+      "delta_category": "no_same_name_candidate"
+    },
+    {
+      "path": "--- RESEARCH ---/_--- RESEARCH ---.md",
+      "target_fingerprint": {
+        "bytes": 464,
+        "sha256": "240ec673de0497892c0b43038c43419eb5a409113bfc94a8a8315b3b2bc38e98"
+      },
+      "candidate_identity_certified": false,
+      "delta_category": "no_same_name_candidate"
+    }
+  ],
+  "real_source_loss_demonstrated": false
+}

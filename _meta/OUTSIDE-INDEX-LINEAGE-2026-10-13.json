@@ -1,0 +1,2234 @@
+{
+  "method": "Exact equality of entire Markdown bodies after Unicode NFC and whitespace normalization; candidates, not proof of authorship or external provenance.",
+  "files": [
+    {
+      "path": "--- LUDIVINE ---/EAU/CHAPITRES/Chapitre 01.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- LUDIVINE ---/EAU/CHAPITRES/Chapitre 02.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- LUDIVINE ---/EAU/CHAPITRES/Chapitre 03.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- LUDIVINE ---/EAU/CHAPITRES/Chapitre 04.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- LUDIVINE ---/EAU/CHAPITRES/Chapitre 05.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- LUDIVINE ---/EAU/CHAPITRES/Chapitre 06.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- LUDIVINE ---/EAU/CHAPITRES/Chapitre 07.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- LUDIVINE ---/EAU/CHAPITRES/Chapitre 08.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- LUDIVINE ---/EAU/CHAPITRES/Chapitre 09.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- LUDIVINE ---/EAU/CHAPITRES/Chapitre 10.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- LUDIVINE ---/EAU/CHAPITRES/Chapitre 11.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- LUDIVINE ---/EAU/CHAPITRES/Chapitre 12.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- LUDIVINE ---/EAU/IDEES (EAU)/Abundance Overflows in Nature.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- LUDIVINE ---/EAU/_CANVAS_EAU.canvas",
+      "kind": "generated_visual_or_index_data"
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/CHAPITRES/Chapitre 01.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/CHAPITRES/Chapitre 02.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/CHAPITRES/Chapitre 03.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/CHAPITRES/Chapitre 04.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/CHAPITRES/Chapitre 05.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/CHAPITRES/Chapitre 06.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/CHAPITRES/Chapitre 07.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/CHAPITRES/Chapitre 08.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/CHAPITRES/Chapitre 09.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/CHAPITRES/Chapitre 10.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/CHAPITRES/Chapitre 11.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/CHAPITRES/Chapitre 12.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Arbre = centre alchemique.md",
+      "kind": "normalized_duplicate_of_indexed_note",
+      "candidate_uuids": [
+        "C7737184-39BC-4D92-B13E-41489D728947"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Arbre a besoin oiseau au pour faire foret.md",
+      "kind": "normalized_duplicate_of_indexed_note",
+      "candidate_uuids": [
+        "1083639C-55FA-494D-8169-88F0EA999FAC"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Arbre qui aspire à toucher le ciel.md",
+      "kind": "normalized_duplicate_of_indexed_note",
+      "candidate_uuids": [
+        "F8B2F839-C8CD-4E03-8F7F-8A84D4F6E9E6"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Cellules du corps de Dieu.md",
+      "kind": "normalized_duplicate_of_indexed_note",
+      "candidate_uuids": [
+        "E4C0FE89-B155-4F85-BB93-696E81B9A1C0"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Cf Tolle - New Earth.md",
+      "kind": "normalized_duplicate_of_indexed_note",
+      "candidate_uuids": [
+        "F6786886-8BC6-4764-9C0E-F61A36689AB7"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Crystal = achievement.md",
+      "kind": "normalized_duplicate_of_indexed_note",
+      "candidate_uuids": [
+        "37A325AC-CA7D-4CD5-AFDE-AD415969A1B1"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Derière heures du soleil ancestral.md",
+      "kind": "normalized_duplicate_of_indexed_note",
+      "candidate_uuids": [
+        "00AB78E1-96BC-462F-B477-AD202D688E01"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Earth.md",
+      "kind": "normalized_duplicate_of_indexed_note",
+      "candidate_uuids": [
+        "A33F0D56-BCBD-425E-AF1D-890B2B90B243"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Fleurs.md",
+      "kind": "normalized_duplicate_of_indexed_note",
+      "candidate_uuids": [
+        "DB048262-F52C-4EF9-9F7D-35D3CE65C448"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Force entre atomes.md",
+      "kind": "normalized_duplicate_of_indexed_note",
+      "candidate_uuids": [
+        "C69B9598-1CBE-41B2-9FE1-C365FFF5EDC0"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Gravité.md",
+      "kind": "normalized_duplicate_of_indexed_note",
+      "candidate_uuids": [
+        "AD5113C4-C74D-4FF9-98BF-8E9278AB1B44"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Herbe qui pousse et oiseaux qui chantent.md",
+      "kind": "normalized_duplicate_of_indexed_note",
+      "candidate_uuids": [
+        "622B99EE-4C92-49F4-8645-1E8D45D5BA81"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Histoire chenille qui perd sa forme, magma de cellules, pour devenir papillon.md",
+      "kind": "normalized_duplicate_of_indexed_note",
+      "candidate_uuids": [
+        "BBFD1E6D-B103-4958-9108-7A9913B8D090"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Kailash- 13x le tour.md",
+      "kind": "normalized_duplicate_of_indexed_note",
+      "candidate_uuids": [
+        "053A66BB-8269-43B2-9D3F-2AB42FCBAB38"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Les murs ont des oreilles... et une bouche aussi.md",
+      "kind": "normalized_duplicate_of_indexed_note",
+      "candidate_uuids": [
+        "5F66D0E5-FC13-4B54-8917-DC61568C41AF"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Misc Earth.md",
+      "kind": "normalized_duplicate_of_indexed_note",
+      "candidate_uuids": [
+        "F64C9473-E965-44D2-BE9C-CAB9C97D0D79"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Montagnes ne sont pas séparées.md",
+      "kind": "normalized_duplicate_of_indexed_note",
+      "candidate_uuids": [
+        "CFE48719-2617-4279-A79D-C7E3C85C8E75"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/My experience with Mother Earth.md",
+      "kind": "normalized_duplicate_of_indexed_note",
+      "candidate_uuids": [
+        "66F9D41C-A130-46A9-9214-5223F20A8BCE"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Pierre qui s'use.md",
+      "kind": "normalized_duplicate_of_indexed_note",
+      "candidate_uuids": [
+        "126CB105-DE16-468E-9A00-4A2EA9C8C54B"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Pierres- qui gardent mouillé.md",
+      "kind": "normalized_duplicate_of_indexed_note",
+      "candidate_uuids": [
+        "682D9E28-953E-41F6-92C3-A70466A67492"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Poussière.md",
+      "kind": "normalized_duplicate_of_indexed_note",
+      "candidate_uuids": [
+        "0CACC826-B4C8-47C9-9277-985A4C10C507"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Remplir le vase avec gros cailloux.md",
+      "kind": "normalized_duplicate_of_indexed_note",
+      "candidate_uuids": [
+        "65AE7AEE-92D4-47E9-91D4-45A9CEFC664D"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Rivières de Feu.md",
+      "kind": "normalized_duplicate_of_indexed_note",
+      "candidate_uuids": [
+        "0CA6D368-3075-41C2-BF6F-28BDE25B1519"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Stones can move & change shape.md",
+      "kind": "normalized_duplicate_of_indexed_note",
+      "candidate_uuids": [
+        "C798CEB1-CCA2-4B16-88CF-7E1568829183"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Story with Spider creating web out of herself, then.md",
+      "kind": "normalized_duplicate_of_indexed_note",
+      "candidate_uuids": [
+        "B47CB6FE-679F-46C3-ACEC-C81A2868A06E"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Tension vers Ciel & Terre.md",
+      "kind": "normalized_duplicate_of_indexed_note",
+      "candidate_uuids": [
+        "9BF48A56-3871-4F2B-8ABE-EE2AA1AA238D"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Tout est autour de la dissolution de la forme.md",
+      "kind": "normalized_duplicate_of_indexed_note",
+      "candidate_uuids": [
+        "D9149EBB-E770-4591-AEEC-44AEFCABCF36"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Tout est dans tout.md",
+      "kind": "normalized_duplicate_of_indexed_note",
+      "candidate_uuids": [
+        "D7DC67AB-7448-4F35-A438-6384C817F1C5"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Tout vient et redevient poussière.md",
+      "kind": "normalized_duplicate_of_indexed_note",
+      "candidate_uuids": [
+        "E174A75B-6E64-4925-B776-3E7F06D068F2"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Verre = forme ullime de Terre.md",
+      "kind": "normalized_duplicate_of_indexed_note",
+      "candidate_uuids": [
+        "8E35DA2F-45C7-4A85-BCA3-29E61DA72E39"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/We are litterally stardust.md",
+      "kind": "normalized_duplicate_of_indexed_note",
+      "candidate_uuids": [
+        "326D4C02-1197-44A4-A9F7-3A0CC9727DCB"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/[IDEE] _Earth.md",
+      "kind": "normalized_duplicate_of_indexed_note",
+      "candidate_uuids": [
+        "AE0C13E9-3558-4512-9CCA-3C168614B005"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/_Chenille qui devient papillon.md",
+      "kind": "normalized_duplicate_of_indexed_note",
+      "candidate_uuids": [
+        "4B605BB9-FE25-4FEC-B134-E295CF4BCB3C"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/_Diamand = forme ultime Carbone (mais aussi Soleil!).md",
+      "kind": "normalized_duplicate_of_indexed_note",
+      "candidate_uuids": [
+        "908ACD46-87A2-409E-A7D7-A2E6BB2B2DE8"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/_Earth.md",
+      "kind": "normalized_duplicate_of_indexed_note",
+      "candidate_uuids": [
+        "BFE4677C-6252-49B2-8E05-41C2AD6DB0E8"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/_Fleur qui ne veut pas mourir.md",
+      "kind": "normalized_duplicate_of_indexed_note",
+      "candidate_uuids": [
+        "9A204DDB-D376-47DB-A442-2E5D1AE894F0"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/_Idees (Terre).md",
+      "kind": "normalized_duplicate_of_indexed_note",
+      "candidate_uuids": [
+        "917EE28D-B667-4C4D-85FE-F9464EE45C68"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/_Pierre garde le soleil-chaleur- accu d’energie.md",
+      "kind": "normalized_duplicate_of_indexed_note",
+      "candidate_uuids": [
+        "383BFFDB-47DB-4E6F-9C8B-6036F13C15BA"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/_Poussière.md",
+      "kind": "normalized_duplicate_of_indexed_note",
+      "candidate_uuids": [
+        "5B2B7633-7FAB-4910-9DB6-C4C2D3522FEF"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/_Problématique attachement à la forme.md",
+      "kind": "normalized_duplicate_of_indexed_note",
+      "candidate_uuids": [
+        "6D85EB71-5698-406E-9BD8-AACF3C669C2F"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/💡 Arbre & Croissance.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/💡 Corps & Densité.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/💡 Divers.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/💡 Enracinement & Incarnation.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/💡 Transformation Cocoon.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/_CANVAS_TERRE.canvas",
+      "kind": "generated_visual_or_index_data"
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Emptiness/Emptiness.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Emptiness/Interval between thoughts.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Emptiness/Pot empty inside.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Emptiness/_Emptiness.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Formes & non-formes.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Interdépendance Des 5 Éléments/Caresses.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Interdépendance Des 5 Éléments/Elements rêves parfois d'être comme l'autre.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Interdépendance Des 5 Éléments/Formes éléments toujours définie par autres éléments.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Interdépendance Des 5 Éléments/Interdépendance - Unité.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Interdépendance Des 5 Éléments/_Interdépendance des 5 éléments.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/MOVEMENT.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Mix des éléments.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/No Matter (99.999% empty).md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/POWER.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Parcours Initiatique 5 ELEMENTS/5 Etapes du Deuil.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Parcours Initiatique 5 ELEMENTS/AIR.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Parcours Initiatique 5 ELEMENTS/EAU.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Parcours Initiatique 5 ELEMENTS/Ether.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Parcours Initiatique 5 ELEMENTS/FEU.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Parcours Initiatique 5 ELEMENTS/TERRE.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Parcours Initiatique 5 ELEMENTS/_Parcours initiatique 5 ELEMENTS.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Parcours initiatique -tabs missing-.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Progression entre éléments.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Correspondances.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Elements/AIr.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Elements/Earth.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Elements/Ether.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Elements/Fire.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Elements/Others/Metal.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Elements/Others/Wood.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Elements/Others/_Others.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Elements/Water.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Elements/_Elements.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Traditions/Babylonia.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Traditions/Buddhist.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Traditions/China.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Traditions/Egypt.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Traditions/India.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Traditions/Japan.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/Traditions/_Traditions.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Research On 5 Elements/_Research on 5 elements.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Rêves Des Elements/Reve Eau.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Rêves Des Elements/Reve Ether.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Rêves Des Elements/Rêve Terre.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Rêves Des Elements/_Rêves des Elements.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/TRANSFORMABILITY.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/Vie-mort - Transmutation alchémique.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/5 ELEMENTS/_5 Elements.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/GENERAL/Fil Rouge/Clefs de structure.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/GENERAL/Fil Rouge/Red Line.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/GENERAL/Fil Rouge/_Fil Rouge.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/GENERAL/Themes Principaux/Dieu.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/GENERAL/Themes Principaux/Themes principaux.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/GENERAL/Themes Principaux/_Themes principaux.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/GENERAL/_GENERAL.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/100 molécule de mon air dans un flocon.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/3 niveaux.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Autoroute.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Bleu = la couleur la plus répandue.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Divers.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Etre perdu = normal.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Force de Vie.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Histoire Temps.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Mexico - mer divine.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Qu'est-ce que je veux vraiment.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Réalité = --.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Soleil-Lumière toujours présent.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Train - Paysage.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Untitled/Lights on River Consolidated.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Untitled/Lights on River Handwritten.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Untitled/Lights on River Refined.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Untitled/Lights on River Transcription.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Yeux de Dieu.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/_Histoires (idées).md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/A. ÉVEIL - CONSCIENCE--•/Now - rien à faire.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/A. ÉVEIL - CONSCIENCE--•/Qui suis-je.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/A. ÉVEIL - CONSCIENCE--•/You can NOT not make it! (become alive - aware) --- so RELAX and ENJOY --).md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/A. ÉVEIL - CONSCIENCE--•/_A. Éveil - Conscience--•.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/B. ILLUSION - RÉALITÉ--•/Coupé de la réalité.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/B. ILLUSION - RÉALITÉ--•/Dieu joue à cache cache.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/B. ILLUSION - RÉALITÉ--•/God is only one thought away.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/B. ILLUSION - RÉALITÉ--•/Vitre-Miroir- Reflets - illusion - réalité.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/B. ILLUSION - RÉALITÉ--•/_B. Illusion - Réalité--•.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/C. ÊTRE - IDENTITÉ--•/Etre sois (sois-même) pour etre finalement le Sois (l'Ètre).md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/C. ÊTRE - IDENTITÉ--•/Reconnaître l'ETRE de la personne.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/C. ÊTRE - IDENTITÉ--•/_C. Être - Identité--•.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/D. VIE - MOUVEMENT--•/Aimer ce quôn fait, pas l'inverse.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/D. VIE - MOUVEMENT--•/Chat aligné avec l'univers.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/D. VIE - MOUVEMENT--•/Vie = verbe-mouvement.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/D. VIE - MOUVEMENT--•/_D. Vie - Mouvement--•.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/E. UNITÉ - AMOUR--•/We are all one.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/E. UNITÉ - AMOUR--•/_E. Unité - Amour--•.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/F. SPIRITUALITÉ - RELIGION--•/Force vs Power.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/F. SPIRITUALITÉ - RELIGION--•/God is powerless.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/F. SPIRITUALITÉ - RELIGION--•/Religions = couvrent divers stades de croissance de l'humain.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/F. SPIRITUALITÉ - RELIGION--•/Seule Vraie Lecon.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/F. SPIRITUALITÉ - RELIGION--•/_F. Spiritualité - Religion--•.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/G. PRATIQUE - RAPPEL--•/ABC de la Vie & Prière.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/G. PRATIQUE - RAPPEL--•/MOTO --- STOP… BREATH… SMILE/Stop judging - ne fait rien.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/G. PRATIQUE - RAPPEL--•/MOTO --- STOP… BREATH… SMILE/_Moto --- Stop… Breath… Smile.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/G. PRATIQUE - RAPPEL--•/_G. Pratique - Rappel--•.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/H. RÉFÉRENCES - MÉTAPHORES--•/Apprentissage 100eme singe.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/H. RÉFÉRENCES - MÉTAPHORES--•/Turning HAT inside out.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/H. RÉFÉRENCES - MÉTAPHORES--•/_H. Références - Métaphores--•.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/Vision profonde.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/IDEES GENERALES/_Idees Generales.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Destinée.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Dieu de nos cellules.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Summary.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/5 Elements.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Abandonnes-toi/Sois humble.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Abandonnes-toi/_Abandonnes-toi.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Agi comme si tu étais déjà pleinement conscient, d.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Agit toujours depuis cet espace de quiétude à l’in.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Aies du plaisir, de la Joie, amuses-toi, humour.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Aime tous, la vie, les autres, toi-même.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Apprend à écouter des autres cerveaux - le coeur e.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Ce qui est au-dessus et comme ce qui est en dessou.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Ce qui t’arrive ce sont des choix, c’est parfait p.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Comporte-toi toujours comme si tu l’avais déjà, co.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/C’est seulement un jeu, une pièce de théâtre. Rien.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Dieu est Amour. L’ Amour est dieu.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Dieu est amour et conscience pur, exprimée au trav.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Dieu est tout ce qu’il n’a jamais été est et sera.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Dieu n’est pas en dehors de cette ombre dans un pa.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Dieu s’auto-expérimente lui-même, il entre en rela.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Dieu, la joie n’est jamais loin. Permis lui simple.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Dieu, la vie est toujours en train de te de suppor.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Dieu, l’amour est toujours présent. C’est tout ce .md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Donne en retour et partage ta lumière, la lumière.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Enseignement - Apprentissage.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Et confiance en la vie et abandonne-toi à elle.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Faire - Laisser Faire/Fait de ton mieux, l’univers fera le reste. Do yo.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Faire - Laisser Faire/Il n’y a pas de plan, pas d’objectifs, pas de plac.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Faire - Laisser Faire/Il n’y a rien que tu puisses faire. Il n’y a rien .md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Faire - Laisser Faire/Il n’y a rien à faire soit simplement et laisse le.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Faire - Laisser Faire/Il n’y a rien à faire, mais ça ne veut pas dire qu.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Faire - Laisser Faire/Il n’y a rien à faire. Laisse faire à travers toi.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Faire - Laisser Faire/Rien à faire.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Faire - Laisser Faire/Tu vas y arriver, nécessairement, assurément. Aucu.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Faire - Laisser Faire/Voler plus vite, travailler plus dur, faire plus, .md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Faire - Laisser Faire/You can NOT not make it!.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Faire - Laisser Faire/_Faire - Laisser Faire.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Focalise-toi sur le divin, sur le plus haut et le .md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Focalise-toi sur le vaste, sur l’éternel, le divin.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Force vs. Power.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Harmonise les vibrations de tes corps, pour les sy.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Heureux & Sage = inter-reliés.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Honore la vie dans toutes ses formes - énergie, se.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Il N’y A Pas De Temps. Le Passé Et Le Future N’exi/Le futur n’arrivera jamais - il est une projection.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Il N’y A Pas De Temps. Le Passé Et Le Future N’exi/Le passé n’existe plus, n’a jamais existé. Tu n’es.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Il N’y A Pas De Temps. Le Passé Et Le Future N’exi/_Il n’y a pas de temps. Le passé et le future n’exi.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Il n’y a pas de fin à l’expérience de l’amour, à l.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Il n’y a pas de pêcher de punition - le péché orig.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Il n’y a que l’amour. L’expérience de l’amour et l.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Il n’y a qu’une question au moment de la mort - « .md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Il n’y a rien d’autre que CELA, TAT, Dieu, l’Amour.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Il n’y a rien d’autre que ce qui est. Il y a tant .md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/La lumière et l’énergie de la vie traverse ton cor.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/La mort n’existe pas. C’est l’opposé de la naissa.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/La seule véritable différence entre toi et moi, c’.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Le plus profond tu explore, embrasse, accueil ton .md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Le plus vide est disponible tu es (Petit soi), le .md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Le présent se trouve à l’intersection des forces o.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Le travail émotionnel est similaire au travail éne.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Le voyage - apprendra à l’ego à se rendre à ce qu’.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Le voyage - nettoyer son karma - mettre la conscie.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Les désirs viennent de l’ego - tu ne seras jamais .md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Liberes toi de ton karma, des schémas répétitifs q.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/L’esprit créé Maya. L’éveil et simplement voir à t.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/L’esprit, les pensées et les émotions sont en fait.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/L’univers est parfait tel qu’il est rien n’a besoi.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/L’univers est un grand son OM qui vibre, avec une .md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/L’âme n’a pas peur de mourir elle sait qu’elle est.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Many dimensions.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/N'ai Pas Peur/_N'ai pas peur.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Nous n’existons seulement que parce que-à cause et.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Nous somme sles mailles du “Pull de Dieu”. Indispe.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Nous sommes tous un, nous sommes l’amour. La sépar.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Partages ton Amour.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Pas d'opposé à la Vie.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Pas les hommes qui essayent de devenir Dieu. Opposite- Gods trying to express & .md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Purifier des canaux d’énergie, ton corps, tes émot.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Que ton ego s’abandonne à ton à - quand ton égo to.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Respecte La Nature, Les Autres/_Respecte la Nature, les autres.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Reverse Everything Big Flip.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Reverse Everything Consciousness Floats.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Rien de mal ne peut arriver, jamais. N’ai pas peur.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Rien ne se perd, tout se transforme. L amort n’exi.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Si tu ne change pas le monde, alors qui - Si tu ne.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Sois Libre/Cherches ce qui comptes vraiment.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Sois Libre/Créé ta vie.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Sois Libre/Sois Vraie/Exprimes-toi, réalises qui tu Es.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Sois Libre/Sois Vraie/_Sois Vraie.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Sois Libre/_Sois libre.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Soit doux avec toi-même.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Soit humble. L’ego est fier. Soit simple et direct.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/There is no “me”.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Ton ego - l’esprit plus les émotions plus le corps.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Ton seul péché, le péché originel, et de te couper.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tout est Illusion - Maya - le ciel et la mer ne so.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tout est dans tout... Et inverserez vice versa.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Toute forme est appelé à disparaître.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Toutes les parties de toi-même doivent être reconn.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu Es Complet Tel Que Tu Es. Tu Es Suffisant Tel Q/Tu es parfait tel que tu, tu es déjà celui que tu .md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu Es Complet Tel Que Tu Es. Tu Es Suffisant Tel Q/_Tu es complet tel que tu es. Tu es suffisant tel q.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu as une part d’ombre qui fait parti de ton écho.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu crées ta propre réalité - qui est très différen.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu crées un ensemble d’expériences absolument parf.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu es en voyage pour te rappeler qui tu es vraime.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu es essentiel à Dieu, essentiel à l’ensemble de .md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu es infniment plus que ce que tu crois être.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu es parti de Dieu, une partie du tout.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu ne peux expérimenter l’univers, le réel, le div.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu ne peux pas te libérer du réel se par toi-même.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu ne peux pas « ne pas y arriver » (à t’éveiller).md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu n’as pas à sauver les autres ou à sauver le mon.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu n’es pas celui ou celle que croit être... Tu es.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu n’es pas seul - tellement d’ange, de guides, d’.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu n’est pas ton corps, mais c’est dans le corps q.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu n’est pas ton mental, tes pensées, cette voix d.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu oublies la source dans le but de revenir vers e.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tu peux toujours, en tout temps, aimer, expériment.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Tué Dieu qui s’expérience lui-même au travers de l.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Victime -- -disciple.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/_Credo Y.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/2 Emotions - Forces Only.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Ame.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Amour.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/But - Pourquoi.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Création du monde = à partir du Son.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Diamond Of Transformation.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Ecoute les silences entre les mots.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Energy Bodies.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Karma - Lessons.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Life & Death.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Life Purpose.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/MACRO-MICRO-COSME.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Many Realities.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/NATURE.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Pain - Suffering.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Relations humaines.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Relations.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Religions & Dieu(x).md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Réalité - Bleu ou Vert -.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/SAT.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/SPIRITUALITY.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Senses - Feelings - Emotions.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Synchronisation.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Temps et expérience du présent.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Terre.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Univers = Hologramme.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/Universe Is Vibration.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/We Are All One.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/You Are Not Alone.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Enseignements/_Enseignements.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/MORT ET TRANSMUTATIONS/Etre et ne pas être - égo.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/MORT ET TRANSMUTATIONS/Pourquoi tout ce cycle -.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/MORT ET TRANSMUTATIONS/Renaissances permanentes.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/MORT ET TRANSMUTATIONS/Rien Ne Se Créé, Rien Ne Se Perd/La même eau que les dinosaures buvaient.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/MORT ET TRANSMUTATIONS/Rien Ne Se Créé, Rien Ne Se Perd/_Rien ne se créé, rien ne se perd.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/MORT ET TRANSMUTATIONS/Tu es mort souvent, dis donc.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/MORT ET TRANSMUTATIONS/_Mort Et Transmutations.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Master Web All Linked.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/_Enseignements.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Force vs Power.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Les Vraies Questions Qui Comptent/AMOUR- dernière (seule) question.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Les Vraies Questions Qui Comptent/CROISSANCE.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Les Vraies Questions Qui Comptent/Dis, à quoi tu REVES toi -.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Les Vraies Questions Qui Comptent/IDENTITE.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Les Vraies Questions Qui Comptent/MORT.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Les Vraies Questions Qui Comptent/Miracle De La Nature.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Les Vraies Questions Qui Comptent/Mystery Black Night Sky.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Les Vraies Questions Qui Comptent/NAISSANCE/D'où tu viens.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Les Vraies Questions Qui Comptent/NAISSANCE/Origine - De quoi - Source -.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Les Vraies Questions Qui Comptent/NAISSANCE/_NAISSANCE.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Les Vraies Questions Qui Comptent/Obvious Questions Profound Answers.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Les Vraies Questions Qui Comptent/SENS- A quoi ca sert tout ca, finalement.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Les Vraies Questions Qui Comptent/Time Never Moves Backward.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Les Vraies Questions Qui Comptent/Univers - Vie.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Les Vraies Questions Qui Comptent/_Les Vraies Questions qui comptent.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/QUi es tu-.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Quand et ce qu'on meurt en fait.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/SCIENCE/Physique Quantique/_Physique quantique.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/SCIENCE/Qu'est ce que l avie.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/SCIENCE/Rien de nouveau - rien ne se perd.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/SCIENCE/Science des Dieux = pas celle des humains.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/SCIENCE/Soleil rouge au coucher, jaune à midi.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/SCIENCE/Synchro pendules - balanciers - cordes.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/SCIENCE/Temps - relativité - Einstein.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/SCIENCE/Tout est fait à patrtir des éléments de base.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/SCIENCE/Univers infini -.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/SCIENCE/Vide.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/SCIENCE/Volume glace - volume eau.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/SCIENCE/Where is the center of universe-.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/SCIENCE/_SCIENCE.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Shiva Shakti.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/_Les Mysteres & Grands Secrets De La Vie.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LIEUX/_LIEUX.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LÉGENDES & MYTHES/Avatar & Prophécie des Andes.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LÉGENDES & MYTHES/Genèse (Bible-VO).md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LÉGENDES & MYTHES/Moine Zen.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LÉGENDES & MYTHES/Paradis - Enfer.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LÉGENDES & MYTHES/Vedanta analogies, for me and Ludivine.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/LÉGENDES & MYTHES/_Légendes & Mythes.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/PERSONNAGES/Flocon De Neige/Maître = flocon de neige ou plein d'autre formes, ses frères - cousins - lui mêm.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/PERSONNAGES/Flocon De Neige/_Flocon de neige.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/PERSONNAGES/Ludivine/Ludivine temper.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/PERSONNAGES/Ludivine/Tout sur tout.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/PERSONNAGES/Ludivine/_Ludivine.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/PERSONNAGES/Relation Ludivine - Flocon.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/PERSONNAGES/_Personnages.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/QUOTES/Awe Eternity Life Marvel.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/QUOTES/Grass Becomes Magnificent World.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/QUOTES/Highlights From EBooks/A world in a grain of sand.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/QUOTES/Highlights From EBooks/Billions of dentrites.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/QUOTES/Highlights From EBooks/Emptiness - world inside.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/QUOTES/Highlights From EBooks/Field of Consciousness - Mystery.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/QUOTES/Highlights From EBooks/Interval between thoughts.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/QUOTES/Highlights From EBooks/Made of star stuff.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/QUOTES/Highlights From EBooks/One sustnace - rain drops.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/QUOTES/Highlights From EBooks/Only one substance - Heat-Light-Fire.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/QUOTES/Highlights From EBooks/Only this.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/QUOTES/Highlights From EBooks/_Highlights from eBooks.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/QUOTES/In ignorance, I am something; in understanding, I am nothing; in love, I am ever.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/QUOTES/Mystery That It Is.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/QUOTES/_Quotes.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/Atoms Mostly Empty Space.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/Body Perfect Hologram Example.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/Brain and stars--100 billion neurones--20p-400 starsbin oir galaxy.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/Eau/Snowflake Falls Perfect Speed.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/Eau/_Eau.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/Genome Information Perfect Copy.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/Hydrogen Atoms Billion Year.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/Ludivine stats.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/Platonic Solids Sacred Forms.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/Pole Star Never Moves.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/Space Separates Prevents Collision.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/Terre.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/Universe Dense Original Singularity.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/Universe Statistics Deepak Chopra.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/_Science facts.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/TEMPLATES/_TEMPLATES.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/_--- Multimedia & Research ---.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "--- RESEARCH ---/_--- RESEARCH ---.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "_ARCHITECTURE_SERIE.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "_AUDIT_COMPLET.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "_CANVAS_SERIE.canvas",
+      "kind": "generated_visual_or_index_data"
+    },
+    {
+      "path": "_CREDO_MATRIX.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "_FORMES_MATRIX.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "_HISTOIRES_MATRIX.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "_MESSAGES_FONDAMENTAUX.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "_RAPPORT_COMPLET_2026.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "_README_VAULT.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "_YAML_SCHEMA.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    },
+    {
+      "path": "_credo_analysis.json",
+      "kind": "generated_visual_or_index_data"
+    },
+    {
+      "path": "_index.json",
+      "kind": "generated_visual_or_index_data"
+    },
+    {
+      "path": "_structure.json",
+      "kind": "generated_visual_or_index_data"
+    },
+    {
+      "path": "🗺️ MIND MAP — Ludivine.md",
+      "kind": "no_exact_normalized_duplicate_identified",
+      "candidate_uuids": []
+    }
+  ]
+}

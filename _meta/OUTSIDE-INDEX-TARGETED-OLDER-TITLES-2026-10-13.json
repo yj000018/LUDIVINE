@@ -1,0 +1,116 @@
+{
+  "scope": "Only the 20 unresolved files without same-name current-node candidates. Title-only inspection of the already known 2019 Binder, no filesystem or cloud recrawl.",
+  "binder_path": "/Users/yannickjolliet/Dropbox/My Apps data/SCRIVENER/LUDIVINE SCRIVENER.scriv/LUDIVINE SCRIVENER.scrivx",
+  "binder_fingerprint": {
+    "bytes": 1984587,
+    "sha256": "c26f0d8caad347b7626cfc3df3fcfb60dfb5b7bec9fb2b07d6b5966e109bf3f6"
+  },
+  "files": [
+    {
+      "path": "--- LUDIVINE ---/EAU/IDEES (EAU)/Abundance Overflows in Nature.md",
+      "older_title_candidates": [],
+      "identity_proven": false
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/💡 Arbre & Croissance.md",
+      "older_title_candidates": [],
+      "identity_proven": false
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/💡 Corps & Densité.md",
+      "older_title_candidates": [],
+      "identity_proven": false
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/💡 Divers.md",
+      "older_title_candidates": [
+        "29C2A9BD-D252-4E71-A2DC-0C21F4DC7663",
+        "52944586-AA1A-439C-A043-8565ED8FCF87"
+      ],
+      "identity_proven": false
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/💡 Enracinement & Incarnation.md",
+      "older_title_candidates": [],
+      "identity_proven": false
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/💡 Transformation Cocoon.md",
+      "older_title_candidates": [],
+      "identity_proven": false
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Untitled/Lights on River Handwritten.md",
+      "older_title_candidates": [],
+      "identity_proven": false
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Untitled/Lights on River Refined.md",
+      "older_title_candidates": [],
+      "identity_proven": false
+    },
+    {
+      "path": "--- RESEARCH ---/HISTOIRES (IDÉES)/Untitled/Lights on River Transcription.md",
+      "older_title_candidates": [],
+      "identity_proven": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Reverse Everything Big Flip.md",
+      "older_title_candidates": [],
+      "identity_proven": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Credo Y/Reverse Everything Consciousness Floats.md",
+      "older_title_candidates": [],
+      "identity_proven": false
+    },
+    {
+      "path": "--- RESEARCH ---/LES MYSTERES & GRANDS SECRETS DE LA VIE/Enseignements/Master Web All Linked.md",
+      "older_title_candidates": [],
+      "identity_proven": false
+    },
+    {
+      "path": "--- RESEARCH ---/QUOTES/Grass Becomes Magnificent World.md",
+      "older_title_candidates": [],
+      "identity_proven": false
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/Body Perfect Hologram Example.md",
+      "older_title_candidates": [],
+      "identity_proven": false
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/Eau/Snowflake Falls Perfect Speed.md",
+      "older_title_candidates": [],
+      "identity_proven": false
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/Platonic Solids Sacred Forms.md",
+      "older_title_candidates": [],
+      "identity_proven": false
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/Pole Star Never Moves.md",
+      "older_title_candidates": [],
+      "identity_proven": false
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/Universe Dense Original Singularity.md",
+      "older_title_candidates": [],
+      "identity_proven": false
+    },
+    {
+      "path": "--- RESEARCH ---/SCIENCE FACTS/Universe Statistics Deepak Chopra.md",
+      "older_title_candidates": [],
+      "identity_proven": false
+    },
+    {
+      "path": "--- RESEARCH ---/_--- RESEARCH ---.md",
+      "older_title_candidates": [],
+      "identity_proven": false
+    }
+  ],
+  "no_older_title_candidate": 19,
+  "ambiguous_generic_title_only": 1,
+  "authorship_certified": false
+}
