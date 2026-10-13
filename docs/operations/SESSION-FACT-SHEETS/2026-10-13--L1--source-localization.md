@@ -11,9 +11,9 @@ element: EAU
 status: active
 maturity: 1
 related:
-  - YW-000404
-  - MB-02
-  - SRC-PMO-06
+  - PROJECT
+  - PMO-COCKPIT
+  - SOURCE-INDEX
 updated: 2026-10-13
 id: SESSION-FACT-SHEET-20261013-L1-SOURCE-LOCALIZATION
 project: YW-000404
