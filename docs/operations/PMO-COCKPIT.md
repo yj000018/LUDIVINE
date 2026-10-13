@@ -29,7 +29,7 @@ Rendre le projet Ludivine navigable et gouvernable sans confondre :
 |---|---|---|---|---|
 | `MB-01` | Cycle littéraire : EAU, TERRE, AIR, FEU, ÉTHER/LUMIÈRE | Actif ; maturité détaillée à confirmer | Cycle à cinq livres ; snapshots de juin 2026 datés | Source-indexer les deltas post-juin. |
 | `MB-02` | L1 — *Fin de Le Flocon* | `OWNER_PROVENANCE_ATTESTED` ; `CREATIVE_GATE_CLOSED` | [Attestation E-LUD-04](E-LUD-04-PROVENANCE-ATTESTATION-2026-10-13.md) ; [reçu commit/path/hash](L1-SOURCE-LOCALIZATION-RECEIPT-2026-10-13.md) | Autorisation créative distincte avant toute lecture ciblée, readiness ou gate D1/D2/D3. |
-| `MB-03` | Corpus, Scrivener et intégrité Obsidian | Actif ; volume actuel à confirmer | Extraction historique de 1 417 notes ; binder et provenance à préserver | Manifeste/tree/hash sans déduire de statut sémantique. |
+| `MB-03` | Corpus, Scrivener et intégrité Obsidian | Actif ; référence de récupération native non promue localisée | Extraction historique de 1 417 notes ; [référence native](SESSION-FACT-SHEETS/2026-10-13--NATIVE-RECOVERY--metadata-qualification.md) hors de `main` ; binder et provenance à préserver | Manifeste/tree/hash sans déduire de statut sémantique ni de fidélité créative. |
 | `MB-04` | Univers visuel et assets | `À_CONFIRMER` | Assets présents dans le corpus ; relation aux livres non indexée | Inventaire ciblé lié aux œuvres, sans déplacement. |
 | `MB-05` | Web, publication, audience | `À_CONFIRMER` | Manifestations historiques distinguées de l’œuvre | Décision séparée avant toute publication ou contact. |
 | `MB-06` | ASE / Agentic Story Engine | Candidat adjacent | Soutient potentiellement Ludivine ; non inclus par défaut | Mapper son lineage avant toute promotion de sous-projet. |
