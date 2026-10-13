@@ -1,0 +1,250 @@
+{
+  "scope": "Parser erratum: the 385-file report is scoped correctly but its prior-40 recheck field was left empty because the historical category key differs. This separate completed check corrects that omission without rewriting either receipt.",
+  "related_report_sha256": "9967fb72bdd0e6bcd0a825377e1458b33b29066b9777a627904aad08e52ed7c1",
+  "previous_40_candidates": [
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Arbre = centre alchemique.md",
+      "corrected_candidates": [
+        "C7737184-39BC-4D92-B13E-41489D728947"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Arbre a besoin oiseau au pour faire foret.md",
+      "corrected_candidates": [
+        "1083639C-55FA-494D-8169-88F0EA999FAC"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Arbre qui aspire à toucher le ciel.md",
+      "corrected_candidates": [
+        "F8B2F839-C8CD-4E03-8F7F-8A84D4F6E9E6"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Cellules du corps de Dieu.md",
+      "corrected_candidates": [
+        "E4C0FE89-B155-4F85-BB93-696E81B9A1C0"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Cf Tolle - New Earth.md",
+      "corrected_candidates": [
+        "F6786886-8BC6-4764-9C0E-F61A36689AB7"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Crystal = achievement.md",
+      "corrected_candidates": [
+        "37A325AC-CA7D-4CD5-AFDE-AD415969A1B1"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Derière heures du soleil ancestral.md",
+      "corrected_candidates": [
+        "00AB78E1-96BC-462F-B477-AD202D688E01"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Earth.md",
+      "corrected_candidates": [
+        "A33F0D56-BCBD-425E-AF1D-890B2B90B243"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Fleurs.md",
+      "corrected_candidates": [
+        "DB048262-F52C-4EF9-9F7D-35D3CE65C448"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Force entre atomes.md",
+      "corrected_candidates": [
+        "C69B9598-1CBE-41B2-9FE1-C365FFF5EDC0"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Gravité.md",
+      "corrected_candidates": [
+        "AD5113C4-C74D-4FF9-98BF-8E9278AB1B44"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Herbe qui pousse et oiseaux qui chantent.md",
+      "corrected_candidates": [
+        "622B99EE-4C92-49F4-8645-1E8D45D5BA81"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Histoire chenille qui perd sa forme, magma de cellules, pour devenir papillon.md",
+      "corrected_candidates": [
+        "BBFD1E6D-B103-4958-9108-7A9913B8D090"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Kailash- 13x le tour.md",
+      "corrected_candidates": [
+        "053A66BB-8269-43B2-9D3F-2AB42FCBAB38"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Les murs ont des oreilles... et une bouche aussi.md",
+      "corrected_candidates": [
+        "5F66D0E5-FC13-4B54-8917-DC61568C41AF"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Misc Earth.md",
+      "corrected_candidates": [
+        "F64C9473-E965-44D2-BE9C-CAB9C97D0D79"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Montagnes ne sont pas séparées.md",
+      "corrected_candidates": [
+        "CFE48719-2617-4279-A79D-C7E3C85C8E75"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/My experience with Mother Earth.md",
+      "corrected_candidates": [
+        "66F9D41C-A130-46A9-9214-5223F20A8BCE"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Pierre qui s'use.md",
+      "corrected_candidates": [
+        "126CB105-DE16-468E-9A00-4A2EA9C8C54B"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Pierres- qui gardent mouillé.md",
+      "corrected_candidates": [
+        "682D9E28-953E-41F6-92C3-A70466A67492"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Poussière.md",
+      "corrected_candidates": [
+        "0CACC826-B4C8-47C9-9277-985A4C10C507"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Remplir le vase avec gros cailloux.md",
+      "corrected_candidates": [
+        "65AE7AEE-92D4-47E9-91D4-45A9CEFC664D"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Rivières de Feu.md",
+      "corrected_candidates": [
+        "0CA6D368-3075-41C2-BF6F-28BDE25B1519"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Stones can move & change shape.md",
+      "corrected_candidates": [
+        "C798CEB1-CCA2-4B16-88CF-7E1568829183"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Story with Spider creating web out of herself, then.md",
+      "corrected_candidates": [
+        "B47CB6FE-679F-46C3-ACEC-C81A2868A06E"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Tension vers Ciel & Terre.md",
+      "corrected_candidates": [
+        "9BF48A56-3871-4F2B-8ABE-EE2AA1AA238D"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Tout est autour de la dissolution de la forme.md",
+      "corrected_candidates": [
+        "D9149EBB-E770-4591-AEEC-44AEFCABCF36"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Tout est dans tout.md",
+      "corrected_candidates": [
+        "D7DC67AB-7448-4F35-A438-6384C817F1C5"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Tout vient et redevient poussière.md",
+      "corrected_candidates": [
+        "E174A75B-6E64-4925-B776-3E7F06D068F2"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/Verre = forme ullime de Terre.md",
+      "corrected_candidates": [
+        "8E35DA2F-45C7-4A85-BCA3-29E61DA72E39"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/We are litterally stardust.md",
+      "corrected_candidates": [
+        "326D4C02-1197-44A4-A9F7-3A0CC9727DCB"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/[IDEE] _Earth.md",
+      "corrected_candidates": [
+        "AE0C13E9-3558-4512-9CCA-3C168614B005"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/_Chenille qui devient papillon.md",
+      "corrected_candidates": [
+        "4B605BB9-FE25-4FEC-B134-E295CF4BCB3C"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/_Diamand = forme ultime Carbone (mais aussi Soleil!).md",
+      "corrected_candidates": [
+        "908ACD46-87A2-409E-A7D7-A2E6BB2B2DE8"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/_Earth.md",
+      "corrected_candidates": [
+        "BFE4677C-6252-49B2-8E05-41C2AD6DB0E8"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/_Fleur qui ne veut pas mourir.md",
+      "corrected_candidates": [
+        "9A204DDB-D376-47DB-A442-2E5D1AE894F0"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/_Idees (Terre).md",
+      "corrected_candidates": [
+        "917EE28D-B667-4C4D-85FE-F9464EE45C68"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/_Pierre garde le soleil-chaleur- accu d’energie.md",
+      "corrected_candidates": [
+        "383BFFDB-47DB-4E6F-9C8B-6036F13C15BA"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/_Poussière.md",
+      "corrected_candidates": [
+        "5B2B7633-7FAB-4910-9DB6-C4C2D3522FEF"
+      ]
+    },
+    {
+      "path": "--- LUDIVINE ---/TERRE/Idées & Fragments/_Problématique attachement à la forme.md",
+      "corrected_candidates": [
+        "6D85EB71-5698-406E-9BD8-AACF3C669C2F"
+      ]
+    }
+  ],
+  "still_full_body_equal": 40,
+  "additional_full_body_equal_from_prior_385": 100,
+  "total_full_body_equal": 140,
+  "native_1066_component_results_unchanged_after_parser_fix": true
+}

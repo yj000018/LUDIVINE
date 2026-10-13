@@ -1,0 +1,57 @@
+{
+  "scope": "The one New Audio Note.mov present in the snapshot and independently matched native source; no inference about a different historical recording.",
+  "source_fingerprint": {
+    "bytes": 17791,
+    "sha256": "2b6d13223a6d27278e99ed3fd0a4901b0e02e7ac69016a79fa97fdf3c3408761"
+  },
+  "transcription_note_fingerprint": {
+    "bytes": 452,
+    "sha256": "dba3018e3a07036871dfe9501f511c9b17b9f233a6e930665a040d5fa037bc9c"
+  },
+  "stream": {
+    "codec_name": "aac",
+    "sample_rate": "22050",
+    "channels": 2,
+    "duration": "3.156689",
+    "nb_frames": "68"
+  },
+  "container_tags": {
+    "major_brand": "qt  ",
+    "minor_version": "0",
+    "compatible_brands": "qt  ",
+    "creation_time": "2016-08-06T01:25:23.000000Z",
+    "com.apple.quicktime.make": "Apple",
+    "com.apple.quicktime.model": "MacBookPro12,1",
+    "com.apple.quicktime.software": "Mac OS X 10.11.6 (15G31)",
+    "com.apple.quicktime.creationdate": "2016-08-06T03:25:20+0200"
+  },
+  "decoders": [
+    {
+      "scalar_samples": 139264,
+      "nonzero_samples": 0,
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "nonfinite_samples": 0,
+      "decoder": "FFmpeg native AAC decoder",
+      "pcm_fingerprint": {
+        "bytes": 557056,
+        "sha256": "3701a7e99b37d6738cf1406569b5b3a7aef28ef55ad7def4191ba57835d502d6"
+      }
+    },
+    {
+      "decoder": "macOS AVFoundation AVAssetReader",
+      "maximum": 0,
+      "minimum": 0,
+      "nonfinite_samples": 0,
+      "nonzero_samples": 0,
+      "pcm_bytes": 540160,
+      "pcm_sha256": "b99dab53728bcb29198514d0921509985bfd357767a3faded89e2293d6447215",
+      "scalar_samples": 135040
+    }
+  ],
+  "all_observed_samples_zero": true,
+  "padding_sample_counts_differ": true,
+  "spoken_content_transcription_supported": false,
+  "finding": "Both local decoders produce digital silence. The existing Markdown is a status note, not a transcript. The claim of an indistinct detected sound is not supported by these samples. Preserve it unchanged; this additive receipt corrects the interpretation.",
+  "original_recording_beyond_this_container_certified": false
+}

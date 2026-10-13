@@ -19,5 +19,14 @@ class TextComparisonTests(unittest.TestCase):
         self.assertEqual(compare.markdown_body(text),'\nOther body')
         self.assertEqual(compare.status('native words',compare.markdown_body(text)),'not_present_as_normalized_substring')
 
+    def test_delimiters_inside_yaml_values_do_not_end_frontmatter(self):
+        text='---\nrelated: ["--- LUDIVINE ---/EAU"]\ntitle: "Source"\n---\n# Source\nCorps'
+        self.assertEqual(compare.markdown_body(text),'\n# Source\nCorps')
+
+    def test_crlf_frontmatter_and_unclosed_frontmatter(self):
+        text='---\r\ntitle: "x"\r\n---\r\nBody'
+        self.assertEqual(compare.markdown_body(text),'\nBody')
+        self.assertEqual(compare.markdown_body('---\ntitle: "x"'),'---\ntitle: "x"')
+
 
 if __name__=='__main__':unittest.main()

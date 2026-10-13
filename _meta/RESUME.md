@@ -6,6 +6,10 @@ remplacée ; aucune source n'est supprimée ou décommissionnée. La clôture
 porte sur ce chantier technique, pas sur l'achèvement des livres ni sur une
 certification exhaustive du capital créatif.
 
+Suite de vérification des résidus : [bilan complémentaire](RESIDUAL-VALIDATION-2026-10-13.md).
+Il précise les 46 divergences, corrige le rapprochement des 385 Markdown
+et la lecture de la note audio. Les reçus précédents restent conservés.
+
 ## Lire et reprendre
 
 | Besoin | Entrée |

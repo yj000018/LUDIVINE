@@ -7,6 +7,7 @@ from datetime import datetime,timezone
 import hashlib
 import json
 from pathlib import Path
+import re
 import sys
 import unicodedata
 import xml.etree.ElementTree as ET
@@ -20,9 +21,9 @@ def normalized(text):return ' '.join(unicodedata.normalize('NFC',text).split())
 
 
 def markdown_body(text):
-    if text.startswith('---\n'):
-        parts=text.split('---',2)
-        if len(parts)==3:return parts[2]
+    if text.startswith(('---\n','---\r\n')):
+        end=re.search(r'(?m)^---\r?$',text[4:])
+        if end:return text[4+end.end():]
     return text
 
 
