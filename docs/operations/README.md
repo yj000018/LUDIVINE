@@ -1,6 +1,6 @@
 # Operations — Ludivine
 
-**Statut :** pilote documentaire proposé dans la branche **pmo/ludivine-navigation-pilot**.  
+**Statut :** baseline documentaire active sur `main`, promue par le [PR #3](https://github.com/yj000018/LUDIVINE/pull/3) après revue Codex le 2026-10-13.  
 **Portée :** navigation, état opérationnel sourcé, gates et continuité. Cette couche n’est pas un canon créatif et ne modifie pas le corpus.
 
 ## Rôle
