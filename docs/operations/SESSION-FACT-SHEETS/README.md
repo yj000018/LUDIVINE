@@ -9,7 +9,7 @@ Aucune fiche de session n’est encore promue dans ce pilote. Les deux entrées 
 | Candidat | Statut | Condition d’admission |
 |---|---|---|
 | Session ChatGPT « Projet Ludivine » (546 messages) | `À_SEGMENTER` | Découpage en épisodes avec locators, sans reprise des tags globaux. |
-| Micro-mission L1 — readiness *Fin de Le Flocon* | `À_INITIER` | Lecture ciblée des sources EAU/Flocon et sortie de deux pages maximum. |
+| Micro-mission L1 — readiness *Fin de Le Flocon* | `BLOQUÉ_LOCALISATION` | Attendre le reçu de locators immuables `commit/path/hash` dans le [Source index](../SOURCE-INDEX.md) ; aucune lecture ciblée avant validation. |
 
 ## Règles de nommage
 
