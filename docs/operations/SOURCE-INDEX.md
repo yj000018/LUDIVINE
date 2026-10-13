@@ -15,7 +15,6 @@
 | `SRC-PMO-08` | Audit IA `_AUDIT_COMPLET.md` | Advisory / candidate | [Audit du corpus](../../_AUDIT_COMPLET.md) | Hypothèses, questions et alternatives | Ne devient pas canon sans décision séparée. |
 | `SRC-PMO-09` | Portfolio actif YOS | Portefeuille daté / machine source | [YOS / ACTIVE-PORTFOLIO](https://github.com/yj000018/YOS/blob/main/00_META/ACTIVE-PORTFOLIO.md) | Navigation portefeuille et frontières | Qualifier le générateur et le cycle d’actualisation avant modification. |
 | `SRC-PMO-10` | Compte de notes « 1 842, pending Mac import » | À confirmer | Observation interface GitHub au 13 octobre 2026 | Aucune décision | Réconcilier par tree/manifeste avec le chiffre historique 1 417. |
-
 | `SRC-PMO-11` | Candidats L1 localisés, corpus actif | Représentation active candidate | [Reçu de localisation L1](L1-SOURCE-LOCALIZATION-RECEIPT-2026-10-13.md) @ `a0d0726` | Localisation et intégrité pré-gate ; aucune lecture narrative | `PARTIAL_LOCALIZATION` : reçu commit/path/SHA-256 établi ; ne correspond pas encore à E-LUD-01…05. |
 
 ## Classes de preuve
