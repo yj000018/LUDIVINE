@@ -1,0 +1,9 @@
+Les flocons de neige se rentrent pas dedans car :
+- comme les wagons d'un train : se suivent, suivent les rails
+- trajet prédestiné par les courants dans l'air (comme des rails) et non pas autonomie du flocon
+- flocon semble avoir libre arbitre, choisir sa route, mais si on regarde attentivement (vision du réel) on réalise qu'il ne peut que
+1. tomber à cause de la gravité (faire histoire air gravité)
+2. flotter au gré des vents/mouvements d'air
+
+Air est comme 1 tapisserie/toile/toile d'araignée avec des fils, en 3D (faire des : maillage déformé parlez-en. Les mailles égales bulles d'air qui se touche : atomes reliés entre)
+suit son « tunnel d'air » et donc ne peut rentrer dans les autres : tout est écrit

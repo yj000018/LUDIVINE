@@ -1,5 +1,9 @@
 # `_meta` — référence d'intégrité de LUDIVINE
 
+**Reprise actuelle : [RESUME.md](RESUME.md)** — restauration additive des
+variantes, sources conservées et contrôles de clôture du 13 octobre 2026.
+Les rapports précédents ci-dessous restent des observations historiques.
+
 ## Ce que contient ce dossier
 
 [`LUDIVINE-MANIFEST.json`](LUDIVINE-MANIFEST.json) — reçu historique du snapshot

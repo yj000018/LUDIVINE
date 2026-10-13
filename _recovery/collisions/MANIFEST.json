@@ -1,0 +1,549 @@
+{
+  "schema_version": 1,
+  "scope": "Only the four documented collision UUIDs; current 2026 and targeted 2019 variants.",
+  "source_binders": {
+    "2019": {
+      "bytes": 1984587,
+      "sha256": "c26f0d8caad347b7626cfc3df3fcfb60dfb5b7bec9fb2b07d6b5966e109bf3f6",
+      "source_path": "/Users/yannickjolliet/Dropbox/My Apps data/SCRIVENER/LUDIVINE SCRIVENER.scriv/LUDIVINE SCRIVENER.scrivx",
+      "project_identifier": "E8DA8AF7-CB79-4F18-918C-6A22B1A5D520",
+      "modified": "2019-10-22 19:32:27 +0200"
+    },
+    "2026": {
+      "bytes": 1197484,
+      "sha256": "1690c4bed51dfd4f49305063ed93c2cc3a921994b106bd3799644667171b5a70",
+      "source_path": "/Users/yannickjolliet/Documents/2. CREATION-PROJECTS/1. LUDIVINE/01. BOOKS/2. EAU/1-LUDIVINE SCR TEST 2026.2.scriv/1-LUDIVINE SCR TEST 2026.2.scrivx",
+      "project_identifier": "E8DA8AF7-CB79-4F18-918C-6A22B1A5D520",
+      "modified": "2026-06-01 22:51:47 +0200"
+    }
+  },
+  "variants": [
+    {
+      "uuid": "A900AC21-07DF-4F9F-9504-57DB47BBB8CF",
+      "version": "2019",
+      "native_title": "Trous noirs",
+      "path": "_recovery/collisions/A900AC21-07DF-4F9F-9504-57DB47BBB8CF/2019/README.md",
+      "source_files": [
+        {
+          "uuid": "A900AC21-07DF-4F9F-9504-57DB47BBB8CF",
+          "version": "2019",
+          "source_path": "/Users/yannickjolliet/Dropbox/My Apps data/SCRIVENER/LUDIVINE SCRIVENER.scriv/Files/Data/A900AC21-07DF-4F9F-9504-57DB47BBB8CF/content.rtf",
+          "recovery_path": "_recovery/collisions/A900AC21-07DF-4F9F-9504-57DB47BBB8CF/2019/source/content.rtf",
+          "bytes": 8997,
+          "sha256": "0cb2234d95aa88f40d0f38be4e0b810512e873ef534ae14be11be9fe54e2a1d5",
+          "readable_path": "_recovery/collisions/A900AC21-07DF-4F9F-9504-57DB47BBB8CF/2019/readable/content.txt",
+          "readable_sha256": "d893d4ff1b180e86a775e0020dd3ca5f1265e8605bfb8d5f93ba5c0228eb6cef",
+          "render_method": "macOS textutil stdin/stdout"
+        },
+        {
+          "uuid": "A900AC21-07DF-4F9F-9504-57DB47BBB8CF",
+          "version": "2019",
+          "source_path": "/Users/yannickjolliet/Dropbox/My Apps data/SCRIVENER/LUDIVINE SCRIVENER.scriv/Files/Data/A900AC21-07DF-4F9F-9504-57DB47BBB8CF/synopsis.txt",
+          "recovery_path": "_recovery/collisions/A900AC21-07DF-4F9F-9504-57DB47BBB8CF/2019/source/synopsis.txt",
+          "bytes": 3,
+          "sha256": "ab5df625bc76dbd4e163bed2dd888df828f90159bb93556525c31821b6541d46",
+          "readable_path": "_recovery/collisions/A900AC21-07DF-4F9F-9504-57DB47BBB8CF/2019/readable/synopsis.txt",
+          "readable_sha256": "ab5df625bc76dbd4e163bed2dd888df828f90159bb93556525c31821b6541d46",
+          "render_method": "verbatim native TXT bytes"
+        }
+      ]
+    },
+    {
+      "uuid": "1538A926-0FAB-4CE5-8064-51FEC0A8315D",
+      "version": "2019",
+      "native_title": "TROUS NOIRS",
+      "path": "_recovery/collisions/1538A926-0FAB-4CE5-8064-51FEC0A8315D/2019/README.md",
+      "source_files": [
+        {
+          "uuid": "1538A926-0FAB-4CE5-8064-51FEC0A8315D",
+          "version": "2019",
+          "source_path": "/Users/yannickjolliet/Dropbox/My Apps data/SCRIVENER/LUDIVINE SCRIVENER.scriv/Files/Data/1538A926-0FAB-4CE5-8064-51FEC0A8315D/content.rtf",
+          "recovery_path": "_recovery/collisions/1538A926-0FAB-4CE5-8064-51FEC0A8315D/2019/source/content.rtf",
+          "bytes": 561,
+          "sha256": "0617b774be21bec745e471ce154421ab3d64b4774a41438bc964a83c98400647",
+          "readable_path": "_recovery/collisions/1538A926-0FAB-4CE5-8064-51FEC0A8315D/2019/readable/content.txt",
+          "readable_sha256": "904b97c6033c75d51f79b0e04e69e5982655029b5b8bf865d181fdc6b43fc239",
+          "render_method": "macOS textutil stdin/stdout"
+        }
+      ]
+    },
+    {
+      "uuid": "E2206612-CC70-4A43-8A66-8BF03E479D14",
+      "version": "2019",
+      "native_title": "PITCH",
+      "path": "_recovery/collisions/E2206612-CC70-4A43-8A66-8BF03E479D14/2019/README.md",
+      "source_files": [
+        {
+          "uuid": "E2206612-CC70-4A43-8A66-8BF03E479D14",
+          "version": "2019",
+          "source_path": "/Users/yannickjolliet/Dropbox/My Apps data/SCRIVENER/LUDIVINE SCRIVENER.scriv/Files/Data/E2206612-CC70-4A43-8A66-8BF03E479D14/content.rtf",
+          "recovery_path": "_recovery/collisions/E2206612-CC70-4A43-8A66-8BF03E479D14/2019/source/content.rtf",
+          "bytes": 635,
+          "sha256": "07dca1ef5ccf0f6d2b88ec1f76b00c998a957c26d33f82a8f22a48b64ccc8631",
+          "readable_path": "_recovery/collisions/E2206612-CC70-4A43-8A66-8BF03E479D14/2019/readable/content.txt",
+          "readable_sha256": "0082683813aa9894c7d0b0e5b1f3749dc162d96f88709a060c30e5b81b3dbe19",
+          "render_method": "macOS textutil stdin/stdout"
+        }
+      ]
+    },
+    {
+      "uuid": "8B36FCBB-B464-4014-BE87-E98EC04F6E10",
+      "version": "2019",
+      "native_title": "Pitch",
+      "path": "_recovery/collisions/8B36FCBB-B464-4014-BE87-E98EC04F6E10/2019/README.md",
+      "source_files": [
+        {
+          "uuid": "8B36FCBB-B464-4014-BE87-E98EC04F6E10",
+          "version": "2019",
+          "source_path": "/Users/yannickjolliet/Dropbox/My Apps data/SCRIVENER/LUDIVINE SCRIVENER.scriv/Files/Data/8B36FCBB-B464-4014-BE87-E98EC04F6E10/content.rtf",
+          "recovery_path": "_recovery/collisions/8B36FCBB-B464-4014-BE87-E98EC04F6E10/2019/source/content.rtf",
+          "bytes": 579,
+          "sha256": "f9495fdef2238c84143d6a03994e7d3e6d4e865d7c239d4a675022e3611b0d03",
+          "readable_path": "_recovery/collisions/8B36FCBB-B464-4014-BE87-E98EC04F6E10/2019/readable/content.txt",
+          "readable_sha256": "9a047acdfb452193f771cc644ceca7c9d474b28f6084eb2ff3b85412982fcada",
+          "render_method": "macOS textutil stdin/stdout"
+        }
+      ]
+    },
+    {
+      "uuid": "A900AC21-07DF-4F9F-9504-57DB47BBB8CF",
+      "version": "2026",
+      "native_title": "Trous noirs",
+      "path": "_recovery/collisions/A900AC21-07DF-4F9F-9504-57DB47BBB8CF/2026/README.md",
+      "source_files": [
+        {
+          "uuid": "A900AC21-07DF-4F9F-9504-57DB47BBB8CF",
+          "version": "2026",
+          "source_path": "/Users/yannickjolliet/Documents/2. CREATION-PROJECTS/1. LUDIVINE/01. BOOKS/2. EAU/1-LUDIVINE SCR TEST 2026.2.scriv/Files/Data/A900AC21-07DF-4F9F-9504-57DB47BBB8CF/content.rtf",
+          "recovery_path": "_recovery/collisions/A900AC21-07DF-4F9F-9504-57DB47BBB8CF/2026/source/content.rtf",
+          "bytes": 8997,
+          "sha256": "0cb2234d95aa88f40d0f38be4e0b810512e873ef534ae14be11be9fe54e2a1d5",
+          "readable_path": "_recovery/collisions/A900AC21-07DF-4F9F-9504-57DB47BBB8CF/2026/readable/content.txt",
+          "readable_sha256": "d893d4ff1b180e86a775e0020dd3ca5f1265e8605bfb8d5f93ba5c0228eb6cef",
+          "render_method": "macOS textutil stdin/stdout"
+        },
+        {
+          "uuid": "A900AC21-07DF-4F9F-9504-57DB47BBB8CF",
+          "version": "2026",
+          "source_path": "/Users/yannickjolliet/Documents/2. CREATION-PROJECTS/1. LUDIVINE/01. BOOKS/2. EAU/1-LUDIVINE SCR TEST 2026.2.scriv/Files/Data/A900AC21-07DF-4F9F-9504-57DB47BBB8CF/synopsis.txt",
+          "recovery_path": "_recovery/collisions/A900AC21-07DF-4F9F-9504-57DB47BBB8CF/2026/source/synopsis.txt",
+          "bytes": 3,
+          "sha256": "ab5df625bc76dbd4e163bed2dd888df828f90159bb93556525c31821b6541d46",
+          "readable_path": "_recovery/collisions/A900AC21-07DF-4F9F-9504-57DB47BBB8CF/2026/readable/synopsis.txt",
+          "readable_sha256": "ab5df625bc76dbd4e163bed2dd888df828f90159bb93556525c31821b6541d46",
+          "render_method": "verbatim native TXT bytes"
+        }
+      ]
+    },
+    {
+      "uuid": "1538A926-0FAB-4CE5-8064-51FEC0A8315D",
+      "version": "2026",
+      "native_title": "TROUS NOIRS",
+      "path": "_recovery/collisions/1538A926-0FAB-4CE5-8064-51FEC0A8315D/2026/README.md",
+      "source_files": [
+        {
+          "uuid": "1538A926-0FAB-4CE5-8064-51FEC0A8315D",
+          "version": "2026",
+          "source_path": "/Users/yannickjolliet/Documents/2. CREATION-PROJECTS/1. LUDIVINE/01. BOOKS/2. EAU/1-LUDIVINE SCR TEST 2026.2.scriv/Files/Data/1538A926-0FAB-4CE5-8064-51FEC0A8315D/synopsis.txt",
+          "recovery_path": "_recovery/collisions/1538A926-0FAB-4CE5-8064-51FEC0A8315D/2026/source/synopsis.txt",
+          "bytes": 170,
+          "sha256": "904b97c6033c75d51f79b0e04e69e5982655029b5b8bf865d181fdc6b43fc239",
+          "readable_path": "_recovery/collisions/1538A926-0FAB-4CE5-8064-51FEC0A8315D/2026/readable/synopsis.txt",
+          "readable_sha256": "904b97c6033c75d51f79b0e04e69e5982655029b5b8bf865d181fdc6b43fc239",
+          "render_method": "verbatim native TXT bytes"
+        }
+      ]
+    },
+    {
+      "uuid": "E2206612-CC70-4A43-8A66-8BF03E479D14",
+      "version": "2026",
+      "native_title": "PITCH",
+      "path": "_recovery/collisions/E2206612-CC70-4A43-8A66-8BF03E479D14/2026/README.md",
+      "source_files": [
+        {
+          "uuid": "E2206612-CC70-4A43-8A66-8BF03E479D14",
+          "version": "2026",
+          "source_path": "/Users/yannickjolliet/Documents/2. CREATION-PROJECTS/1. LUDIVINE/01. BOOKS/2. EAU/1-LUDIVINE SCR TEST 2026.2.scriv/Files/Data/E2206612-CC70-4A43-8A66-8BF03E479D14/content.rtf",
+          "recovery_path": "_recovery/collisions/E2206612-CC70-4A43-8A66-8BF03E479D14/2026/source/content.rtf",
+          "bytes": 416,
+          "sha256": "1ffaeebc3994b29b7347d13e33cab6182cc0101580ce904453e9b59879c46e18",
+          "readable_path": "_recovery/collisions/E2206612-CC70-4A43-8A66-8BF03E479D14/2026/readable/content.txt",
+          "readable_sha256": "f2bf00910375b270b864dba6a6d733bc261666b148270bd80ce0403a433a5576",
+          "render_method": "macOS textutil stdin/stdout"
+        },
+        {
+          "uuid": "E2206612-CC70-4A43-8A66-8BF03E479D14",
+          "version": "2026",
+          "source_path": "/Users/yannickjolliet/Documents/2. CREATION-PROJECTS/1. LUDIVINE/01. BOOKS/2. EAU/1-LUDIVINE SCR TEST 2026.2.scriv/Files/Data/E2206612-CC70-4A43-8A66-8BF03E479D14/synopsis.txt",
+          "recovery_path": "_recovery/collisions/E2206612-CC70-4A43-8A66-8BF03E479D14/2026/source/synopsis.txt",
+          "bytes": 128,
+          "sha256": "9f1c1f9d982903784cfc1dc7958e4b4df4e0db68e5e180832d95238f22e10b5a",
+          "readable_path": "_recovery/collisions/E2206612-CC70-4A43-8A66-8BF03E479D14/2026/readable/synopsis.txt",
+          "readable_sha256": "9f1c1f9d982903784cfc1dc7958e4b4df4e0db68e5e180832d95238f22e10b5a",
+          "render_method": "verbatim native TXT bytes"
+        }
+      ]
+    },
+    {
+      "uuid": "8B36FCBB-B464-4014-BE87-E98EC04F6E10",
+      "version": "2026",
+      "native_title": "Pitch",
+      "path": "_recovery/collisions/8B36FCBB-B464-4014-BE87-E98EC04F6E10/2026/README.md",
+      "source_files": [
+        {
+          "uuid": "8B36FCBB-B464-4014-BE87-E98EC04F6E10",
+          "version": "2026",
+          "source_path": "/Users/yannickjolliet/Documents/2. CREATION-PROJECTS/1. LUDIVINE/01. BOOKS/2. EAU/1-LUDIVINE SCR TEST 2026.2.scriv/Files/Data/8B36FCBB-B464-4014-BE87-E98EC04F6E10/synopsis.txt",
+          "recovery_path": "_recovery/collisions/8B36FCBB-B464-4014-BE87-E98EC04F6E10/2026/source/synopsis.txt",
+          "bytes": 208,
+          "sha256": "9a047acdfb452193f771cc644ceca7c9d474b28f6084eb2ff3b85412982fcada",
+          "readable_path": "_recovery/collisions/8B36FCBB-B464-4014-BE87-E98EC04F6E10/2026/readable/synopsis.txt",
+          "readable_sha256": "9a047acdfb452193f771cc644ceca7c9d474b28f6084eb2ff3b85412982fcada",
+          "render_method": "verbatim native TXT bytes"
+        }
+      ]
+    }
+  ],
+  "inputs": [
+    {
+      "uuid": "A900AC21-07DF-4F9F-9504-57DB47BBB8CF",
+      "version": "2019",
+      "source_path": "/Users/yannickjolliet/Dropbox/My Apps data/SCRIVENER/LUDIVINE SCRIVENER.scriv/Files/Data/A900AC21-07DF-4F9F-9504-57DB47BBB8CF/content.rtf",
+      "recovery_path": "_recovery/collisions/A900AC21-07DF-4F9F-9504-57DB47BBB8CF/2019/source/content.rtf",
+      "bytes": 8997,
+      "sha256": "0cb2234d95aa88f40d0f38be4e0b810512e873ef534ae14be11be9fe54e2a1d5",
+      "readable_path": "_recovery/collisions/A900AC21-07DF-4F9F-9504-57DB47BBB8CF/2019/readable/content.txt",
+      "readable_sha256": "d893d4ff1b180e86a775e0020dd3ca5f1265e8605bfb8d5f93ba5c0228eb6cef",
+      "render_method": "macOS textutil stdin/stdout"
+    },
+    {
+      "uuid": "A900AC21-07DF-4F9F-9504-57DB47BBB8CF",
+      "version": "2019",
+      "source_path": "/Users/yannickjolliet/Dropbox/My Apps data/SCRIVENER/LUDIVINE SCRIVENER.scriv/Files/Data/A900AC21-07DF-4F9F-9504-57DB47BBB8CF/synopsis.txt",
+      "recovery_path": "_recovery/collisions/A900AC21-07DF-4F9F-9504-57DB47BBB8CF/2019/source/synopsis.txt",
+      "bytes": 3,
+      "sha256": "ab5df625bc76dbd4e163bed2dd888df828f90159bb93556525c31821b6541d46",
+      "readable_path": "_recovery/collisions/A900AC21-07DF-4F9F-9504-57DB47BBB8CF/2019/readable/synopsis.txt",
+      "readable_sha256": "ab5df625bc76dbd4e163bed2dd888df828f90159bb93556525c31821b6541d46",
+      "render_method": "verbatim native TXT bytes"
+    },
+    {
+      "uuid": "1538A926-0FAB-4CE5-8064-51FEC0A8315D",
+      "version": "2019",
+      "source_path": "/Users/yannickjolliet/Dropbox/My Apps data/SCRIVENER/LUDIVINE SCRIVENER.scriv/Files/Data/1538A926-0FAB-4CE5-8064-51FEC0A8315D/content.rtf",
+      "recovery_path": "_recovery/collisions/1538A926-0FAB-4CE5-8064-51FEC0A8315D/2019/source/content.rtf",
+      "bytes": 561,
+      "sha256": "0617b774be21bec745e471ce154421ab3d64b4774a41438bc964a83c98400647",
+      "readable_path": "_recovery/collisions/1538A926-0FAB-4CE5-8064-51FEC0A8315D/2019/readable/content.txt",
+      "readable_sha256": "904b97c6033c75d51f79b0e04e69e5982655029b5b8bf865d181fdc6b43fc239",
+      "render_method": "macOS textutil stdin/stdout"
+    },
+    {
+      "uuid": "E2206612-CC70-4A43-8A66-8BF03E479D14",
+      "version": "2019",
+      "source_path": "/Users/yannickjolliet/Dropbox/My Apps data/SCRIVENER/LUDIVINE SCRIVENER.scriv/Files/Data/E2206612-CC70-4A43-8A66-8BF03E479D14/content.rtf",
+      "recovery_path": "_recovery/collisions/E2206612-CC70-4A43-8A66-8BF03E479D14/2019/source/content.rtf",
+      "bytes": 635,
+      "sha256": "07dca1ef5ccf0f6d2b88ec1f76b00c998a957c26d33f82a8f22a48b64ccc8631",
+      "readable_path": "_recovery/collisions/E2206612-CC70-4A43-8A66-8BF03E479D14/2019/readable/content.txt",
+      "readable_sha256": "0082683813aa9894c7d0b0e5b1f3749dc162d96f88709a060c30e5b81b3dbe19",
+      "render_method": "macOS textutil stdin/stdout"
+    },
+    {
+      "uuid": "8B36FCBB-B464-4014-BE87-E98EC04F6E10",
+      "version": "2019",
+      "source_path": "/Users/yannickjolliet/Dropbox/My Apps data/SCRIVENER/LUDIVINE SCRIVENER.scriv/Files/Data/8B36FCBB-B464-4014-BE87-E98EC04F6E10/content.rtf",
+      "recovery_path": "_recovery/collisions/8B36FCBB-B464-4014-BE87-E98EC04F6E10/2019/source/content.rtf",
+      "bytes": 579,
+      "sha256": "f9495fdef2238c84143d6a03994e7d3e6d4e865d7c239d4a675022e3611b0d03",
+      "readable_path": "_recovery/collisions/8B36FCBB-B464-4014-BE87-E98EC04F6E10/2019/readable/content.txt",
+      "readable_sha256": "9a047acdfb452193f771cc644ceca7c9d474b28f6084eb2ff3b85412982fcada",
+      "render_method": "macOS textutil stdin/stdout"
+    },
+    {
+      "uuid": "A900AC21-07DF-4F9F-9504-57DB47BBB8CF",
+      "version": "2026",
+      "source_path": "/Users/yannickjolliet/Documents/2. CREATION-PROJECTS/1. LUDIVINE/01. BOOKS/2. EAU/1-LUDIVINE SCR TEST 2026.2.scriv/Files/Data/A900AC21-07DF-4F9F-9504-57DB47BBB8CF/content.rtf",
+      "recovery_path": "_recovery/collisions/A900AC21-07DF-4F9F-9504-57DB47BBB8CF/2026/source/content.rtf",
+      "bytes": 8997,
+      "sha256": "0cb2234d95aa88f40d0f38be4e0b810512e873ef534ae14be11be9fe54e2a1d5",
+      "readable_path": "_recovery/collisions/A900AC21-07DF-4F9F-9504-57DB47BBB8CF/2026/readable/content.txt",
+      "readable_sha256": "d893d4ff1b180e86a775e0020dd3ca5f1265e8605bfb8d5f93ba5c0228eb6cef",
+      "render_method": "macOS textutil stdin/stdout"
+    },
+    {
+      "uuid": "A900AC21-07DF-4F9F-9504-57DB47BBB8CF",
+      "version": "2026",
+      "source_path": "/Users/yannickjolliet/Documents/2. CREATION-PROJECTS/1. LUDIVINE/01. BOOKS/2. EAU/1-LUDIVINE SCR TEST 2026.2.scriv/Files/Data/A900AC21-07DF-4F9F-9504-57DB47BBB8CF/synopsis.txt",
+      "recovery_path": "_recovery/collisions/A900AC21-07DF-4F9F-9504-57DB47BBB8CF/2026/source/synopsis.txt",
+      "bytes": 3,
+      "sha256": "ab5df625bc76dbd4e163bed2dd888df828f90159bb93556525c31821b6541d46",
+      "readable_path": "_recovery/collisions/A900AC21-07DF-4F9F-9504-57DB47BBB8CF/2026/readable/synopsis.txt",
+      "readable_sha256": "ab5df625bc76dbd4e163bed2dd888df828f90159bb93556525c31821b6541d46",
+      "render_method": "verbatim native TXT bytes"
+    },
+    {
+      "uuid": "1538A926-0FAB-4CE5-8064-51FEC0A8315D",
+      "version": "2026",
+      "source_path": "/Users/yannickjolliet/Documents/2. CREATION-PROJECTS/1. LUDIVINE/01. BOOKS/2. EAU/1-LUDIVINE SCR TEST 2026.2.scriv/Files/Data/1538A926-0FAB-4CE5-8064-51FEC0A8315D/synopsis.txt",
+      "recovery_path": "_recovery/collisions/1538A926-0FAB-4CE5-8064-51FEC0A8315D/2026/source/synopsis.txt",
+      "bytes": 170,
+      "sha256": "904b97c6033c75d51f79b0e04e69e5982655029b5b8bf865d181fdc6b43fc239",
+      "readable_path": "_recovery/collisions/1538A926-0FAB-4CE5-8064-51FEC0A8315D/2026/readable/synopsis.txt",
+      "readable_sha256": "904b97c6033c75d51f79b0e04e69e5982655029b5b8bf865d181fdc6b43fc239",
+      "render_method": "verbatim native TXT bytes"
+    },
+    {
+      "uuid": "E2206612-CC70-4A43-8A66-8BF03E479D14",
+      "version": "2026",
+      "source_path": "/Users/yannickjolliet/Documents/2. CREATION-PROJECTS/1. LUDIVINE/01. BOOKS/2. EAU/1-LUDIVINE SCR TEST 2026.2.scriv/Files/Data/E2206612-CC70-4A43-8A66-8BF03E479D14/content.rtf",
+      "recovery_path": "_recovery/collisions/E2206612-CC70-4A43-8A66-8BF03E479D14/2026/source/content.rtf",
+      "bytes": 416,
+      "sha256": "1ffaeebc3994b29b7347d13e33cab6182cc0101580ce904453e9b59879c46e18",
+      "readable_path": "_recovery/collisions/E2206612-CC70-4A43-8A66-8BF03E479D14/2026/readable/content.txt",
+      "readable_sha256": "f2bf00910375b270b864dba6a6d733bc261666b148270bd80ce0403a433a5576",
+      "render_method": "macOS textutil stdin/stdout"
+    },
+    {
+      "uuid": "E2206612-CC70-4A43-8A66-8BF03E479D14",
+      "version": "2026",
+      "source_path": "/Users/yannickjolliet/Documents/2. CREATION-PROJECTS/1. LUDIVINE/01. BOOKS/2. EAU/1-LUDIVINE SCR TEST 2026.2.scriv/Files/Data/E2206612-CC70-4A43-8A66-8BF03E479D14/synopsis.txt",
+      "recovery_path": "_recovery/collisions/E2206612-CC70-4A43-8A66-8BF03E479D14/2026/source/synopsis.txt",
+      "bytes": 128,
+      "sha256": "9f1c1f9d982903784cfc1dc7958e4b4df4e0db68e5e180832d95238f22e10b5a",
+      "readable_path": "_recovery/collisions/E2206612-CC70-4A43-8A66-8BF03E479D14/2026/readable/synopsis.txt",
+      "readable_sha256": "9f1c1f9d982903784cfc1dc7958e4b4df4e0db68e5e180832d95238f22e10b5a",
+      "render_method": "verbatim native TXT bytes"
+    },
+    {
+      "uuid": "8B36FCBB-B464-4014-BE87-E98EC04F6E10",
+      "version": "2026",
+      "source_path": "/Users/yannickjolliet/Documents/2. CREATION-PROJECTS/1. LUDIVINE/01. BOOKS/2. EAU/1-LUDIVINE SCR TEST 2026.2.scriv/Files/Data/8B36FCBB-B464-4014-BE87-E98EC04F6E10/synopsis.txt",
+      "recovery_path": "_recovery/collisions/8B36FCBB-B464-4014-BE87-E98EC04F6E10/2026/source/synopsis.txt",
+      "bytes": 208,
+      "sha256": "9a047acdfb452193f771cc644ceca7c9d474b28f6084eb2ff3b85412982fcada",
+      "readable_path": "_recovery/collisions/8B36FCBB-B464-4014-BE87-E98EC04F6E10/2026/readable/synopsis.txt",
+      "readable_sha256": "9a047acdfb452193f771cc644ceca7c9d474b28f6084eb2ff3b85412982fcada",
+      "render_method": "verbatim native TXT bytes"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "_recovery/collisions/A900AC21-07DF-4F9F-9504-57DB47BBB8CF/2019/source/content.rtf",
+      "kind": "raw_source_copy",
+      "bytes": 8997,
+      "sha256": "0cb2234d95aa88f40d0f38be4e0b810512e873ef534ae14be11be9fe54e2a1d5"
+    },
+    {
+      "path": "_recovery/collisions/A900AC21-07DF-4F9F-9504-57DB47BBB8CF/2019/readable/content.txt",
+      "kind": "readable_text_projection",
+      "bytes": 7282,
+      "sha256": "d893d4ff1b180e86a775e0020dd3ca5f1265e8605bfb8d5f93ba5c0228eb6cef"
+    },
+    {
+      "path": "_recovery/collisions/A900AC21-07DF-4F9F-9504-57DB47BBB8CF/2019/source/synopsis.txt",
+      "kind": "raw_source_copy",
+      "bytes": 3,
+      "sha256": "ab5df625bc76dbd4e163bed2dd888df828f90159bb93556525c31821b6541d46"
+    },
+    {
+      "path": "_recovery/collisions/A900AC21-07DF-4F9F-9504-57DB47BBB8CF/2019/readable/synopsis.txt",
+      "kind": "readable_text_projection",
+      "bytes": 3,
+      "sha256": "ab5df625bc76dbd4e163bed2dd888df828f90159bb93556525c31821b6541d46"
+    },
+    {
+      "path": "_recovery/collisions/A900AC21-07DF-4F9F-9504-57DB47BBB8CF/2019/README.md",
+      "kind": "version_reading_view",
+      "bytes": 7918,
+      "sha256": "90e5f980d1c474e02798a4bfd72125ff4309840837ce94c726bcee11cd52653a"
+    },
+    {
+      "path": "_recovery/collisions/1538A926-0FAB-4CE5-8064-51FEC0A8315D/2019/source/content.rtf",
+      "kind": "raw_source_copy",
+      "bytes": 561,
+      "sha256": "0617b774be21bec745e471ce154421ab3d64b4774a41438bc964a83c98400647"
+    },
+    {
+      "path": "_recovery/collisions/1538A926-0FAB-4CE5-8064-51FEC0A8315D/2019/readable/content.txt",
+      "kind": "readable_text_projection",
+      "bytes": 170,
+      "sha256": "904b97c6033c75d51f79b0e04e69e5982655029b5b8bf865d181fdc6b43fc239"
+    },
+    {
+      "path": "_recovery/collisions/1538A926-0FAB-4CE5-8064-51FEC0A8315D/2019/README.md",
+      "kind": "version_reading_view",
+      "bytes": 619,
+      "sha256": "81eddf9c67c557a0f08ce0255c6fab299d816ae4e0d7a5f5d7c67cdffd66ada5"
+    },
+    {
+      "path": "_recovery/collisions/E2206612-CC70-4A43-8A66-8BF03E479D14/2019/source/content.rtf",
+      "kind": "raw_source_copy",
+      "bytes": 635,
+      "sha256": "07dca1ef5ccf0f6d2b88ec1f76b00c998a957c26d33f82a8f22a48b64ccc8631"
+    },
+    {
+      "path": "_recovery/collisions/E2206612-CC70-4A43-8A66-8BF03E479D14/2019/readable/content.txt",
+      "kind": "readable_text_projection",
+      "bytes": 254,
+      "sha256": "0082683813aa9894c7d0b0e5b1f3749dc162d96f88709a060c30e5b81b3dbe19"
+    },
+    {
+      "path": "_recovery/collisions/E2206612-CC70-4A43-8A66-8BF03E479D14/2019/README.md",
+      "kind": "version_reading_view",
+      "bytes": 697,
+      "sha256": "fe6bae59aca8af5888c33fb480962061d11012c164dea36865ae935001162462"
+    },
+    {
+      "path": "_recovery/collisions/8B36FCBB-B464-4014-BE87-E98EC04F6E10/2019/source/content.rtf",
+      "kind": "raw_source_copy",
+      "bytes": 579,
+      "sha256": "f9495fdef2238c84143d6a03994e7d3e6d4e865d7c239d4a675022e3611b0d03"
+    },
+    {
+      "path": "_recovery/collisions/8B36FCBB-B464-4014-BE87-E98EC04F6E10/2019/readable/content.txt",
+      "kind": "readable_text_projection",
+      "bytes": 208,
+      "sha256": "9a047acdfb452193f771cc644ceca7c9d474b28f6084eb2ff3b85412982fcada"
+    },
+    {
+      "path": "_recovery/collisions/8B36FCBB-B464-4014-BE87-E98EC04F6E10/2019/README.md",
+      "kind": "version_reading_view",
+      "bytes": 651,
+      "sha256": "1b938180ffadaa9e2acd35bd137ab625ff137cc43d9bfe93588cc16c57daa6bf"
+    },
+    {
+      "path": "_recovery/collisions/A900AC21-07DF-4F9F-9504-57DB47BBB8CF/2026/source/content.rtf",
+      "kind": "raw_source_copy",
+      "bytes": 8997,
+      "sha256": "0cb2234d95aa88f40d0f38be4e0b810512e873ef534ae14be11be9fe54e2a1d5"
+    },
+    {
+      "path": "_recovery/collisions/A900AC21-07DF-4F9F-9504-57DB47BBB8CF/2026/readable/content.txt",
+      "kind": "readable_text_projection",
+      "bytes": 7282,
+      "sha256": "d893d4ff1b180e86a775e0020dd3ca5f1265e8605bfb8d5f93ba5c0228eb6cef"
+    },
+    {
+      "path": "_recovery/collisions/A900AC21-07DF-4F9F-9504-57DB47BBB8CF/2026/source/synopsis.txt",
+      "kind": "raw_source_copy",
+      "bytes": 3,
+      "sha256": "ab5df625bc76dbd4e163bed2dd888df828f90159bb93556525c31821b6541d46"
+    },
+    {
+      "path": "_recovery/collisions/A900AC21-07DF-4F9F-9504-57DB47BBB8CF/2026/readable/synopsis.txt",
+      "kind": "readable_text_projection",
+      "bytes": 3,
+      "sha256": "ab5df625bc76dbd4e163bed2dd888df828f90159bb93556525c31821b6541d46"
+    },
+    {
+      "path": "_recovery/collisions/A900AC21-07DF-4F9F-9504-57DB47BBB8CF/2026/README.md",
+      "kind": "version_reading_view",
+      "bytes": 7918,
+      "sha256": "388315606a30c0975a55752a0742975c0701ded3acc176439c88f4d31cf091f7"
+    },
+    {
+      "path": "_recovery/collisions/1538A926-0FAB-4CE5-8064-51FEC0A8315D/2026/source/synopsis.txt",
+      "kind": "raw_source_copy",
+      "bytes": 170,
+      "sha256": "904b97c6033c75d51f79b0e04e69e5982655029b5b8bf865d181fdc6b43fc239"
+    },
+    {
+      "path": "_recovery/collisions/1538A926-0FAB-4CE5-8064-51FEC0A8315D/2026/readable/synopsis.txt",
+      "kind": "readable_text_projection",
+      "bytes": 170,
+      "sha256": "904b97c6033c75d51f79b0e04e69e5982655029b5b8bf865d181fdc6b43fc239"
+    },
+    {
+      "path": "_recovery/collisions/1538A926-0FAB-4CE5-8064-51FEC0A8315D/2026/README.md",
+      "kind": "version_reading_view",
+      "bytes": 622,
+      "sha256": "1d6b5cf67781baa2e5b2bc9e6011a9d622f27339f79ff83b3deb0774d5832635"
+    },
+    {
+      "path": "_recovery/collisions/E2206612-CC70-4A43-8A66-8BF03E479D14/2026/source/content.rtf",
+      "kind": "raw_source_copy",
+      "bytes": 416,
+      "sha256": "1ffaeebc3994b29b7347d13e33cab6182cc0101580ce904453e9b59879c46e18"
+    },
+    {
+      "path": "_recovery/collisions/E2206612-CC70-4A43-8A66-8BF03E479D14/2026/readable/content.txt",
+      "kind": "readable_text_projection",
+      "bytes": 124,
+      "sha256": "f2bf00910375b270b864dba6a6d733bc261666b148270bd80ce0403a433a5576"
+    },
+    {
+      "path": "_recovery/collisions/E2206612-CC70-4A43-8A66-8BF03E479D14/2026/source/synopsis.txt",
+      "kind": "raw_source_copy",
+      "bytes": 128,
+      "sha256": "9f1c1f9d982903784cfc1dc7958e4b4df4e0db68e5e180832d95238f22e10b5a"
+    },
+    {
+      "path": "_recovery/collisions/E2206612-CC70-4A43-8A66-8BF03E479D14/2026/readable/synopsis.txt",
+      "kind": "readable_text_projection",
+      "bytes": 128,
+      "sha256": "9f1c1f9d982903784cfc1dc7958e4b4df4e0db68e5e180832d95238f22e10b5a"
+    },
+    {
+      "path": "_recovery/collisions/E2206612-CC70-4A43-8A66-8BF03E479D14/2026/README.md",
+      "kind": "version_reading_view",
+      "bytes": 880,
+      "sha256": "6de9319eadf02665ab8f24e096ee3d7514b2f0433ec5d6bbcf6061bdd1a8ceca"
+    },
+    {
+      "path": "_recovery/collisions/8B36FCBB-B464-4014-BE87-E98EC04F6E10/2026/source/synopsis.txt",
+      "kind": "raw_source_copy",
+      "bytes": 208,
+      "sha256": "9a047acdfb452193f771cc644ceca7c9d474b28f6084eb2ff3b85412982fcada"
+    },
+    {
+      "path": "_recovery/collisions/8B36FCBB-B464-4014-BE87-E98EC04F6E10/2026/readable/synopsis.txt",
+      "kind": "readable_text_projection",
+      "bytes": 208,
+      "sha256": "9a047acdfb452193f771cc644ceca7c9d474b28f6084eb2ff3b85412982fcada"
+    },
+    {
+      "path": "_recovery/collisions/8B36FCBB-B464-4014-BE87-E98EC04F6E10/2026/README.md",
+      "kind": "version_reading_view",
+      "bytes": 654,
+      "sha256": "5744f40a3b29da403f3b74c796ed7074186eab5c1ba93f9d930b5db3eab3d58c"
+    },
+    {
+      "path": "_recovery/collisions/A900AC21-07DF-4F9F-9504-57DB47BBB8CF/README.md",
+      "kind": "uuid_navigation",
+      "bytes": 119,
+      "sha256": "cbc207b806076dfdaee8ffe002041ed5dee2b5ec9015368c38c66164db4abe20"
+    },
+    {
+      "path": "_recovery/collisions/1538A926-0FAB-4CE5-8064-51FEC0A8315D/README.md",
+      "kind": "uuid_navigation",
+      "bytes": 119,
+      "sha256": "143d924d62f22a63676c936a4c675b6ad5dce689b6a5b372327beb8ada18abfa"
+    },
+    {
+      "path": "_recovery/collisions/E2206612-CC70-4A43-8A66-8BF03E479D14/README.md",
+      "kind": "uuid_navigation",
+      "bytes": 119,
+      "sha256": "520e1bf2f7c784ab1de208559e0a3bd876b8359f2466db92995a84b4c05e982b"
+    },
+    {
+      "path": "_recovery/collisions/8B36FCBB-B464-4014-BE87-E98EC04F6E10/README.md",
+      "kind": "uuid_navigation",
+      "bytes": 119,
+      "sha256": "cc2dece942cc36f1e33173a239ec2360c28ec33efa715900ce8126356445c227"
+    },
+    {
+      "path": "_recovery/collisions/INDEX.md",
+      "kind": "recovery_entrypoint",
+      "bytes": 744,
+      "sha256": "9710a817d0f63e3fa5b51325960b68be27f9f0f382047d2b135d4e156e359c93"
+    }
+  ],
+  "renderer": {
+    "name": "macOS textutil",
+    "io": "stdin/stdout only",
+    "rich_formatting_certified": false
+  },
+  "historical_extraction_proven": false,
+  "creative_capital_completeness_certified": false
+}
