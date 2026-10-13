@@ -11,7 +11,7 @@
 |---|---|---|
 | Fact sheet transverse | [`yj000018/YOS@cda5f552f166e2494253b3b22d8114a849b8e7d3` — PROJECT-FACT-SHEET-v0.1.md](https://github.com/yj000018/YOS/blob/cda5f552f166e2494253b3b22d8114a849b8e7d3/ontology/projects/YW-000404-LUDIVINE/PROJECT-FACT-SHEET-v0.1.md) | Définit E-LUD-01…05 et exige la localisation exacte des objets/hashes. |
 | Corpus courant | `yj000018/LUDIVINE@a0d0726bb4dc9c8246606c6967626b366f9b4d3e` | Révision scellée observée pour les candidats ci-dessous. |
-| Baseline PMO | [ADR-0002](../decisions/ADR-0002-PMO-NAVIGATION-PILOT.md) ; [PMO Cockpit](PMO-COCKPIT.md) | Définit la frontière L1 `BLOQUÉ_LOCALISATION`. |
+| Baseline PMO | [ADR-0002](../decisions/ADR-0002-PMO-NAVIGATION-PILOT.md) ; [PMO Cockpit](PMO-COCKPIT.md) | Définit la frontière L1 `BLOQUÉ_LOCALISATION_PRIMAIRE`. |
 
 ## 2. Candidats localisés — représentation active L1
 
@@ -35,8 +35,8 @@
 
 - **Nouveau :** trois locators immuables de représentation active L1, avec empreintes SHA-256 de contenu.
 - **Non acquis :** toute prose, tout export privé, tout verbatim et toute déduction créative.
-- **État de `SRC-PMO-06` :** `PARTIAL_LOCALIZATION` uniquement ; le mapping E-LUD-01…05 reste entièrement ouvert.
-- **Statut L1 :** `BLOQUÉ_LOCALISATION` maintenu. La réception de candidats contemporains n’autorise pas l’inspection narrative ni les gates D1/D2/D3.
+- **État de `SRC-PMO-11` :** `PARTIAL_LOCALIZATION` uniquement ; le mapping E-LUD-01…05 de `SRC-PMO-06` reste entièrement ouvert.
+- **Statut L1 :** `BLOQUÉ_LOCALISATION_PRIMAIRE` maintenu. La réception de candidats contemporains n’autorise pas l’inspection narrative ni les gates D1/D2/D3.
 
 ## 5. Prochain gate admissible
 
