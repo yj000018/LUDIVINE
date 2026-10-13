@@ -1,0 +1,315 @@
+{
+  "source_repository": "yj000018/new-to-be-merged",
+  "source_commit": "f83a170c4f69617ac31de14050c8e2c3fb93b35e",
+  "source_map_fingerprint": {
+    "bytes": 39682,
+    "sha256": "5b014290304d2f5ae02bdb6cd43130f8682ae98601d835740b7d7754545a6374"
+  },
+  "crosscheck_receipt_fingerprint": {
+    "bytes": 134523,
+    "sha256": "3e50a48f3f2240af79ba124dae2c92e181464482e7da1e4085377b6b1fb6e87c"
+  },
+  "scope": "50 already acquired plaintext files, compared directly to their selected byte-identical copies; no acquisition or recrawl.",
+  "files": [
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/16 Best Free Flipbook WordPress Plugins [1 BIG Winner]/16 Best Free Flipbook WordPress Plugins [1 BIG Winner].txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/16 Best Free Flipbook WordPress Plugins [1 BIG Winner]/16 Best Free Flipbook WordPress Plugins [1 BIG Winner].txt",
+      "bytes": 59,
+      "sha256": "ef64c6e06451a8d4a29928af0a62bd1abe858e7893d640e492f7fc29470d168a"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/3.Vaizle: I finally will NOT take this one, keeping money for futureтАж/3.Vaizle: I finally will NOT take this one, keeping money for futureтАж.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/3.Vaizle: I finally will NOT take this one, keeping money for futureтАж/3.Vaizle: I finally will NOT take this one, keeping money for futureтАж.txt",
+      "bytes": 274,
+      "sha256": "78d8bcd591096fd9bc333ca638191b2a242a413fb430bc076c69011ed6f9cf28"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Book design, side!/Book design, side!.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Book design, side!/Book design, side!.txt",
+      "bytes": 61,
+      "sha256": "9d015c3fff84d54026560293c66771fa83e072e5f7dc1baf66a588de4fb94dcb"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Book look??/Book look??.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Book look??/Book look??.txt",
+      "bytes": 17,
+      "sha256": "de9d3e3f54408a14a6ec7bd73262083e55f7890b271942c3984d3b2ac4a7ad81"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Bus cards Ludi/Bus cards Ludi.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Bus cards Ludi/Bus cards Ludi.txt",
+      "bytes": 56,
+      "sha256": "5fea679fd3c5b06c81f4e5213d68c88d31c88b33f6f3326d9eb6940beac50247"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Buy/Buy.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Buy/Buy.txt",
+      "bytes": 601,
+      "sha256": "cb63a29614dc8c02e62c624b0b47e087e1d74c8842bc769890f30377efa3be2b"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Chaine HiFi/Chaine HiFi.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Chaine HiFi/Chaine HiFi.txt",
+      "bytes": 93,
+      "sha256": "2990a06d6d31cb526ce22c09899b54ff2525e727866b733d696a4cd62b24d687"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Fire/Fire.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Fire/Fire.txt",
+      "bytes": 512,
+      "sha256": "1b1de587e23860d36dfe000bf82a2b62e8069eb27234eecf0f8b3b795b97f4d9"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Free PRO propoint mouse for an NGO supporting Indian & Nepalese orphansтАж/Free PRO propoint mouse for an NGO supporting Indian & Nepalese orphansтАж.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Free PRO propoint mouse for an NGO supporting Indian & Nepalese orphansтАж/Free PRO propoint mouse for an NGO supporting Indian & Nepalese orphansтАж.txt",
+      "bytes": 1634,
+      "sha256": "5a990bb3ff1272eef034bb3e19ad98ef033b8b3c3e8aec1d73403d78e30edcc2"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Hi there!/Hi there!.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Hi there!/Hi there!.txt",
+      "bytes": 1952,
+      "sha256": "678881aa725f5365329c9d721a19fdc32685868ca20b527e4756c34e70692b91"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/I shine as/I shine as.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/I shine as/I shine as.txt",
+      "bytes": 106,
+      "sha256": "1059ee538a870321f237bd0de760c951e92032313bfba09bd9e101647b2945e8"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/LUDI STORY 1 ELEPHANT IN THE ROOM/LUDI STORY 1 ELEPHANT IN THE ROOM.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/LUDI STORY 1 ELEPHANT IN THE ROOM/LUDI STORY 1 ELEPHANT IN THE ROOM.txt",
+      "bytes": 361,
+      "sha256": "87e44a6c48756e5a25712d9470fcd97cc190e98b35a62e8d15a874832d19c75a"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/LUDI Story Space is WHITE - Full of light!!/LUDI Story Space is WHITE - Full of light!!.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/LUDI Story Space is WHITE - Full of light!!/LUDI Story Space is WHITE - Full of light!!.txt",
+      "bytes": 43,
+      "sha256": "79f0f3859f92680f8013fb338f6fe3d6e5e9df1d4dcad93a98919d6269247981"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Le sculpeur de la rivi├иre/Le sculpeur de la rivi├иre.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Le sculpeur de la rivi├иre/Le sculpeur de la rivi├иre.txt",
+      "bytes": 81,
+      "sha256": "c1f9a18f6ce8418096f7e92d40f9cf4f160baaf4fa93b16599472cfbb4d42320"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Ludi/Ludi.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Ludi/Ludi.txt",
+      "bytes": 84,
+      "sha256": "c19f3b65c17d828c24b7610ae0be013d36ed8fda9a72fbe95ffb52d006196651"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Ludi fractal Consciousness/Ludi fractal Consciousness.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Ludi fractal Consciousness/Ludi fractal Consciousness.txt",
+      "bytes": 28,
+      "sha256": "13512980e23db4e0e8cf279075f1a99ff305d2acf6e8746f3084f32cfe7035ce"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Ludi o seed/Ludi o seed.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Ludi o seed/Ludi o seed.txt",
+      "bytes": 122,
+      "sha256": "d557ff955a2fa53d89edc6bfd199fd1360f90e097317d809cd8efd828c4a0479"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Ludi resources/Ludi resources.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Ludi resources/Ludi resources.txt",
+      "bytes": 575,
+      "sha256": "abb118f59a6522d2523aaa671d2b06acb103f718598ee547d941c9260b9564e4"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Ludi stars as holes in night sky/Ludi stars as holes in night sky.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Ludi stars as holes in night sky/Ludi stars as holes in night sky.txt",
+      "bytes": 32,
+      "sha256": "487b67284b4bf81f2cecd64beba65f60ad1f529352ff60633fc8090cb0cc3784"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Ludi ├йl├йments arch├йtypes/Ludi ├йl├йments arch├йtypes.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Ludi ├йl├йments arch├йtypes/Ludi ├йl├йments arch├йtypes.txt",
+      "bytes": 1447,
+      "sha256": "107d9aa935befe1c0ba97614cf3fb3aec7547ce6dc0abfc31bc0d01208bca543"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Ludivine Divi modules/Ludivine Divi modules-1.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Ludivine Divi modules/Ludivine Divi modules-1.txt",
+      "bytes": 542,
+      "sha256": "7fc0bc3338ea35f364f02d0aa1488728a035c6378983e0e3ce504890b561ad23"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Ludivine Divi modules/Ludivine Divi modules.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Ludivine Divi modules/Ludivine Divi modules.txt",
+      "bytes": 1385,
+      "sha256": "5453475130e3031055bdaa89d3dbfd2904084c25c02f907869948fc6495edacc"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Lundi rivi├иre mer peur/Lundi rivi├иre mer peur.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Lundi rivi├иre mer peur/Lundi rivi├иre mer peur.txt",
+      "bytes": 813,
+      "sha256": "c93296de2e19ae468947f7c47fa95dca039fef5495ba76d5d3f5ecb337d7e854"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Middle 2 trees/Middle 2 trees.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Middle 2 trees/Middle 2 trees.txt",
+      "bytes": 153,
+      "sha256": "48d52b64993628cc9171d568832cf5b510b21e3cdeca1c1b4f950ef1a3bbbf6f"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/More cells in body than stars in galaxy (37 trilion)/More cells in body than stars in galaxy (37 trilion).txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/More cells in body than stars in galaxy (37 trilion)/More cells in body than stars in galaxy (37 trilion).txt",
+      "bytes": 52,
+      "sha256": "13570faffa45a93dea325483d89c2441051e8d12b18776b92a863796f1c26dca"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Namaste!! :-)/Namaste!! :-)-1.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Namaste!! :-)/Namaste!! :-)-1.txt",
+      "bytes": 1673,
+      "sha256": "c2908118c4bbdb8f31bbe867716e88f18c7dcd49c182af6f4e6f0c8744428c84"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Namaste!! :-)/Namaste!! :-).txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Namaste!! :-)/Namaste!! :-).txt",
+      "bytes": 1725,
+      "sha256": "137a8c934306c07729893d098c92032d539c35e05ecefd21434d34d3c5c203a9"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/New Note/New Note-1.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/New Note/New Note-1.txt",
+      "bytes": 4,
+      "sha256": "ae88816dfe9c643151d8e5048692091dbe5a998adf770b8bfb68ef3c85aacd60"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/New Note/New Note-2.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/New Note/New Note-2.txt",
+      "bytes": 4,
+      "sha256": "ae88816dfe9c643151d8e5048692091dbe5a998adf770b8bfb68ef3c85aacd60"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/New Note/New Note-3.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/New Note/New Note-3.txt",
+      "bytes": 4,
+      "sha256": "ae88816dfe9c643151d8e5048692091dbe5a998adf770b8bfb68ef3c85aacd60"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/New Note/New Note-4.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/New Note/New Note-4.txt",
+      "bytes": 4,
+      "sha256": "ae88816dfe9c643151d8e5048692091dbe5a998adf770b8bfb68ef3c85aacd60"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/New Note/New Note-5.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/New Note/New Note-5.txt",
+      "bytes": 8,
+      "sha256": "d71502c78caf9ae549655b3c6a518d086a661c4657212911cb11a6e9fab95103"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/New Note/New Note-6.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/New Note/New Note-6.txt",
+      "bytes": 4,
+      "sha256": "ae88816dfe9c643151d8e5048692091dbe5a998adf770b8bfb68ef3c85aacd60"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/New Note/New Note-7.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/New Note/New Note-7.txt",
+      "bytes": 4,
+      "sha256": "ae88816dfe9c643151d8e5048692091dbe5a998adf770b8bfb68ef3c85aacd60"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/New Note/New Note-8.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/New Note/New Note-8.txt",
+      "bytes": 4,
+      "sha256": "ae88816dfe9c643151d8e5048692091dbe5a998adf770b8bfb68ef3c85aacd60"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/New Note/New Note.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/New Note/New Note.txt",
+      "bytes": 4,
+      "sha256": "ae88816dfe9c643151d8e5048692091dbe5a998adf770b8bfb68ef3c85aacd60"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Nice ludi style?/Nice ludi style?.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Nice ludi style?/Nice ludi style?.txt",
+      "bytes": 30,
+      "sha256": "ca739689c223c7e8c4708ceb4c6c22ca588a5859627b95b324cf325b41f31a03"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/PIRATE BEST OF/PIRATE BEST OF.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/PIRATE BEST OF/PIRATE BEST OF.txt",
+      "bytes": 28,
+      "sha256": "8a26cfc4ab26e385d91361fe92bc7c8d3fc6e103be75db09658c0d16ebdb6faf"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Papilo virus/Papilo virus.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Papilo virus/Papilo virus.txt",
+      "bytes": 166,
+      "sha256": "23a147aae28ae3078748c5aa8f23c5d6a3e2cb98cfb615c50199fd1a87d4438c"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Path of awakening (Neti, knowledge) + path of embodiment| realisationтАж/Path of awakening (Neti, knowledge) + path of embodiment| realisationтАж.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Path of awakening (Neti, knowledge) + path of embodiment| realisationтАж/Path of awakening (Neti, knowledge) + path of embodiment| realisationтАж.txt",
+      "bytes": 92,
+      "sha256": "3fc370461debcc9ea62e8ac86ea3841f512d4410ae71eef34e1f246b399407d3"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Silence between notes/Silence between notes.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Silence between notes/Silence between notes.txt",
+      "bytes": 583,
+      "sha256": "a22cdf815c4881f33bc57b0d06b30fb2564de830b5135299beb4d15a1a79fcd3"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Stamp/Stamp.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Stamp/Stamp.txt",
+      "bytes": 20,
+      "sha256": "9587cebc06a09ddd08bc90ed3afff7f355ae6ad483f04a730a1fa9e132035f36"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Trajet/Trajet.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Trajet/Trajet.txt",
+      "bytes": 151,
+      "sha256": "9192f33b66d92b7b410001f62875ffccb4f024c06a5e58a3864a2eb47b5e8f71"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Water and air making love/Water and air making love.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Water and air making love/Water and air making love.txt",
+      "bytes": 99,
+      "sha256": "46499401c652fdb3268df492b193f8b4118b8dbb9e0e48be0011276a5e93c2aa"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Wave is not independant/Wave is not independant.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Wave is not independant/Wave is not independant.txt",
+      "bytes": 177,
+      "sha256": "a2a1061f9beb62277125ce6434d7dc5c1024ca886c794e5abf6f69e1f141d918"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/WoolOvers/WoolOvers.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/WoolOvers/WoolOvers.txt",
+      "bytes": 22,
+      "sha256": "bbda4715487c4e60b9d3165ec4a362ae9a394a06435cd9a8fd019011474f2072"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Www menu/Www menu.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/Www menu/Www menu.txt",
+      "bytes": 13,
+      "sha256": "926633c87b1a6ab0f432f6e78dc83e3ec5a80ddf9d239158c0ca7f9bf9a0853d"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/good zoom, ask sponsor/good zoom, ask sponsor.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/good zoom, ask sponsor/good zoom, ask sponsor.txt",
+      "bytes": 27,
+      "sha256": "239a794557aa92d13c9c94b27a68e6affd3ed7a8aa9f8ee9e296645233864aa7"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/had been roughly 10power 16 seconds since the big bang./had been roughly 10power 16 seconds since the big bang..txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/had been roughly 10power 16 seconds since the big bang./had been roughly 10power 16 seconds since the big bang..txt",
+      "bytes": 620,
+      "sha256": "bb0005b93fe339fd3134ca52957d27f202d4e2da39a54799cd373b8f2b67795b"
+    },
+    {
+      "source_path": "02_READY_FOR_CANON/private-youniverse/apple-privacy-2026-08-27/selected-source/notes/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/yannick@namaste-welfare.org/yannick@namaste-welfare.org.txt",
+      "snapshot_path": "incoming/apple-privacy-2026-08-27/provisional-source/ludivine/Notes iCloud/Notes/5. PROJECT - IDEAS/LUDIVINE/yannick@namaste-welfare.org/yannick@namaste-welfare.org.txt",
+      "bytes": 98,
+      "sha256": "ccf2a52e86d79eaae8e20b8341ab846037c45dda0a5c4e12c5b6bfa35ea0ecef"
+    }
+  ]
+}

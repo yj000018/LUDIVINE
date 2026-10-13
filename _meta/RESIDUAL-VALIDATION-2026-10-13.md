@@ -89,6 +89,15 @@ ambigu (« Divers »). [Périmètre et liste exacte](OUTSIDE-INDEX-TARGETED-OLDE
 Aucun recrawl de dossiers, de clouds ou de sources historiques externes n'a
 été effectué. Une absence de titre correspondant ne prouve pas une perte.
 
+Un [contrôle complémentaire](OUTSIDE-INDEX-APPLE-CROSSCHECK-2026-10-13.json)
+réutilise les 50 textes Apple déjà acquis au commit privé
+`f83a170c4f69617ac31de14050c8e2c3fb93b35e`. Leurs octets restent identiques aux
+copies sélectionnées ; [les empreintes des entrées](APPLE-CROSSCHECK-INPUTS-2026-10-13.json)
+fixent ce périmètre. Aucun corps complet de travail ne retrouve sa séquence
+exacte de mots dans ces textes ; 77 corps trop courts restent non évaluables
+avec le seuil retenu. Ce résultat n'exclut ni une parenté partielle ni une
+autre source Apple : aucun nouveau fichier ou accès cloud n'a été demandé.
+
 ## Note audio
 
 Les deux décodeurs locaux FFmpeg et AVFoundation produisent uniquement des
