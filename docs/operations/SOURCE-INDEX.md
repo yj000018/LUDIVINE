@@ -12,7 +12,7 @@
 | `SRC-PMO-03` | Corpus Scrivener→Obsidian | Représentation active | [README](../../README.md), [architecture](../architecture/OVERVIEW.md) | Localiser des notes pour lecture ciblée | Manifester les fichiers/versions ; ne pas inférer de statut créatif. |
 | `SRC-PMO-04` | Brief L1 — *Fin de Le Flocon* | Décision opérationnelle bornée | [YOS / brief L1](https://github.com/yj000018/YOS/blob/main/08_LOGS/portfolio-control-program-20260901/wave-1/outputs/02-ludivine-l1-flocon-readiness-brief.md) | Cadrer la mission L1 et son gate auteur | Rechercher un éventuel superseding artifact avant charter de prose. |
 | `SRC-PMO-05` | Status slice portefeuille | Snapshot historique | [YOS / slice LUDIVINE @ dcdbd20](https://github.com/yj000018/YOS/blob/dcdbd20ae6130932ed4fd586aac814556d1feae9/08_LOGS/portfolio-control-program-20260901/wave-1/02-ludivine-status-slice.md) | Expliquer le point de départ et les interdits initiaux | Ne pas l’employer seul comme état courant. |
-| `SRC-PMO-06` | E-LUD-01 à E-LUD-05 | Primaires historiques référencés | Locators à établir depuis la fact sheet ; E-LUD-04 attesté séparément par `SRC-PMO-13` | Origine, mission, manuscrits, cycle | `MIXTE` : E-LUD-04 = `OWNER_PROVENANCE_ATTESTED` ; E-LUD-01/02/03/05 = `MANQUANT_LOCALISATION`, objets/hashes/rétention requis. |
+| `SRC-PMO-06` | E-LUD-01 à E-LUD-05 | Primaires historiques référencés | Locators à établir depuis la fact sheet ; E-LUD-04 attesté séparément par `SRC-PMO-13` | Origine, mission, manuscrits, cycle | `MIXTE` : E-LUD-04 = `OWNER_PROVENANCE_ATTESTED` ; E-LUD-01/02/03/05 = `MANQUANT_LOCALISATION`, à traiter objet par objet selon `SRC-PMO-16`. |
 | `SRC-PMO-07` | ChatGPT « Projet Ludivine », 546 messages | Verbatim préservé, à segmenter | `session_id: 69875158-8d3c-8395-9fc1-e5b4e0c61b46` (référence dans la fact sheet) | Indexer des épisodes, décisions et locators | Ne pas recopier les tags whole-session ; segmentation préalable. |
 | `SRC-PMO-08` | Audit IA `_AUDIT_COMPLET.md` | Advisory / candidate | [Audit du corpus](../../_AUDIT_COMPLET.md) | Hypothèses, questions et alternatives | Ne devient pas canon sans décision séparée. |
 | `SRC-PMO-09` | Portfolio actif YOS | Portefeuille daté / machine source | [YOS / ACTIVE-PORTFOLIO](https://github.com/yj000018/YOS/blob/main/00_META/ACTIVE-PORTFOLIO.md) | Navigation portefeuille et frontières | Qualifier le générateur et le cycle d’actualisation avant modification. |
@@ -22,6 +22,7 @@
 | `SRC-PMO-13` | Attestation de provenance E-LUD-04 | Attestation de provenance par le détenteur d’autorité | [Attestation E-LUD-04](E-LUD-04-PROVENANCE-ATTESTATION-2026-10-13.md) @ `166f595` / tree EAU `90ccc78c` | Établir la chaîne de conservation attestée ; aucun usage créatif | `OWNER_PROVENANCE_ATTESTED` : l’arbre Git EAU est l’export/conservation autorisée d’E-LUD-04 ; aucune identité binaire ni autorisation créative n’est déduite. |
 | `SRC-PMO-14` | Jeu de récupération de sources natives | Référence de récupération non promue | [Fiche de qualification native](SESSION-FACT-SHEETS/2026-10-13--NATIVE-RECOVERY--metadata-qualification.md) @ `fe36797` / `origin/fix/migration-validation-2026-10-12` | Préserver le locator et les métadonnées de récupération ; aucune lecture de contenu | `RECOVERY_REFERENCE_LOCATED__NOT_PROMOTED` : 219 inputs, 192 views, 677 artifacts ; aucun mapping E-LUD et aucune fidélité créative n’est attestée. |
 | `SRC-PMO-15` | Inventaire de métadonnées E-LUD-01/02/03/05 | Reçu d’absence bornée | [Inventaire primaire](E-LUD-PRIMARY-METADATA-INVENTORY-2026-10-14.md) @ `main 38dc150` / 12 refs inspectées | Contrôler l’absence de locator direct et préserver les conteneurs non promus | `NOT_LOCALIZED_IN_GIT_METADATA` : 0 signal par ID, date exacte ou intitulé exact ; aucun mapping n’est induit. |
+| `SRC-PMO-16` | Protocole d’attestation E-LUD-01/02/03/05 | Gouvernance de preuve préparée | [Protocole v0.1](E-LUD-PROVENANCE-ATTESTATION-PROTOCOL-v0.1.md) | Recueillir des attestations atomiques sans contenu source | `PREPARED__NO_ATTESTATION_ACCEPTED` : aucun statut primaire ne change avant admission d’une attestation humaine. |
 
 
 ## Classes de preuve
@@ -38,6 +39,7 @@
 | `Advisory / candidate` | Analyse utile sans promotion automatique. |
 | `À confirmer` | Information observée mais non réconciliée. |
 | `Attestation de provenance par le détenteur d’autorité` | Déclaration explicite du détenteur d’autorité établissant une chaîne de conservation ; distincte d’une vérification indépendante ou forensique. |
+| `Gouvernance de preuve préparée` | Protocole de collecte et d’admission ; n’est ni une source primaire ni une attestation effective. |
 
 
 ## Règles d’enrichissement
