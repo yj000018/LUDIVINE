@@ -3,12 +3,12 @@ title: "Session Fact Sheet — L1 Source Localization"
 tags:
   - type/meta
   - element/eau
-  - status/blocked
+  - status/active
   - lang/fr
   - maturity/1
 type: meta
 element: EAU
-status: blocked
+status: active
 maturity: 1
 related:
   - YW-000404
@@ -25,6 +25,8 @@ created_at: 2026-10-13
 
 # Session Fact Sheet — L1 Source Localization
 
+> **État opérationnel :** `BLOQUÉ_LOCALISATION_PRIMAIRE`. Les candidats actifs sont localisés, mais la correspondance à une source primaire historique reste à démontrer ; aucune readiness narrative ni décision d’auteur n’est autorisée.
+
 ## Finalité bornée
 
 | Champ | Valeur |
@@ -39,7 +41,7 @@ created_at: 2026-10-13
 |---|---|---|---|
 | Fact sheet Ludivine v0.1 | [`YOS@cda5f552` — fact sheet](https://github.com/yj000018/YOS/blob/cda5f552f166e2494253b3b22d8114a849b8e7d3/ontology/projects/YW-000404-LUDIVINE/PROJECT-FACT-SHEET-v0.1.md) | Synthèse d’identité sourcée | E-LUD-01…05 constituent le set historique prioritaire ; leurs objets/hashes doivent être localisés. |
 | Corpus courant LUDIVINE | [Reçu de localisation L1](../L1-SOURCE-LOCALIZATION-RECEIPT-2026-10-13.md) | Représentation active candidate | Trois objets L1 sont localisés avec commit et SHA-256 ; ils ne prouvent pas l’origine 2012/2014. |
-| Baseline PMO | [PMO Cockpit](../PMO-COCKPIT.md) | Opérationnel sourcé | MB-02 reste `BLOQUÉ_LOCALISATION`. |
+| Baseline PMO | [PMO Cockpit](../PMO-COCKPIT.md) | Opérationnel sourcé | MB-02 reste `BLOQUÉ_LOCALISATION_PRIMAIRE`. |
 
 ## Faits sourcés
 
