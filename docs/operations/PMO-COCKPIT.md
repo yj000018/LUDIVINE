@@ -63,6 +63,6 @@ Rendre le projet Ludivine navigable et gouvernable sans confondre :
 
 ## 7. Prochaine étape autorisée
 
-La prochaine micro-mission PMO est de créer une **fiche de readiness L1** de deux pages maximum par lecture ciblée des sources EAU / Flocon. Sa sortie ne peut être qu’une des deux conclusions : `charter de rédaction possible` ou `clarification d’auteur requise`.
+La prochaine micro-mission PMO est de créer une **fiche de readiness L1** de deux pages maximum par lecture ciblée des sources EAU / Flocon. Sa sortie doit consigner explicitement l’une des trois conclusions du gate auteur D1/D2/D3 : `charter de rédaction possible` (D1), `clarification d’auteur requise` (D2), ou `parking explicite du stream L1` (D3).
 
 Aucune prose, modification de note, publication, contact ou élargissement vers le stream publication n’est autorisé par ce cockpit.
