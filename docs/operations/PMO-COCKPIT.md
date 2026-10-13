@@ -19,7 +19,7 @@ Rendre le projet Ludivine navigable et gouvernable sans confondre :
 |---|---|---|---|
 | Identité / périmètre | Établi | [Fact sheet YW-000404](https://github.com/yj000018/YOS/blob/main/ontology/projects/YW-000404-LUDIVINE/PROJECT-FACT-SHEET-v0.1.md) | La fact sheet est `PARTIALLY_MAPPED`. |
 | Corpus projet | Actif, représentation Scrivener→Obsidian | [README](../../README.md) ; [architecture](../architecture/OVERVIEW.md) | Le chiffre 1 417 est historique ; le décompte actuel est `À_CONFIRMER`. |
-| Stream créatif sélectionné | L1 — *Fin de Le Flocon*, `BLOQUÉ_LOCALISATION` | [Brief L1](https://github.com/yj000018/YOS/blob/main/08_LOGS/portfolio-control-program-20260901/wave-1/outputs/02-ludivine-l1-flocon-readiness-brief.md) ; [Source index](SOURCE-INDEX.md) | Aucune inspection, prose ni modification de vault avant reçu des locators immuables. |
+| Stream créatif sélectionné | L1 — *Fin de Le Flocon*, `BLOQUÉ_LOCALISATION_PRIMAIRE` | [Brief L1](https://github.com/yj000018/YOS/blob/main/08_LOGS/portfolio-control-program-20260901/wave-1/outputs/02-ludivine-l1-flocon-readiness-brief.md) ; [Reçu L1](L1-SOURCE-LOCALIZATION-RECEIPT-2026-10-13.md) ; [Source index](SOURCE-INDEX.md) | Candidats actifs localisés ; aucune inspection, prose ni modification avant correspondance démontrée à une source primaire E-LUD. |
 | État éditorial détaillé | `À_CONFIRMER` post-juin 2026 | [Fact sheet YW-000404](https://github.com/yj000018/YOS/blob/main/ontology/projects/YW-000404-LUDIVINE/PROJECT-FACT-SHEET-v0.1.md) | Aucun pourcentage ou ordre final n’est reconduit sans delta sourcé. |
 | Surface PMO | Baseline Ludivine promue par le [PR #3](https://github.com/yj000018/LUDIVINE/pull/3) | [Operations README](README.md) ; [ADR-0002](../decisions/ADR-0002-PMO-NAVIGATION-PILOT.md) | Ne promeut ni contenu créatif ni source dérivée en canon. |
 
@@ -28,7 +28,7 @@ Rendre le projet Ludivine navigable et gouvernable sans confondre :
 | ID | Macro-bloc | État de contrôle | Faits sourcés | Prochain gate |
 |---|---|---|---|---|
 | `MB-01` | Cycle littéraire : EAU, TERRE, AIR, FEU, ÉTHER/LUMIÈRE | Actif ; maturité détaillée à confirmer | Cycle à cinq livres ; snapshots de juin 2026 datés | Source-indexer les deltas post-juin. |
-| `MB-02` | L1 — *Fin de Le Flocon* | En attente de localisation des sources L1 | Brief L1 établi ; entrées EAU/Flocon à lier par commit/path/hash | Établir les locators primaires, puis readiness et gate D1/D2/D3. |
+| `MB-02` | L1 — *Fin de Le Flocon* | `PARTIAL_LOCALIZATION` des candidats actifs ; `BLOQUÉ_LOCALISATION_PRIMAIRE` | Brief L1 établi ; [reçu commit/path/hash](L1-SOURCE-LOCALIZATION-RECEIPT-2026-10-13.md) | Établir la chaîne de provenance primaire vers E-LUD-04, puis readiness et gate D1/D2/D3. |
 | `MB-03` | Corpus, Scrivener et intégrité Obsidian | Actif ; volume actuel à confirmer | Extraction historique de 1 417 notes ; binder et provenance à préserver | Manifeste/tree/hash sans déduire de statut sémantique. |
 | `MB-04` | Univers visuel et assets | `À_CONFIRMER` | Assets présents dans le corpus ; relation aux livres non indexée | Inventaire ciblé lié aux œuvres, sans déplacement. |
 | `MB-05` | Web, publication, audience | `À_CONFIRMER` | Manifestations historiques distinguées de l’œuvre | Décision séparée avant toute publication ou contact. |
@@ -63,7 +63,7 @@ Rendre le projet Ludivine navigable et gouvernable sans confondre :
 
 ## 7. Prochaine étape autorisée
 
-La prochaine micro-mission PMO est de **localiser les sources L1** : établir les locators immuables `commit/path/hash` des entrées EAU / Flocon admissibles et les enregistrer dans le [Source index](SOURCE-INDEX.md). Cette mission ne lit ni n’interprète la prose créative ; elle produit seulement la liste des locators et son reçu. Tant que cette localisation n’est pas consignée, aucune fiche de readiness L1 n’est autorisée.
+La prochaine micro-mission PMO est de **localiser la source primaire L1** : le [reçu de candidats actifs](L1-SOURCE-LOCALIZATION-RECEIPT-2026-10-13.md) existe ; établir maintenant la chaîne de provenance vers E-LUD-04 (objet d’origine, locator stable, hash/commit ou reçu équivalent, rétention, correspondance justifiée). Cette mission ne lit ni n’interprète la prose créative. Tant que cette correspondance primaire n’est pas consignée, aucune fiche de readiness L1 n’est autorisée.
 
 Après validation de cette localisation, une **fiche de readiness L1** de deux pages maximum peut être créée par lecture ciblée des seules sources ainsi localisées. Sa sortie doit consigner explicitement l’une des trois conclusions du gate auteur D1/D2/D3 : `charter de rédaction possible` (D1), `clarification d’auteur requise` (D2), ou `parking explicite du stream L1` (D3).
 
