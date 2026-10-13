@@ -15,6 +15,7 @@ Une fiche de localisation L1 est admise. Elle établit des locators et empreinte
 | [Fiche L1 — localisation des sources](2026-10-13--L1--source-localization.md) | `ADMISE — PARTIAL_LOCALIZATION` | Révision, chemins et SHA-256 consignés ; aucune prose ni décision d’auteur. |
 | [Fiche E-LUD-04 — contrôle de métadonnées](2026-10-13--E-LUD-04--metadata-localization-check.md) | `ADMISE — NOT_LOCALIZED_IN_CURRENT_METADATA` | Index de chemins et de structure contrôlés ; aucune prose, aucune assimilation aux sources primaires historiques. |
 | [Fiche E-LUD-04 — attestation de provenance](2026-10-13--E-LUD-04--owner-provenance-attestation.md) | `ADMISE — OWNER_PROVENANCE_ATTESTED` | Chaîne de conservation attestée par Yannick ; distincte d’une identité binaire ou vérification indépendante ; aucun gate créatif ouvert. |
+| [Fiche récupération native — qualification de métadonnées](2026-10-13--NATIVE-RECOVERY--metadata-qualification.md) | `ADMISE — RECOVERY_REFERENCE_LOCATED__NOT_PROMOTED` | Référence native hors de `main` inventoriée par métadonnées ; aucune lecture de contenu, aucun mapping E-LUD, aucun gate créatif ouvert. |
 | Session ChatGPT « Projet Ludivine » (546 messages) | `À_SEGMENTER` | Découpage en épisodes avec locators, sans reprise des tags globaux. |
 | Micro-mission L1 — readiness *Fin de Le Flocon* | `PROVENANCE_ATTESTED__CREATIVE_GATE_CLOSED` | E-LUD-04 est relié à la conservation Git EAU par attestation d’autorité ; une autorisation créative distincte reste requise avant toute lecture ciblée ou décision d’auteur. |
 
