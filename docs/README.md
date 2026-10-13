@@ -15,7 +15,7 @@ No separate accepted project canon is asserted by this audit. Use [PROJECT.md](.
 ## Decisions
 
 - [docs/decisions/DECISION-LEDGER.md](decisions/DECISION-LEDGER.md)
-- [ADR-0002 — PMO navigation pilot](decisions/ADR-0002-PMO-NAVIGATION-PILOT.md) — proposed in the pilot branch; not accepted canon.
+- [ADR-0002 — PMO navigation baseline](decisions/ADR-0002-PMO-NAVIGATION-PILOT.md) — décision acceptée via le [PR #3](https://github.com/yj000018/LUDIVINE/pull/3) ; ne promeut ni recherche, ni preuve historique, ni contenu créatif.
 
 ## Specs
 
@@ -35,7 +35,7 @@ Resume from [CURRENT](status/CURRENT.md), then read project-specific source/modu
 
 ## Operations
 
-The project has a bounded, source-indexed PMO navigation pilot. It does not alter creative text, corpus paths, source retention or project canon.
+The project has an accepted, bounded, source-indexed PMO navigation baseline. It does not alter creative text, corpus paths, source retention or project canon.
 
 - [Operations contract](operations/README.md)
 - [PMO cockpit](operations/PMO-COCKPIT.md)
