@@ -68,3 +68,11 @@ La chaîne de conservation de `E-LUD-04` est désormais [attestée par le déten
 Après cette autorisation seulement, une **fiche de readiness L1** de deux pages maximum peut être créée par lecture ciblée des seules sources attestées. Sa sortie doit consigner explicitement l’une des trois conclusions du gate auteur D1/D2/D3 : `charter de rédaction possible` (D1), `clarification d’auteur requise` (D2), ou `parking explicite du stream L1` (D3).
 
 En l’absence de cette autorisation, aucune prose, modification de note, publication, contact ou élargissement vers le stream publication n’est autorisé par ce cockpit.
+
+## 8. Parking opérationnel
+
+**État :** `PARKED__NO_AUTOMATIC_REACTIVATION`. Le socle Git / provenance est cohérent à `main@476895e8`; aucun flux ne reprend automatiquement.
+
+- **Fiche de reprise :** [Parking Ludivine — provenance atomique et gates créatifs](PARKED-LUDIVINE-PROVENANCE-AND-CREATIVE-GATES-2026-10-14.md).
+- **Réactivation admissible :** attestation atomique d’un `E-LUD-*`, autorisation créative explicite L1/EAU, décision de segmentation ChatGPT ou audit strict de métadonnées.
+- **Interdits maintenus :** lecture de payload, OCR, mapping sémantique, prose, D1/D2/D3 et mutation de vault sans gate distinct.

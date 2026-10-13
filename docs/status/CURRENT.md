@@ -18,3 +18,9 @@ Builds, dependency compatibility, complete document-by-document semantic reconci
 ## Resume
 
 Read [PROJECT](../../PROJECT.md) and [documentation map](../README.md), then the observed payload paths in [architecture](../architecture/OVERVIEW.md). Record future durable decisions in [the ledger](../decisions/DECISION-LEDGER.md). Wave B/C is a separate migration scope requiring lineage and rollback evidence; this handoff does not authorize it.
+
+## Operational parking update — 2026-10-14
+
+**Current baseline:** `main@476895e8b9fbf66fc1f0bc17d8fd60186b2a5dc7`. The native recovery payload is stored in `main` by explicit decision, but remains `NOT_SEMANTICALLY_PROMOTED`; no content review or creative gate is implied.
+
+The Ludivine PMO stream is [parked](../operations/PARKED-LUDIVINE-PROVENANCE-AND-CREATIVE-GATES-2026-10-14.md) with no automatic reactivation. Resume only from an atomic provenance attestation, a distinct creative authorization, a scoped ChatGPT segmentation decision, or a metadata-only audit request.
