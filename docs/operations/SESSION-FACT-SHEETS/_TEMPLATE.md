@@ -1,10 +1,17 @@
 ---
-id: SESSION-FACT-SHEET-YYYYMMDD-<slug>
-project: YW-000404
+title: "Session Fact Sheet — <titre>"
+tags: [type/meta, element/universel, status/draft, lang/fr, maturity/1]
+type: meta
+element: UNIVERSEL
 status: draft
-source_class: <chat|mission|audit|verbatim|other>
-source_locator: <URL, session ID, commit/path, or retained-object ID>
-validity_time: <date or range>
+maturity: 1
+related: []
+updated: YYYY-MM-DD
+id: "SESSION-FACT-SHEET-YYYYMMDD-<slug>"
+project: YW-000404
+source_class: "<chat|mission|audit|verbatim|other>"
+source_locator: "<URL, session ID, commit/path, or retained-object ID>"
+validity_time: "<date or range>"
 created_at: YYYY-MM-DD
 ---
 
