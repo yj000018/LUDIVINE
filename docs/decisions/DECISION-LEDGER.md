@@ -1,5 +1,20 @@
 # Durable decision ledger — Ludivine
 
+## D-LUD-E04-PROV-01 — Attestation de conservation autorisée d’E-LUD-04
+
+Status: accepted by Yannick on 2026-10-13.
+Decision owner: Yannick.
+
+The Git EAU vault in `yj000018/LUDIVINE` is accepted as the authorized export and preservation of `E-LUD-04` (*Ludivine EAU.pdf*, version 2014-10-31), even though the original PDF binary is absent and no binary identity is claimed.
+
+Authority boundary: this is an owner provenance attestation, not an independent forensic validation. It authorizes neither creative reading nor prose generation, note editing, D1/D2/D3 author decisions, publication, or source replacement.
+
+Evidence: [attestation receipt](../operations/E-LUD-04-PROVENANCE-ATTESTATION-2026-10-13.md), [session fact sheet](../operations/SESSION-FACT-SHEETS/2026-10-13--E-LUD-04--owner-provenance-attestation.md), and immutable Git locator `LUDIVINE@166f595` / EAU tree `90ccc78c17389a2590adf120bfda7c21a1965bfb`.
+
+Consequence: `MB-02` is reclassified from `BLOQUÉ_LOCALISATION_PRIMAIRE` to `PROVENANCE_ATTESTED__CREATIVE_GATE_CLOSED`. A separate, explicit creative authorization remains required to inspect prose or open the author gate.
+
+Rollback: supersede this decision with a dated contrary decision; do not erase the prior localization audit or rewrite Git history.
+
 ## WA-2026-10-01 — Common documentary entry contract
 
 Status: accepted for the user-authorized Wave A navigation/metadata scope.
