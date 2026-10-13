@@ -1,7 +1,9 @@
 # Source Index — Ludivine PMO Pilot
 
+
 **Statut :** premier index de navigation ; ni canon, ni dépôt de verbatims.  
 **Principe :** une claim de cockpit doit pointer vers un locator précis ou rester `À_CONFIRMER`.
+
 
 | ID | Famille / source | Classe | Locator vérifié | Usage permis | État / prochaine action |
 |---|---|---|---|---|---|
@@ -16,8 +18,11 @@
 | `SRC-PMO-09` | Portfolio actif YOS | Portefeuille daté / machine source | [YOS / ACTIVE-PORTFOLIO](https://github.com/yj000018/YOS/blob/main/00_META/ACTIVE-PORTFOLIO.md) | Navigation portefeuille et frontières | Qualifier le générateur et le cycle d’actualisation avant modification. |
 | `SRC-PMO-10` | Compte de notes « 1 842, pending Mac import » | À confirmer | Observation interface GitHub au 13 octobre 2026 | Aucune décision | Réconcilier par tree/manifeste avec le chiffre historique 1 417. |
 | `SRC-PMO-11` | Candidats L1 localisés, corpus actif | Représentation active candidate | [Reçu de localisation L1](L1-SOURCE-LOCALIZATION-RECEIPT-2026-10-13.md) @ `a0d0726` | Localisation et intégrité pré-gate ; aucune lecture narrative | `PARTIAL_LOCALIZATION` : reçu commit/path/SHA-256 établi ; ne correspond pas encore à E-LUD-01…05. |
+| `SRC-PMO-12` | Contrôle de localisation E-LUD-04 | Reçu d'absence bornée | [Reçu E-LUD-04](E-LUD-04-LOCALIZATION-CHECK-2026-10-13.md) @ `7c72038196a507e6fe79e05f73706658aabc3432` | Contrôler les index métadonnées, préserver l'absence | `NOT_LOCALIZED_IN_CURRENT_METADATA` : E-LUD-04 reste `MANQUANT_LOCALISATION` ; aucune inférence depuis les candidats actifs. |
+
 
 ## Classes de preuve
+
 
 | Classe | Sens |
 |---|---|
@@ -30,9 +35,12 @@
 | `Advisory / candidate` | Analyse utile sans promotion automatique. |
 | `À confirmer` | Information observée mais non réconciliée. |
 
+
 ## Règles d’enrichissement
+
 
 1. Ajouter une source seulement avec un locator stable, une classe et un usage permis.
 2. Ne jamais importer un export privé ou un verbatim brut dans cet index.
 3. En cas de contradiction, conserver les deux sources, dater chacune, puis créer un pending item plutôt que résoudre par inférence.
 4. Une source ne devient pas canon par sa présence dans cet index.
+
