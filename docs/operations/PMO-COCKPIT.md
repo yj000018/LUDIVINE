@@ -1,6 +1,6 @@
 # PMO Cockpit — Ludivine
 
-**Statut du document :** pilote opérationnel sourcé, proposé par le Gate 2 du 13 octobre 2026.  
+**Statut du document :** baseline opérationnelle sourcée, promue après revue Codex achevée et fusion du PR #3 le 13 octobre 2026.  
 **Identité :** `YW-000404` — Ludivine ; dépôt canonique : `yj000018/LUDIVINE` ; branche primaire : `main`.  
 **Périmètre :** pilotage portefeuille → projet → macro-bloc → session/source. Aucune gestion de micro-tâches.
 
@@ -21,7 +21,7 @@ Rendre le projet Ludivine navigable et gouvernable sans confondre :
 | Corpus projet | Actif, représentation Scrivener→Obsidian | [README](../../README.md) ; [architecture](../architecture/OVERVIEW.md) | Le chiffre 1 417 est historique ; le décompte actuel est `À_CONFIRMER`. |
 | Stream créatif sélectionné | L1 — *Fin de Le Flocon*, `BLOQUÉ_LOCALISATION` | [Brief L1](https://github.com/yj000018/YOS/blob/main/08_LOGS/portfolio-control-program-20260901/wave-1/outputs/02-ludivine-l1-flocon-readiness-brief.md) ; [Source index](SOURCE-INDEX.md) | Aucune inspection, prose ni modification de vault avant reçu des locators immuables. |
 | État éditorial détaillé | `À_CONFIRMER` post-juin 2026 | [Fact sheet YW-000404](https://github.com/yj000018/YOS/blob/main/ontology/projects/YW-000404-LUDIVINE/PROJECT-FACT-SHEET-v0.1.md) | Aucun pourcentage ou ordre final n’est reconduit sans delta sourcé. |
-| Surface PMO | Créée par ce pilote | [Operations README](README.md) | Pas de promotion canonique implicite. |
+| Surface PMO | Baseline Ludivine promue par le [PR #3](https://github.com/yj000018/LUDIVINE/pull/3) | [Operations README](README.md) ; [ADR-0002](../decisions/ADR-0002-PMO-NAVIGATION-PILOT.md) | Ne promeut ni contenu créatif ni source dérivée en canon. |
 
 ## 3. Macro-blocs
 
