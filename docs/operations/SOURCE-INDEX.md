@@ -1,0 +1,37 @@
+# Source Index — Ludivine PMO Pilot
+
+**Statut :** premier index de navigation ; ni canon, ni dépôt de verbatims.  
+**Principe :** une claim de cockpit doit pointer vers un locator précis ou rester `À_CONFIRMER`.
+
+| ID | Famille / source | Classe | Locator vérifié | Usage permis | État / prochaine action |
+|---|---|---|---|---|---|
+| `SRC-PMO-01` | Fact sheet transverse Ludivine | Synthèse d’identité sourcée | [YOS / YW-000404](https://github.com/yj000018/YOS/blob/main/ontology/projects/YW-000404-LUDIVINE/PROJECT-FACT-SHEET-v0.1.md) | Identité, périmètre, macro-blocs, lacunes | `current_with_open_deltas`; recompiler après index source. |
+| `SRC-PMO-02` | Gouvernance du dépôt LUDIVINE | Canon dépôt | [PROJECT](../../PROJECT.md), [AGENTS](../../AGENTS.md), [CURRENT](../status/CURRENT.md) | Autorité, contraintes, règles de validation | Relire avant toute mutation. |
+| `SRC-PMO-03` | Corpus Scrivener→Obsidian | Représentation active | [README](../../README.md), [architecture](../architecture/OVERVIEW.md) | Localiser des notes pour lecture ciblée | Manifester les fichiers/versions ; ne pas inférer de statut créatif. |
+| `SRC-PMO-04` | Brief L1 — *Fin de Le Flocon* | Décision opérationnelle bornée | [YOS / brief L1](https://github.com/yj000018/YOS/blob/main/08_LOGS/portfolio-control-program-20260901/wave-1/outputs/02-ludivine-l1-flocon-readiness-brief.md) | Cadrer la mission L1 et son gate auteur | Rechercher un éventuel superseding artifact avant charter de prose. |
+| `SRC-PMO-05` | Status slice portefeuille | Snapshot historique | [YOS / slice LUDIVINE @ dcdbd20](https://github.com/yj000018/YOS/blob/dcdbd20ae6130932ed4fd586aac814556d1feae9/08_LOGS/portfolio-control-program-20260901/wave-1/02-ludivine-status-slice.md) | Expliquer le point de départ et les interdits initiaux | Ne pas l’employer seul comme état courant. |
+| `SRC-PMO-06` | E-LUD-01 à E-LUD-05 | Primaires historiques référencés | Locators à établir depuis la fact sheet | Origine, mission, manuscrits, cycle | `MANQUANT_LOCALISATION` : objets/hashes/rétention requis. |
+| `SRC-PMO-07` | ChatGPT « Projet Ludivine », 546 messages | Verbatim préservé, à segmenter | `session_id: 69875158-8d3c-8395-9fc1-e5b4e0c61b46` (référence dans la fact sheet) | Indexer des épisodes, décisions et locators | Ne pas recopier les tags whole-session ; segmentation préalable. |
+| `SRC-PMO-08` | Audit IA `_AUDIT_COMPLET.md` | Advisory / candidate | [Audit du corpus](../../_AUDIT_COMPLET.md) | Hypothèses, questions et alternatives | Ne devient pas canon sans décision séparée. |
+| `SRC-PMO-09` | Portfolio actif YOS | Portefeuille daté / machine source | [YOS / ACTIVE-PORTFOLIO](https://github.com/yj000018/YOS/blob/main/00_META/ACTIVE-PORTFOLIO.md) | Navigation portefeuille et frontières | Qualifier le générateur et le cycle d’actualisation avant modification. |
+| `SRC-PMO-10` | Compte de notes « 1 842, pending Mac import » | À confirmer | Observation interface GitHub au 13 octobre 2026 | Aucune décision | Réconcilier par tree/manifeste avec le chiffre historique 1 417. |
+
+## Classes de preuve
+
+| Classe | Sens |
+|---|---|
+| `Canon dépôt` | Contrat de rôle, structure et autorité du dépôt. |
+| `Synthèse d’identité sourcée` | Consolidation explicite ; peut contenir des deltas ouverts. |
+| `Représentation active` | Corpus disponible ; ne prouve pas, à elle seule, l’état actuel ou l’acceptation. |
+| `Décision opérationnelle bornée` | Décision limitée à une mission/gate précis. |
+| `Snapshot historique` | État daté, conservé pour traçabilité mais non automatiquement actuel. |
+| `Primaires historiques référencés` | Sources fortes, mais non utilisables tant que le locator/hash manque. |
+| `Advisory / candidate` | Analyse utile sans promotion automatique. |
+| `À confirmer` | Information observée mais non réconciliée. |
+
+## Règles d’enrichissement
+
+1. Ajouter une source seulement avec un locator stable, une classe et un usage permis.
+2. Ne jamais importer un export privé ou un verbatim brut dans cet index.
+3. En cas de contradiction, conserver les deux sources, dater chacune, puis créer un pending item plutôt que résoudre par inférence.
+4. Une source ne devient pas canon par sa présence dans cet index.

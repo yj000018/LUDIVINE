@@ -10,11 +10,12 @@ No separate accepted project canon is asserted by this audit. Use [PROJECT.md](.
 
 ## Architecture
 
-- [docs/architecture/OVERVIEW.md](../docs/architecture/OVERVIEW.md)
+- [docs/architecture/OVERVIEW.md](architecture/OVERVIEW.md)
 
 ## Decisions
 
-- [docs/decisions/DECISION-LEDGER.md](../docs/decisions/DECISION-LEDGER.md)
+- [docs/decisions/DECISION-LEDGER.md](decisions/DECISION-LEDGER.md)
+- [ADR-0002 — PMO navigation pilot](decisions/ADR-0002-PMO-NAVIGATION-PILOT.md) — proposed in the pilot branch; not accepted canon.
 
 ## Specs
 
@@ -22,7 +23,7 @@ No separate accepted project canon is asserted by this audit. Use [PROJECT.md](.
 
 ## Status
 
-- [docs/status/CURRENT.md](../docs/status/CURRENT.md)
+- [docs/status/CURRENT.md](status/CURRENT.md)
 
 ## Handoffs
 
@@ -34,7 +35,12 @@ Resume from [CURRENT](status/CURRENT.md), then read project-specific source/modu
 
 ## Operations
 
-No dedicated accepted surface identified in the reviewed entrypoints. This is a documentary gap, not proof that the underlying corpus contains none. Add material here when needed, preserving original provenance.
+The project has a bounded, source-indexed PMO navigation pilot. It does not alter creative text, corpus paths, source retention or project canon.
+
+- [Operations contract](operations/README.md)
+- [PMO cockpit](operations/PMO-COCKPIT.md)
+- [Source index](operations/SOURCE-INDEX.md)
+- [Session fact sheets](operations/SESSION-FACT-SHEETS/README.md)
 
 ## History
 
