@@ -78,7 +78,7 @@ L’autonomie **n’inclut jamais** l’ouverture de prose, la lecture de payloa
 |---|---|---|
 | Attestation atomique pour `E-LUD-01`, `02`, `03` ou `05` | Vérifier atomicité, locator, type de relation, rétention, attestant, date et limite ; publier reçu + fiche + index + PR. | Ne pas ouvrir, lire ou comparer l’objet. |
 | Autorisation créative explicitement limitée à L1/EAU | Préparer le préflight de lecture et rappeler le périmètre approuvé. | Aucune lecture avant l’autorisation effectivement reçue ; readiness max. deux pages. |
-| Décision de segmenter la session ChatGPT historique | Créer un plan de segmentation, mesurer les épisodes et produire une table de locators. | Ne pas recopier ni canoniser le verbatim entier. |
+| Décision de segmenter la session ChatGPT historique | Créer un plan de segmentation de provenance sans accéder au verbatim. Toute mesure d’épisode, dérivation de locator ou table issue du contenu requiert une autorisation de lecture distincte. | Ne pas recopier ni canoniser le verbatim entier. |
 | Demande d’audit strict de métadonnées | Auditer noms, chemins, tailles, dates, hashes, trees, commits et manifests. | Pas d’OCR, pas de contenu, pas de déduction sémantique. |
 | Dérive de documentation détectée | Produire un reçu de dérive, corriger les pointeurs strictement nécessaires et faire une PR 🟢. | Ne pas modifier le corpus ni les conclusions factuelles. |
 
