@@ -12,7 +12,7 @@ Limites d’autorité : aucun accès à la prose ou au payload brut, OCR, mappin
 
 Mécanisme de révocation : une nouvelle décision datée marquée `superseded` désactive immédiatement l’exécution autonome et rétablit `PARKED__NO_AUTOMATIC_REACTIVATION`; les reçus et l’historique Git sont conservés.
 
-Preuves : [PR #13](https://github.com/yj000018/LUDIVINE/pull/13), [runbook promu](../operations/PMO-AUTONOMY-RUNBOOK-v0.1.md), [préflight](../operations/PMO-AUTONOMY-PREFLIGHT-RECEIPT-2026-10-15.md) et [reçu de promotion](../operations/PMO-AUTONOMY-MAIN-PROMOTION-RECEIPT-2026-10-15.md) à `main@db99960707b6bdb8180e90c2c4370547d125a9ca`.
+Preuves : [PR #13](https://github.com/yj000018/LUDIVINE/pull/13) ; le [runbook promu](../operations/PMO-AUTONOMY-RUNBOOK-v0.1.md) et le [préflight](../operations/PMO-AUTONOMY-PREFLIGHT-RECEIPT-2026-10-15.md) sont présents à [`main@db99960707b6bdb8180e90c2c4370547d125a9ca`](https://github.com/yj000018/LUDIVINE/commit/db99960707b6bdb8180e90c2c4370547d125a9ca). Le [reçu de promotion](../operations/PMO-AUTONOMY-MAIN-PROMOTION-RECEIPT-2026-10-15.md) est créé par le présent [PR #14](https://github.com/yj000018/LUDIVINE/pull/14), au commit initial [`LUDIVINE@c590a359f701f29613c752617b12a94b15ae7330`](https://github.com/yj000018/LUDIVINE/commit/c590a359f701f29613c752617b12a94b15ae7330).
 
 
 ## D-LUD-E04-PROV-01 — Attestation de conservation autorisée d’E-LUD-04
