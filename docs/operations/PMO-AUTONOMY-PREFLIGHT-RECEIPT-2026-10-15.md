@@ -1,6 +1,6 @@
 ---
 title: "PMO Autonomy Preflight Receipt — Ludivine — 2026-10-15"
-tags: [type/meta, project/ludivine, status/complete, lang/fr, maturity/3]
+tags: [type/meta, project/ludivine, element/universel, status/complete, lang/fr, maturity/3]
 type: meta
 element: UNIVERSEL
 status: complete
