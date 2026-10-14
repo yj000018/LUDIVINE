@@ -37,3 +37,11 @@ Elle complète la carte documentaire existante ; elle ne remplace ni :
 ## Validation documentaire
 
 Avant PR : liens relatifs valides, frontmatter lisible, locators non inventés, absence de secret/verbatim privé, et diff limité à la couche PMO approuvée.
+
+
+## Autonomie PMO bornée
+
+- [Runbook d’autonomie PMO](PMO-AUTONOMY-RUNBOOK-v0.1.md) — périmètre 🟢 / 🟠 / 🔴 et hard gates.
+- [Reçu de préflight 2026-10-15](PMO-AUTONOMY-PREFLIGHT-RECEIPT-2026-10-15.md) — état de départ et limites vérifiées.
+
+> Ces documents organisent seulement l’autonomie documentaire non créative. Ils ne réactivent pas L1 et ne remplacent aucun gate d’autorité ou de fusion.
