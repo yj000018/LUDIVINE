@@ -25,6 +25,8 @@
 | `SRC-PMO-16` | Protocole d’attestation E-LUD-01/02/03/05 | Gouvernance de preuve préparée | [Protocole v0.1](E-LUD-PROVENANCE-ATTESTATION-PROTOCOL-v0.1.md) | Recueillir des attestations atomiques sans contenu source | `PREPARED__NO_ATTESTATION_ACCEPTED` : aucun statut primaire ne change avant admission d’une attestation humaine. |
 
 
+| `SRC-PMO-17` | Politique et reçu de promotion de l’autonomie PMO | Gouvernance de contrôle active | [Runbook](PMO-AUTONOMY-RUNBOOK-v0.1.md) @ [`main db99960`](https://github.com/yj000018/LUDIVINE/commit/db99960707b6bdb8180e90c2c4370547d125a9ca) ; [reçu de promotion](PMO-AUTONOMY-MAIN-PROMOTION-RECEIPT-2026-10-15.md) | Déclencher et borner les actions PMO 🟢 / 🟠, sans lecture de contenu | `ACTIVE__FULL_AUTONOMY_WITH_HARD_GATES` : parking, création, L1/EAU et publication restent soumis à leurs gates distincts. |
+
 ## Classes de preuve
 
 
