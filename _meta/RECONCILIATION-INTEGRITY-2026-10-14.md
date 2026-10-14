@@ -31,6 +31,14 @@ Le [reçu machine](RECONCILIATION-INTEGRITY-2026-10-14.json) enregistre :
 L'intégrité des entrées incluses ne prouve pas la couverture de tout le paquet
 source. Aucun taux de préservation historique global n'est calculé.
 
+Le contrôle strict du dossier **courant** (`python3 -B _meta/verify.py --json`)
+retourne le code 1 : 1 949 fichiers conformes, 3 documents de navigation changés
+depuis le snapshot (`docs/README.md`, `docs/decisions/DECISION-LEDGER.md`,
+`docs/status/CURRENT.md`). Il ne faut pas confondre ces changements avec le
+contrôle des 1 952 originaux conservés dans les objets Git historiques ci-dessus.
+Sans comparaison indépendante fournie, ce lancement laisse les 1 952 sources
+au statut non vérifié ; il n'annule pas les reçus de comparaison antérieurs.
+
 ## Revue P2 : exclusion de `docs.checksum`
 
 Le constructeur excluait ce nom silencieusement, puis vérifiait seulement la
@@ -88,6 +96,10 @@ Les tests couvrent l'omission de checksum, l'inventaire source, la limite
 d'une vérification sans source, le refus d'une capture versionnable, les erreurs
 d'accès, les liens symboliques parents et l'absence du répertoire Data.
 Les données historiques et les œuvres ne sont pas modifiées.
+Les 67 tests passent. La revue indépendante du correctif au commit
+`dd70a18652d2a9d965a82fdf8e44706cdb3abcac` ne relève plus de défaut ; elle
+confirme séparément que le P1 de stockage existant et l'accès source 2026
+restent ouverts. Cette attestation documentaire ne vaut pas autorisation de fusion.
 
 La règle locale de publication conserve ses étapes : lot audité, validation
 explicite, PR dédiée, validation de fusion. Ce lot doit être revu séparément

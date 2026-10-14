@@ -31,5 +31,34 @@
   "local_consolidation_reconciled": false,
   "local_consolidation_blocker": "macOS denies reading Documents/Codex/2026-10-12/task/LUDIVINE-validation",
   "historical_completeness_certified": false,
-  "creative_gate_or_E_LUD_mapping_changed": false
+  "creative_gate_or_E_LUD_mapping_changed": false,
+  "working_tree_snapshot_check": {
+    "snapshot_verified": 1949,
+    "snapshot_failed": 3,
+    "source_verified": 0,
+    "source_unverified": 1952,
+    "source_mismatches": 0,
+    "exit_code": 1,
+    "differences": [
+      {
+        "path": "docs/README.md",
+        "status": "changed"
+      },
+      {
+        "path": "docs/decisions/DECISION-LEDGER.md",
+        "status": "changed"
+      },
+      {
+        "path": "docs/status/CURRENT.md",
+        "status": "changed"
+      }
+    ],
+    "interpretation": "Three navigation documents changed since immutable snapshot; historical Git-object verification above is separate."
+  },
+  "validation": {
+    "unit_tests_passed": 67,
+    "independent_review_code_commit": "dd70a18652d2a9d965a82fdf8e44706cdb3abcac",
+    "remaining_review_findings": [],
+    "existing_raw_storage_P1_resolved": false
+  }
 }
