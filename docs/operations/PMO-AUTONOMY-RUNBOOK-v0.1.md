@@ -1,6 +1,6 @@
 ---
 title: "PMO Autonomy Runbook — Ludivine"
-tags: [type/meta, project/ludivine, status/active, theme/creation, lang/fr, maturity/3]
+tags: [type/meta, project/ludivine, element/universel, status/active, theme/creation, lang/fr, maturity/3]
 type: meta
 element: UNIVERSEL
 status: active
