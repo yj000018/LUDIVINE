@@ -3,10 +3,51 @@ from pathlib import Path
 import tempfile
 import subprocess
 import unittest
+from unittest import mock
 import preserve_native_archive as archive
 
 
 class CoverageTests(unittest.TestCase):
+    def test_complete_source_checksum_and_namespace_are_verified(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp);source=root/'source';(source/'Files/Data').mkdir(parents=True)
+            rows=[('Files/Data/a',b'raw'),('Files/Data/docs.checksum',b'control')]
+            for name,raw in rows:(source/name).write_bytes(raw)
+            data=archive.archive_bytes(rows);(root/'a.zip').write_bytes(data)
+            receipt=root/'receipt.json';receipt.write_text(json.dumps({'archive_path':'a.zip','archive_fingerprint':archive.fingerprint(data),'scope':'fixture','files':[{'path':name,**archive.fingerprint(raw)} for name,raw in rows]}))
+            result=archive.verify(root,receipt,source)
+            self.assertEqual(result['selected_source_coverage'],'data_namespace_and_entries_compared')
+            self.assertEqual(result['source_checksum_status'],'included_and_entry_verified')
+            self.assertFalse(result['creative_capital_completeness_certified'])
+
+    def test_unreadable_descendant_cannot_certify_source_coverage(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp);source=root/'source';hidden=source/'Files/Data/hidden';hidden.mkdir(parents=True)
+            (source/'Files/Data/a').write_bytes(b'raw');(hidden/'omitted').write_bytes(b'private')
+            data=archive.archive_bytes([('Files/Data/a',b'raw')]);(root/'a.zip').write_bytes(data)
+            receipt=root/'receipt.json';receipt.write_text(json.dumps({'archive_path':'a.zip','archive_fingerprint':archive.fingerprint(data),'scope':'fixture','files':[{'path':'Files/Data/a',**archive.fingerprint(b'raw')}]}))
+            import os
+            original_scandir=os.scandir
+            def deny_hidden(path):
+                if Path(path)==hidden:raise PermissionError('fixture inaccessible directory')
+                return original_scandir(path)
+            with mock.patch('os.scandir',side_effect=deny_hidden):
+                with self.assertRaises(PermissionError):archive.verify(root,receipt,source)
+
+    def test_source_files_parent_symlink_is_refused(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp);source=root/'source';source.mkdir();external=root/'external';(external/'Data').mkdir(parents=True)
+            (external/'Data/a').write_bytes(b'raw');(source/'Files').symlink_to(external,target_is_directory=True)
+            with self.assertRaisesRegex(ValueError,'symlink'):
+                archive.collect_data_paths(source)
+
+    def test_missing_data_directory_cannot_claim_checksum_absent(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp);source=root/'source';source.mkdir();(source/'a').write_bytes(b'raw')
+            data=archive.archive_bytes([('a',b'raw')]);(root/'a.zip').write_bytes(data)
+            receipt=root/'receipt.json';receipt.write_text(json.dumps({'archive_path':'a.zip','archive_fingerprint':archive.fingerprint(data),'scope':'fixture','files':[{'path':'a',**archive.fingerprint(b'raw')}]}))
+            with self.assertRaises((OSError,ValueError)):archive.verify(root,receipt,source)
+
     def test_missing_data_directory_does_not_become_empty_capture(self):
         with tempfile.TemporaryDirectory() as tmp:
             root=Path(tmp);(root/'Files').mkdir();(root/'project.scrivx').write_bytes(b'binder')

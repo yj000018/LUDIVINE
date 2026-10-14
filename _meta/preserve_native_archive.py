@@ -4,7 +4,9 @@ import argparse
 import hashlib
 import io
 import json
+import os
 from pathlib import Path
+import stat
 import subprocess
 import sys
 import zipfile
@@ -16,12 +18,24 @@ REPO=HERE.parent
 
 def collect_data_paths(source_root):
     data_root=source_root/'Files/Data'
-    if data_root.is_symlink():raise ValueError('source Data directory symlink must be accounted for explicitly')
-    if not data_root.is_dir():raise ValueError('source Files/Data directory missing; refusing an empty capture')
+    for directory in (source_root,source_root/'Files',data_root):
+        try:mode=directory.lstat().st_mode
+        except FileNotFoundError as error:
+            raise ValueError('source Files/Data directory missing; refusing an empty capture') from error
+        if stat.S_ISLNK(mode):raise ValueError('source directory symlink must be accounted for explicitly')
+        if not stat.S_ISDIR(mode):raise ValueError('source Files/Data requires regular directories')
     paths=[]
-    for path in data_root.rglob('*'):
-        if path.is_symlink():raise ValueError('source symlink must be accounted for explicitly')
-        if path.is_file():paths.append(path)
+    pending=[data_root]
+    # Path.rglob suppresses filesystem errors on recent Python versions. An
+    # inaccessible subtree must fail the audit, never become an empty inventory.
+    while pending:
+        with os.scandir(pending.pop()) as entries:
+            for entry in entries:
+                mode=entry.stat(follow_symlinks=False).st_mode
+                if stat.S_ISLNK(mode):raise ValueError('source symlink must be accounted for explicitly')
+                if stat.S_ISDIR(mode):pending.append(Path(entry.path))
+                elif stat.S_ISREG(mode):paths.append(Path(entry.path))
+                else:raise ValueError('source special file must be accounted for explicitly')
     return sorted(paths)
 
 
@@ -62,6 +76,9 @@ def archive_bytes(rows):
 
 
 def verify(repo,receipt_path,source_root=None):
+    source_data=None
+    if source_root is not None:
+        source_data={p.relative_to(source_root).as_posix() for p in collect_data_paths(source_root)}
     receipt=json.loads(read_stable(receipt_path));archive=repo/receipt['archive_path']
     data=read_stable(archive)
     if fingerprint(data)!=receipt['archive_fingerprint']:raise ValueError('source archive altered')
@@ -73,8 +90,7 @@ def verify(repo,receipt_path,source_root=None):
             if fingerprint(raw)!={'bytes':row['bytes'],'sha256':row['sha256']}:raise ValueError('native source entry changed')
             if source_root is not None and read_stable(source_root/row['path'])!=raw:raise ValueError('archive differs from original source')
         archived_data={name for name in z.namelist() if name.startswith('Files/Data/')}
-        if source_root is not None and (source_root/'Files/Data').is_dir():
-            source_data={p.relative_to(source_root).as_posix() for p in collect_data_paths(source_root)}
+        if source_data is not None:
             if source_data!=archived_data:
                 missing=sorted(source_data-archived_data);extra=sorted(archived_data-source_data)
                 raise ValueError('selected source coverage differs: missing='+repr(missing)+'; extra='+repr(extra))
@@ -84,7 +100,7 @@ def verify(repo,receipt_path,source_root=None):
             checksum_status='not_in_archive_not_present_in_available_source'
     return {'native_source_files':len(receipt['files']),'raw_bytes':sum(r['bytes'] for r in receipt['files']),
             'archive_bytes':len(data),'source_originals_compared':source_root is not None,
-            'selected_source_coverage':'data_namespace_and_entries_compared' if source_root is not None and (source_root/'Files/Data').is_dir() else 'not_checked',
+            'selected_source_coverage':'data_namespace_and_entries_compared' if source_data is not None else 'not_checked',
             'source_checksum_status':checksum_status,
             'scope':receipt['scope'],'creative_capital_completeness_certified':False}
 

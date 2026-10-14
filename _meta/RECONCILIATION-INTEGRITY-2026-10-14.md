@@ -38,6 +38,9 @@ liste filtrée. Le correctif inclut désormais tous les fichiers réguliers de
 `Files/Data`, y compris `docs.checksum`, et refuse les symlinks non comptabilisés.
 Quand la source est disponible, le vérificateur compare aussi l'inventaire
 réel de ce répertoire au ZIP et échoue pour toute entrée manquante ou en trop.
+Le parcours propage toute erreur d'accès, refuse les liens symboliques depuis
+la racine du paquet (y compris `Files`) et échoue si `Files/Data` manque.
+Un sous-dossier illisible ne peut donc pas produire une attestation de couverture.
 
 Sans source, le résultat déclare `selected_source_coverage=not_checked` et
 `source_checksum_status=not_in_archive_source_presence_unverified` pour
@@ -82,7 +85,8 @@ historique, avec ses limites désormais explicites.
 ## Intégration et points encore nécessaires
 
 Les tests couvrent l'omission de checksum, l'inventaire source, la limite
-d'une vérification sans source et le refus d'une capture versionnable.
+d'une vérification sans source, le refus d'une capture versionnable, les erreurs
+d'accès, les liens symboliques parents et l'absence du répertoire Data.
 Les données historiques et les œuvres ne sont pas modifiées.
 
 La règle locale de publication conserve ses étapes : lot audité, validation

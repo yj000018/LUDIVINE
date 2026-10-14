@@ -34,7 +34,7 @@ class NativeArchiveTests(unittest.TestCase):
 
     def test_source_change_detected_without_replacing_archive(self):
         with tempfile.TemporaryDirectory() as tmp:
-            repo=Path(tmp);src=repo/'source';src.mkdir();(src/'a').write_bytes(b'raw');a=archive.archive_bytes([('a',b'raw')]);(repo/'a.zip').write_bytes(a)
+            repo=Path(tmp);src=repo/'source';(src/'Files/Data').mkdir(parents=True);(src/'a').write_bytes(b'raw');a=archive.archive_bytes([('a',b'raw')]);(repo/'a.zip').write_bytes(a)
             p=repo/'receipt.json';p.write_text(json.dumps({'archive_path':'a.zip','archive_fingerprint':archive.fingerprint(a),'scope':'fixture','files':[{'path':'a',**archive.fingerprint(b'raw')}]}))
             archive.verify(repo,p,src);(src/'a').write_bytes(b'new')
             with self.assertRaises(ValueError):archive.verify(repo,p,src)
