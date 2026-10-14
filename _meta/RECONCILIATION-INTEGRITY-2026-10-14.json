@@ -1,0 +1,35 @@
+{
+  "checked_at": "2026-10-14T07:57:31.704016+00:00",
+  "remote_main": "dca26701ef661ec124b703e4ca04438e7b6fcaa7",
+  "repo_private_verified": true,
+  "historical_snapshot_ref": "be5f3a6f8a84d05993eb915c72f9438c7e9818c5",
+  "snapshot_manifest_sha256": "47b63485361ca2840c97679285e4e76317632a32232ed08ee3f8a5478f015832",
+  "historical_snapshot": {
+    "files_checked": 1952,
+    "missing": [],
+    "mismatches": []
+  },
+  "native_archive": {
+    "path": "_recovery/native-source-2026-10-13.zip",
+    "bytes": 60611248,
+    "sha256": "6e4148eef56271df45c7ebd19fe43d8415e4acce10d12375cc8245877a87dc3d",
+    "entries_checked": 1088,
+    "entry_mismatches": [],
+    "source_bytes": 94001058,
+    "checksum_present": false,
+    "original_2026_checksum_presence": "unverified_Documents_access_denied"
+  },
+  "known_2019_checksum": {
+    "source": "known_2019_package",
+    "path": "/Users/yannickjolliet/Dropbox/My Apps data/SCRIVENER/LUDIVINE SCRIVENER.scriv/Files/Data/docs.checksum",
+    "readable": true,
+    "bytes": 130340,
+    "sha256": "cbe4c7eab5942e3e53370ce8bb1129d3de999a1d114c75d08de10760c25fc176",
+    "matches_2019_inventory": true
+  },
+  "recovery_tracked_files": 767,
+  "local_consolidation_reconciled": false,
+  "local_consolidation_blocker": "macOS denies reading Documents/Codex/2026-10-12/task/LUDIVINE-validation",
+  "historical_completeness_certified": false,
+  "creative_gate_or_E_LUD_mapping_changed": false
+}
