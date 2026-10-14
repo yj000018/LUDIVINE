@@ -63,13 +63,13 @@ L’autonomie **n’inclut jamais** l’ouverture de prose, la lecture de payloa
 2. Écrire un seul reçu atomique : objet, état avant/après, preuves, limites, contrôles et prochaine action.
 3. Mettre à jour seulement les index nécessaires : `SOURCE-INDEX`, `SESSION-FACT-SHEETS` et/ou cockpit, sans réécrire les snapshots datés.
 4. Vérifier : YAML, liens relatifs/Obsidian, absence de secret, absence de payload, `git diff --check`, portée de fichiers.
-5. Ouvrir une PR. Si elle est strictement 🟢 et que tous les contrôles passent, la fusion documentaire est autorisée par le présent contrat ; sinon l’état reste en PR.
+5. Ouvrir une PR. Même pour un delta strictement 🟢, conserver le gate de validation et de fusion exigé par la politique de publication applicable ; le présent runbook ne peut pas créer cette autorité.
 
 ### Étape C — Sortie
 
 1. Écrire un reçu de publication : PR, commit de merge, contrôles et limites.
 2. Réconcilier `CURRENT` et le cockpit uniquement si l’état de contrôle réel a changé.
-3. Mettre à jour le pointeur inter-tâches dans le projet FUSION AND MASTER PLAN.
+3. Proposer le delta inter-tâches avec son locator Git ; publier vers un projet externe seulement si son locator et son autorisation sont établis séparément.
 4. Revenir à `PARKED__NO_AUTOMATIC_REACTIVATION` si aucun nouveau trigger n’est en cours.
 
 ## 5. Triggers admissibles et réactions bornées
