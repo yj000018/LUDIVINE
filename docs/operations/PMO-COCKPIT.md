@@ -21,7 +21,7 @@ Rendre le projet Ludivine navigable et gouvernable sans confondre :
 | Corpus projet | Actif, représentation Scrivener→Obsidian | [README](../../README.md) ; [architecture](../architecture/OVERVIEW.md) | Le chiffre 1 417 est historique ; le décompte actuel est `À_CONFIRMER`. |
 | Stream créatif sélectionné | L1 — *Fin de Le Flocon*, `PROVENANCE_ATTESTED__CREATIVE_GATE_CLOSED` | [Attestation E-LUD-04](E-LUD-04-PROVENANCE-ATTESTATION-2026-10-13.md) ; [Reçu L1](L1-SOURCE-LOCALIZATION-RECEIPT-2026-10-13.md) ; [Source index](SOURCE-INDEX.md) | Chaîne de conservation attestée par Yannick ; aucune inspection, prose, modification ou décision d’auteur sans autorisation créative distincte. |
 | État éditorial détaillé | `À_CONFIRMER` post-juin 2026 | [Fact sheet YW-000404](https://github.com/yj000018/YOS/blob/main/ontology/projects/YW-000404-LUDIVINE/PROJECT-FACT-SHEET-v0.1.md) | Aucun pourcentage ou ordre final n’est reconduit sans delta sourcé. |
-| Surface PMO | Baseline Ludivine promue par le [PR #3](https://github.com/yj000018/LUDIVINE/pull/3) | [Operations README](README.md) ; [ADR-0002](../decisions/ADR-0002-PMO-NAVIGATION-PILOT.md) | Ne promeut ni contenu créatif ni source dérivée en canon. |
+| Surface PMO | Baseline Ludivine promue par le [PR #3](https://github.com/yj000018/LUDIVINE/pull/3), complétée par une autonomie bornée promue par le [PR #13](https://github.com/yj000018/LUDIVINE/pull/13) | [Operations README](README.md) ; [runbook](PMO-AUTONOMY-RUNBOOK-v0.1.md) ; [reçu de promotion](PMO-AUTONOMY-MAIN-PROMOTION-RECEIPT-2026-10-15.md) | Ne promeut ni contenu créatif ni source dérivée en canon ; n’autorise aucune réactivation automatique. |
 
 ## 3. Macro-blocs
 
