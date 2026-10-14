@@ -1,2 +1,5 @@
 # Binaires tiers du vault : le plugin est un outil, pas du contenu du corpus.
 .obsidian/plugins/
+
+# Raw private preservation captures belong to ignored local storage, never Git.
+.local-preservation/
