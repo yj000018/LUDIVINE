@@ -24,3 +24,10 @@ Read [PROJECT](../../PROJECT.md) and [documentation map](../README.md), then the
 **Current baseline:** `main@476895e8b9fbf66fc1f0bc17d8fd60186b2a5dc7`. The native recovery payload is stored in `main` by explicit decision, but remains `NOT_SEMANTICALLY_PROMOTED`; no content review or creative gate is implied.
 
 The Ludivine PMO stream is [parked](../operations/PARKED-LUDIVINE-PROVENANCE-AND-CREATIVE-GATES-2026-10-14.md) with no automatic reactivation. Resume only from an atomic provenance attestation, a distinct creative authorization, a scoped ChatGPT segmentation decision, or a metadata-only audit request.
+
+
+## Mise à jour du contrôle d’autonomie PMO — 2026-10-15
+
+**Politique de contrôle :** le [runbook d’autonomie PMO](../operations/PMO-AUTONOMY-RUNBOOK-v0.1.md) a été promu par le [PR #13](https://github.com/yj000018/LUDIVINE/pull/13) à [`main@db99960707b6bdb8180e90c2c4370547d125a9ca`](https://github.com/yj000018/LUDIVINE/commit/db99960707b6bdb8180e90c2c4370547d125a9ca). Le [reçu de promotion](../operations/PMO-AUTONOMY-MAIN-PROMOTION-RECEIPT-2026-10-15.md) consigne ce delta de contrôle revu et non créatif.
+
+Cette politique n’autorise que des actions PMO réversibles et metadata-only, déclenchées par un événement admissible. `PARKED__NO_AUTOMATIC_REACTIVATION`, le gate créatif L1 et toutes les restrictions de contenu restent inchangés.
