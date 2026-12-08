@@ -20,4 +20,4 @@ ws_version: 1
 
 **Source (mots de Yannick) :** « la Vie parle a ludivine ou et ludivine parle au lecteur auteur n apparaît jamais » (2026-12-08 03:20) ; validée « 1oui. » (2026-12-08 03:24). Session Claude `session_01FjaTHV2aZ8zrejhUzuSss3`, test pas à pas n°1 du Writer Studio (Maïeute L0).
 
-**Note :** Conséquence proposée (à trancher) : le maître unique est la Vie ; les Divines / éléments en sont les visages. Question ouverte : Ludivine s'adresse-t-elle directement au lecteur (« je » / « tu », notes du carnet) ou à travers un récit ?
+**Note :** Conséquence validée dans [[L0-05-maitre-unique]] : le maître unique est la Vie ; les Divines / éléments en sont les visages. Question ouverte : Ludivine s'adresse-t-elle directement au lecteur (« je » / « tu », notes du carnet) ou à travers un récit ?
