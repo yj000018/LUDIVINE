@@ -15,14 +15,14 @@ ws_derives_from: [LUD-L2-EAU-00, LUD-L1-02]
 ws_informed_by: [LUD-L1-01, LUD-L1-07, LUD-L2-EAU-01]
 ws_volume: LUD-L2-EAU-00
 ws_order: 1
-ws_version: 1
+ws_version: 2
 ---
 
 # La première neige
 
 **Étape :** Émerveillement (rang 1 de l'arc initiatique-12).
 
-**Leçon :** non décidée ; à poser en Maïeute.
+**Leçon :** ce qu'on serre fond : on ne garde pas la beauté en la serrant. Ludivine l'entrevoit sans encore la comprendre.
 
 **Porte :** non décidée.
 
@@ -39,5 +39,7 @@ ws_version: 1
 **Moment :** le soir du réveillon, la première neige. Ludivine sort, referme le poing sur un flocon pour le garder ; il fond.
 
 **Source (mots de Yannick) :** boutons « ⭐ La première neige », « ⭐ Message 1 » et « Le petit comme passeur » (2026-12-08, réponse reçue entre 16:41 et 16:44), en réponse à « Eau, chapitre 1 (Émerveillement), marche 2 : quel moment ouvre le livre ? » (option : « Le soir du réveillon, Ludivine sort, referme le poing sur un flocon pour le garder, il fond (le signe de la main du livre 1) »), « Eau, chapitre 1 : quel message du credo y entre, en introduction douce ? » (option : « à peine effleuré, il culminera plus tard ») et « Eau, chapitre 1 : quel visage de la Vie y apparaît ? » (option : « Le petit voit le visage avant elle (L1-07) »). Session Claude `session_01FjaTHV2aZ8zrejhUzuSss3`.
+
+**Source (v2, leçon) :** bouton « ⭐ Ce qu'on serre fond » (2026-12-08, réponse reçue entre 16:46 et 16:50), en réponse à « Eau, chapitre 1 « La première neige » : quelle leçon Ludivine y entrevoit, sans encore la comprendre ? » (option : « On ne garde pas la beauté en la serrant »).
 
 **Proposition, non validée :** le visage que voit le petit pourrait être le Flocon lui-même (LUD-L2-EAU-01), pour que Ludivine, plus tard, le reconnaisse dans la goutte.
