@@ -8,6 +8,8 @@ Authority order: PROJECT → accepted canon → accepted decisions → current a
 
 No separate accepted project canon is asserted by this audit. Use [PROJECT.md](../PROJECT.md) for the bounded identity/authority contract and the YOS semantic crosswalk for identity. Proposed synthesis requires an explicit acceptance decision.
 
+- [canon/](../canon/README.md) — canon de l'œuvre géré avec le Writer Studio ([ADR-0003](decisions/ADR-0003-CANON-WRITER-STUDIO.md)) : seuls les nœuds `ws_status: validated` portant les mots de Yannick sont canon.
+
 ## Architecture
 
 - [docs/architecture/OVERVIEW.md](architecture/OVERVIEW.md)
@@ -15,6 +17,7 @@ No separate accepted project canon is asserted by this audit. Use [PROJECT.md](.
 ## Decisions
 
 - [docs/decisions/DECISION-LEDGER.md](decisions/DECISION-LEDGER.md)
+- [ADR-0003 — Canon de l'œuvre géré avec le Writer Studio](decisions/ADR-0003-CANON-WRITER-STUDIO.md) — proposée.
 - [ADR-0002 — PMO navigation baseline](decisions/ADR-0002-PMO-NAVIGATION-PILOT.md) — décision acceptée via le [PR #3](https://github.com/yj000018/LUDIVINE/pull/3) ; ne promeut ni recherche, ni preuve historique, ni contenu créatif.
 
 ## Specs
