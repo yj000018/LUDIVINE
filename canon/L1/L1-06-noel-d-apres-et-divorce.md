@@ -9,7 +9,8 @@ ws_id: LUD-L1-06
 ws_type: decision
 ws_level: L1
 ws_origin: Y
-ws_status: validated
+ws_status: stale
+ws_stale_from: validated
 ws_derives_from: [LUD-L1-02, LUD-L1-05]
 ws_version: 1
 ---
