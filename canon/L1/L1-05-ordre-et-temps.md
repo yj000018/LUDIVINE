@@ -11,7 +11,7 @@ ws_level: L1
 ws_origin: Y
 ws_status: validated
 ws_derives_from: [LUD-L1-01, LUD-L1-02, LUD-L1-04]
-ws_version: 2
+ws_version: 3
 ---
 
 # Ordre des livres et temps de la pentalogie
@@ -24,6 +24,8 @@ ws_version: 2
 
 **Source (v2) :** « 1o » (2026-12-08 05:56), en réponse à « Valides-tu les thèmes livre par livre ? Terre : le corps, la maladie, l'enracinement. Feu : la colère, la révolte. Air : le souffle, la parole, elle ose enfin dire. Éther : l'horizon, l'au-delà. »
 
-**Proposition, non validée :** thème de l'Eau : le dernier Noël, le secret, le flocon serré dans le poing (déduit de LUD-L1-02 et LUD-L1-01, non soumis tel quel).
+**Thème de l'Eau (v3) :** le dernier Noël, le secret, le flocon serré dans le poing.
+
+**Source (v3) :** bouton « ⭐ Oui, tel quel » (2026-12-08, réponse reçue entre 16:38 et 16:40), en réponse à « Livre de l'Eau, thème (aujourd'hui en proposition dans L1-05) : « le dernier Noël, le secret, le flocon serré dans le poing ». On le valide ? ». Session Claude `session_01FjaTHV2aZ8zrejhUzuSss3`, première séance œuvre de la tranche verticale (writer-studio DY-36).
 
 **Revalidation :** « Question 1, oui. » (2026-12-08 12:21).
