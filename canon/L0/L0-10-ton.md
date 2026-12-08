@@ -11,7 +11,7 @@ ws_level: L0
 ws_origin: Y
 ws_status: validated
 ws_derives_from: [LUD-L0-02, LUD-L0-03]
-ws_version: 2
+ws_version: 3
 ---
 
 # Ton : trois références
@@ -26,4 +26,6 @@ ws_version: 2
 
 **Source (mots de Yannick) :** « on prend style de bobin regard de rich sagesse de gilbran mais sans Solange » (2026-12-08 05:37) ; précisions « 1tich nat han » (« rich » = Thich Nhat Hanh) et « 2o » (« Solange » = solennité) (2026-12-08 05:41).
 
-**Proposition, non validée :** Rilke comme inspiration supplémentaire ; question ouverte par Yannick (« Rule bien aussi comme inspir non? », 2026-12-08 05:41), en attente de sa décision.
+**Décision (v3) — Rilke, pour le carnet :** les *Lettres à un jeune poète* de Rilke inspirent l'**adresse du carnet** au lecteur en « tu » (LUD-L0-06), pas le ton général.
+
+**Source (v3) :** bouton « ⭐ Oui, pour le carnet » (2026-12-08, réponse reçue entre 15:44 et 15:47), en réponse à « Rilke pour l'adresse du carnet au lecteur en « tu » : on l'ajoute aux sources ? ».
