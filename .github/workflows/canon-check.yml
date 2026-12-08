@@ -1,7 +1,7 @@
 name: Canon check (indicatif)
 
 # Vérifie les nœuds de canon/ avec le vérificateur du Writer Studio.
-# Mode indicatif (décision de Yannick, 2026-12-08) : un échec est signalé mais ne bloque pas la fusion.
+# Mode indicatif (décision D-LUD-CANON-CI-01, docs/decisions/DECISION-LEDGER.md) : un échec est signalé mais ne bloque pas la fusion.
 
 on:
   pull_request:

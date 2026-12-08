@@ -11,7 +11,7 @@ Authority boundary: le vérificateur contrôle la forme des nœuds (frontmatter,
 Rationale: attraper tôt les défauts de nœuds sans bloquer le travail tant que l'outil est jeune.
 Alternatives: contrôle bloquant (écarté pour l'instant), aucun contrôle automatique.
 Consequences: passer en bloquant demandera une nouvelle décision datée qui retire `continue-on-error`.
-Evidence: pull request yj000018/LUDIVINE#16 ; [ADR-0003](ADR-0003-CANON-WRITER-STUDIO.md).
+Evidence: pull request yj000018/LUDIVINE#16 ; ADR-0003 (canon Writer Studio, apporté par la pull request #15).
 Rollback: supprimer le workflow ou le remplacer par une décision contraire datée.
 
 ## D-LUD-PMO-AUTONOMY-01 — Autonomie PMO bornée avec gates durs
