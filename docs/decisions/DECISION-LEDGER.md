@@ -1,5 +1,19 @@
 # Durable decision ledger — Ludivine
 
+## D-LUD-CANON-CI-01 — Vérification du canon en mode indicatif
+
+Status: accepted, 2026-12-08.
+Decision owner: Yannick (réponse « 1o2indic3md », session Writer Studio du 2026-12-08, option 2 « indicatif »).
+
+Le workflow `.github/workflows/canon-check.yml` lance `tools/canon_check.py` du dépôt `yj000018/writer-studio` (branche `main`) sur `canon/` à chaque pull request qui touche `canon/**` et à chaque poussée sur `main` qui le touche. Le contrôle est indicatif : un échec apparaît dans la pull request mais ne bloque pas la fusion (`continue-on-error: true`).
+
+Authority boundary: le vérificateur contrôle la forme des nœuds (frontmatter, statuts, provenance, sections « Proposition »). Il ne valide pas le fond ; un PASS ne vaut pas approbation de l'auteur, et toute fusion reste soumise à son accord explicite.
+Rationale: attraper tôt les défauts de nœuds sans bloquer le travail tant que l'outil est jeune.
+Alternatives: contrôle bloquant (écarté pour l'instant), aucun contrôle automatique.
+Consequences: passer en bloquant demandera une nouvelle décision datée qui retire `continue-on-error`.
+Evidence: pull request yj000018/LUDIVINE#16 ; [ADR-0003](ADR-0003-CANON-WRITER-STUDIO.md).
+Rollback: supprimer le workflow ou le remplacer par une décision contraire datée.
+
 ## D-LUD-PMO-AUTONOMY-01 — Autonomie PMO bornée avec gates durs
 
 Statut : accepté par Yannick le 2026-10-15, sur instruction « full autonomy » pour le plan long-run.
