@@ -1,17 +1,17 @@
 ---
 title: "Storyboard EAU-01, bloc 1 — Deux mains"
-tags: [type/meta, project/ludivine, element/eau, status/draft]
+tags: [type/meta, project/ludivine, element/eau, status/active]
 type: meta
 element: EAU
 livre: 1
-status: draft
+status: active
 updated: 2026-12-08
 ws_id: LUD-S-EAU-01-B1
 ws_type: storyboard_block
 ws_level: L5
 ws_marche: 4
 ws_origin: IA
-ws_status: proposed
+ws_status: validated
 ws_unit: LUD-L3-EAU-01
 ws_order: 1
 ws_derives_from: [LUD-T-EAU-01-B1-C]
@@ -20,7 +20,7 @@ ws_version: 1
 
 # Storyboard EAU-01, bloc 1 — Deux mains
 
-> Proposition de l'assistant (marche 4, storyboard détaillé), dérivée de la trame retenue « Deux mains » ; quelques lignes par section, pas de prose. Non validée.
+> Proposé par l'assistant (marche 4, storyboard détaillé), dérivé de la trame retenue « Deux mains », **validé par Yannick** ; quelques lignes par section, pas de prose.
 
 **Flux :** dehors, la neige du réveillon → les deux mains tendues → une goutte dans la paume de Ludivine. Dedans, on attend.
 
@@ -37,3 +37,5 @@ ws_version: 1
 **Image :** plan large : deux silhouettes d'enfants dans la neige, au fond une fenêtre éclairée où se découpe la mère. Gros plan : deux mains côte à côte, l'une ouverte et pleine de flocons qui fondent, l'autre fermée.
 
 **Visage :** le petit, passeur : il lève la tête comme s'il voyait quelqu'un dans la neige ; on ne montre pas qui (le visage reste à choisir, `LUD-V-EAU-FLOCON` en proposition).
+
+**Source (mots de Yannick) :** bouton « ⭐ Oui, valider » (2026-12-08, réponse reçue entre 16:59 et 17:04), en réponse à « Storyboard détaillé du bloc 1 « Deux mains » (Eau ch. 1, marche 4) : on le valide ? ». Session Claude `session_01FjaTHV2aZ8zrejhUzuSss3`.
