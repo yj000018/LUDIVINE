@@ -9,10 +9,9 @@ ws_id: LUD-L1-03
 ws_type: decision
 ws_level: L1
 ws_origin: Y
-ws_status: stale
-ws_stale_from: validated
+ws_status: validated
 ws_derives_from: [LUD-L1-01, LUD-L1-02, LUD-L0-05]
-ws_version: 2
+ws_version: 3
 ---
 
 # Le silence de Ludivine et le petit frère
@@ -24,3 +23,9 @@ ws_version: 2
 **Précision (v2) :** on l'appelle **« le petit »**. Il a **5 ans**, mais son âge **n'est jamais dit** dans le texte.
 
 **Source (v2) :** « 1o 5ans mais oaa dit » (2026-12-08 05:54), en réponse à « tout le monde l'appelle « le petit », c'est bien ça ? Et quel âge a-t-il : 1 environ 5 ans… ».
+
+**Précision (v3) :** ce que Ludivine sait, c'est **la menace** qui pèse sur le petit, **pas l'issue**.
+
+**Source (v3) :** bouton « ⭐ Oui, préciser » (2026-12-08 12:23), en réponse à « je précise qu'elle sait la menace qui pèse sur le petit, mais pas l'issue ? ».
+
+**Revalidation :** « ⭐ Oui, préciser » (2026-12-08 12:23).
