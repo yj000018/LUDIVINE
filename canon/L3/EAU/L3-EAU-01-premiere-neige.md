@@ -1,7 +1,7 @@
 ---
 title: "L3-EAU-01 — La première neige"
-tags: [type/unit, project/ludivine, element/eau, status/active]
-type: unit
+tags: [type/meta, project/ludivine, element/eau, status/active]
+type: meta
 element: EAU
 livre: 1
 status: active

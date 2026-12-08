@@ -1,7 +1,7 @@
 ---
 title: "L2-EAU-00 — Le livre de l'Eau"
-tags: [type/volume, project/ludivine, element/eau, status/active]
-type: volume
+tags: [type/meta, project/ludivine, element/eau, status/active]
+type: meta
 element: EAU
 livre: 1
 status: active
