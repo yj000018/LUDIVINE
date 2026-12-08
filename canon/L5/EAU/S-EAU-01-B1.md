@@ -15,7 +15,7 @@ ws_status: proposed
 ws_unit: LUD-L3-EAU-01
 ws_order: 1
 ws_derives_from: [LUD-T-EAU-01-B1-C]
-ws_version: 2
+ws_version: 5
 ---
 
 # Storyboard EAU-01, bloc 1 — Deux mains
@@ -23,6 +23,8 @@ ws_version: 2
 > Proposé par l'assistant (marche 4, storyboard détaillé), dérivé de la trame retenue « Deux mains ». v1 validée par Yannick ; **v2 proposée** : l'appel du petit (porte du chapitre, L3-EAU-01 v3) entre dans la Situation, à revalider.
 
 **Flux :** dehors, la neige du réveillon → les deux mains tendues → une goutte dans la paume de Ludivine. Dedans, on attend.
+
+Précision : ⭐ Bruit étouffé : Les voix du repas arrivent sourdes à travers la vitre, la neige avale le reste.
 
 **Message :** 1, effleuré : rien n'est dit ; la goutte est là, c'est tout.
 
@@ -36,8 +38,18 @@ ws_version: 2
 
 **Image :** plan large : deux silhouettes d'enfants dans la neige, au fond une fenêtre éclairée où se découpe la mère. Gros plan : deux mains côte à côte, l'une ouverte et pleine de flocons qui fondent, l'autre fermée.
 
+Précision : ⭐ Vue par-dessus l'épaule : Caméra derrière elle : on voit la paume s'ouvrir et la goutte luire, comme elle.
+
 **Visage :** le petit, passeur : il lève la tête comme s'il voyait quelqu'un dans la neige ; on ne montre pas qui (le visage reste à choisir, `LUD-V-EAU-FLOCON` en proposition).
 
 **Source (mots de Yannick) :** bouton « ⭐ Oui, valider » (2026-12-08, réponse reçue entre 16:59 et 17:04), en réponse à « Storyboard détaillé du bloc 1 « Deux mains » (Eau ch. 1, marche 4) : on le valide ? ». Session Claude `session_01FjaTHV2aZ8zrejhUzuSss3`.
 
 **Révision (v2) :** demandée par Yannick, bouton « Reprendre le storyboard » (2026-12-08, réponse reçue entre 19:09 et 19:15), en réponse à « Tri du Gardien : la porte et la clé laissent le bloc 1 compatible ; seul manque l'appel du petit, « Viens voir ! ». On garde le bloc 1 validé et on intègre l'appel à la marche 6 ? ».
+
+**Lieu :** ⭐ Seuil de la porte : Elle reste au bord : la lumière jaune dans son dos, la neige devant, un pied dans chaque monde.
+
+**Source (Lieu, application) :** « ⭐ Seuil de la porte : Elle reste au bord : la lumière jaune dans son dos, la neige devant, un pied dans chaque monde. » (2026-12-08 23:54), en réponse à « Où, précisément, dehors, se tient Ludivine quand le petit l'entraîne dans la neige ? » (Maïeute de l'application, base de la page `reponses/2026-12-08T23-54-55-406Z-vmpnr`).
+
+**Source (Flux, application) :** « ⭐ Bruit étouffé : Les voix du repas arrivent sourdes à travers la vitre, la neige avale le reste. » (2026-12-08 23:54), en réponse à « Dans le plan large, qu'entend-on, ou n'entend-on pas, de ce qui se joue dedans pendant qu'ils sont dehors ? » (Maïeute de l'application, base de la page `reponses/2026-12-08T23-54-55-737Z-9jjwt`).
+
+**Source (Image, application) :** « ⭐ Vue par-dessus l'épaule : Caméra derrière elle : on voit la paume s'ouvrir et la goutte luire, comme elle. » (2026-12-08 23:54), en réponse à « Comment le regard de Ludivine reçoit-il la goutte, sans qu'un mot ni une pensée ne l'explique ? » (Maïeute de l'application, base de la page `reponses/2026-12-08T23-54-56-056Z-l4xps`).
