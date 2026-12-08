@@ -26,5 +26,5 @@ Champs du studio, préfixés `ws_` pour éviter toute collision : `ws_id`, `ws_t
 
 | Niveau | Nœuds |
 |---|---|
-| L0 Vision | [L0-01 Transformation](L0/L0-01-transformation.md) · [L0-02 Voix](L0/L0-02-voix.md) · [L0-03 Refus](L0/L0-03-refus.md) · [L0-04 Signes de l'éveil](L0/L0-04-signes-eveil.md) · [L0-05 Maître unique : la Vie](L0/L0-05-maitre-unique.md) · [L0-06 Voix narrative](L0/L0-06-voix-narrative.md) |
+| L0 Vision | [L0-01 Transformation](L0/L0-01-transformation.md) · [L0-02 Voix](L0/L0-02-voix.md) · [L0-03 Refus](L0/L0-03-refus.md) · [L0-04 Signes de l'éveil](L0/L0-04-signes-eveil.md) · [L0-05 Maître unique : la Vie](L0/L0-05-maitre-unique.md) · [L0-06 Voix narrative](L0/L0-06-voix-narrative.md) · [L0-07 Lecteur](L0/L0-07-lecteur.md) · [L0-08 Credo](L0/L0-08-credo.md) · [L0-09 Forme](L0/L0-09-forme.md) · [L0-10 Ton](L0/L0-10-ton.md) *(proposé)* |
 | L2 Eau | [L2-EAU-01 Le Flocon, un des visages de l'Eau](L2/EAU/L2-EAU-01-flocon.md) |
