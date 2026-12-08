@@ -11,7 +11,8 @@ ws_type: text_block
 ws_level: L6
 ws_marche: 5
 ws_origin: IA
-ws_status: validated
+ws_status: stale
+ws_stale_from: validated
 ws_unit: LUD-L3-EAU-01
 ws_order: 1
 ws_derives_from: [LUD-S-EAU-01-B1]
