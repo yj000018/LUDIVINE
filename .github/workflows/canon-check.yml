@@ -1,0 +1,32 @@
+name: Canon check (indicatif)
+
+# Vérifie les nœuds de canon/ avec le vérificateur du Writer Studio.
+# Mode indicatif (décision de Yannick, 2026-12-08) : un échec est signalé mais ne bloque pas la fusion.
+
+on:
+  pull_request:
+    paths:
+      - "canon/**"
+  push:
+    branches: [main]
+    paths:
+      - "canon/**"
+
+permissions:
+  contents: read
+
+jobs:
+  canon-check:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - name: Récupérer LUDIVINE
+        uses: actions/checkout@v4
+      - name: Récupérer les outils du Writer Studio
+        uses: actions/checkout@v4
+        with:
+          repository: yj000018/writer-studio
+          ref: main
+          path: .writer-studio
+      - name: Vérifier le canon
+        run: python3 .writer-studio/tools/canon_check.py canon
