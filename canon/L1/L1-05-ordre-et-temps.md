@@ -11,7 +11,7 @@ ws_level: L1
 ws_origin: Y
 ws_status: validated
 ws_derives_from: [LUD-L1-01, LUD-L1-02, LUD-L1-04]
-ws_version: 1
+ws_version: 2
 ---
 
 # Ordre des livres et temps de la pentalogie
@@ -20,4 +20,6 @@ ws_version: 1
 
 **Source (mots de Yannick) :** « 2o / 3 1 » (2026-12-08 05:54), en réponse à « Je propose : Eau → Terre → Feu → Air → Éther… Cet ordre tient-il ? » et « Le temps de la pentalogie : 1 une seule année, d'un Noël au Noël suivant, l'Éther étant le Noël « d'après »… ». Session Claude `session_01FjaTHV2aZ8zrejhUzuSss3`, Maïeute L1.
 
-**Proposition, non validée :** thème de chaque livre — Terre : le corps, la maladie, l'enracinement ; Feu : la colère, la révolte ; Air : le souffle, la parole, elle ose enfin dire ; Éther : l'horizon, l'au-delà. Proposés avec l'ordre ; à confirmer un par un.
+**Thèmes (v2) :** Eau : le dernier Noël, le secret, le flocon serré ; Terre : le corps, la maladie, l'enracinement ; Feu : la colère, la révolte ; Air : le souffle, la parole, elle ose enfin dire ; Éther : l'horizon, l'au-delà.
+
+**Source (v2) :** « 1o » (2026-12-08 05:56), en réponse à « Valides-tu les thèmes livre par livre ? Terre : le corps, la maladie, l'enracinement. Feu : la colère, la révolte. Air : le souffle, la parole, elle ose enfin dire. Éther : l'horizon, l'au-delà. »
