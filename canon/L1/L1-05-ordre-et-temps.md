@@ -9,8 +9,7 @@ ws_id: LUD-L1-05
 ws_type: decision
 ws_level: L1
 ws_origin: Y
-ws_status: stale
-ws_stale_from: validated
+ws_status: validated
 ws_derives_from: [LUD-L1-01, LUD-L1-02, LUD-L1-04]
 ws_version: 2
 ---
@@ -26,3 +25,5 @@ ws_version: 2
 **Source (v2) :** « 1o » (2026-12-08 05:56), en réponse à « Valides-tu les thèmes livre par livre ? Terre : le corps, la maladie, l'enracinement. Feu : la colère, la révolte. Air : le souffle, la parole, elle ose enfin dire. Éther : l'horizon, l'au-delà. »
 
 **Proposition, non validée :** thème de l'Eau : le dernier Noël, le secret, le flocon serré dans le poing (déduit de LUD-L1-02 et LUD-L1-01, non soumis tel quel).
+
+**Revalidation :** « Question 1, oui. » (2026-12-08 12:21).
