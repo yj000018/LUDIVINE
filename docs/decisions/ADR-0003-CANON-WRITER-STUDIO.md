@@ -13,7 +13,7 @@ La carte documentaire constate qu'aucun canon de projet accepté n'existe et qu'
 
 1. Créer `canon/`, un fichier Markdown par nœud, frontmatter compatible avec `_YAML_SCHEMA.md` plus des champs `ws_*` du studio.
 2. Est canon un nœud `ws_status: validated` dont la source cite les mots de Yannick ; un nœud `proposed` ne l'est pas.
-3. Premiers nœuds : L0 Vision (L0-01 à L0-03 validés le 2026-12-08 à 03:24 ; L0-04 proposé).
+3. Premiers nœuds : L0 Vision (L0-01 à L0-03 validés le 2026-12-08 à 03:24 ; L0-04 et L0-05 validés à 03:30).
 
 ## Conséquences
 
