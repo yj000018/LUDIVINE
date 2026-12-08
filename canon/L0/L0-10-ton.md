@@ -11,7 +11,7 @@ ws_level: L0
 ws_origin: Y
 ws_status: validated
 ws_derives_from: [LUD-L0-02, LUD-L0-03]
-ws_version: 1
+ws_version: 2
 ---
 
 # Ton : trois références
@@ -22,4 +22,8 @@ ws_version: 1
 
 **Proposition, non validée :** ce que l'on emprunte au livre de Bach serait la forme de courtes sentences autonomes, comme celles du carnet que le messie y lit ; précision de la Maïeute.
 
-**Proposition, non validée — références ajoutées, à confirmer :** Yannick ajoute « on prend style de bobin regard de rich sagesse de gilbran mais sans Solange » (2026-12-08 05:37). Lecture de la Maïeute : le **style** de Christian Bobin ; le **regard** d'un auteur encore à identifier (« rich » : Giono, Rilke ou un autre ?) ; la **sagesse** de Khalil Gibran, mais sans sa **solennité** (lecture probable de « Solange »). Ces trois points entrent dans la décision après confirmation explicite.
+**Décision (v2) — trois références ajoutées :** le **style** de Christian Bobin ; le **regard** de Thich Nhat Hanh ; la **sagesse** de Khalil Gibran, mais sans sa **solennité**.
+
+**Source (mots de Yannick) :** « on prend style de bobin regard de rich sagesse de gilbran mais sans Solange » (2026-12-08 05:37) ; précisions « 1tich nat han » (« rich » = Thich Nhat Hanh) et « 2o » (« Solange » = solennité) (2026-12-08 05:41).
+
+**Proposition, non validée :** Rilke comme inspiration supplémentaire ; question ouverte par Yannick (« Rule bien aussi comme inspir non? », 2026-12-08 05:41), en attente de sa décision.
