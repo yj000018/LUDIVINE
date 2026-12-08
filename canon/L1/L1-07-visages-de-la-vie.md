@@ -23,3 +23,5 @@ ws_version: 2
 **Signature commune des visages (v2) :** un visage de la Vie, quel que soit l'élément, **pose une question puis s'en va** (il ne répond jamais et on ne peut pas le retenir) ; il **ne dit jamais « je »** ; il **connaît le nom de Ludivine sans qu'elle l'ait dit**.
 
 **Source (v2) :** « Alors, pour les visages, oui, 1, 2 et 3, très bien. » (2026-12-08 10:05), en réponse à « 1 Ils posent une question, puis s'en vont… 2 Ils ne disent jamais « je »… 3 Ils connaissent le nom de Ludivine sans qu'elle l'ait dit… ».
+
+**Revalidation :** « Question 1, oui. » (2026-12-08 12:21).
