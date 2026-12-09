@@ -1,17 +1,17 @@
 ---
 title: "Storyboard EAU-01, bloc 1 — Deux mains"
-tags: [type/meta, project/ludivine, element/eau, status/draft]
+tags: [type/meta, project/ludivine, element/eau, status/active]
 type: meta
 element: EAU
 livre: 1
-status: draft
+status: active
 updated: 2026-12-08
 ws_id: LUD-S-EAU-01-B1
 ws_type: storyboard_block
 ws_level: L5
 ws_marche: 4
 ws_origin: IA
-ws_status: proposed
+ws_status: validated
 ws_unit: LUD-L3-EAU-01
 ws_order: 1
 ws_derives_from: [LUD-T-EAU-01-B1-C]
@@ -20,7 +20,7 @@ ws_version: 5
 
 # Storyboard EAU-01, bloc 1 — Deux mains
 
-> Proposé par l'assistant (marche 4, storyboard détaillé), dérivé de la trame retenue « Deux mains ». v1 validée par Yannick ; **v2 proposée** : l'appel du petit (porte du chapitre, L3-EAU-01 v3) entre dans la Situation, à revalider.
+> Proposé par l'assistant (marche 4, storyboard détaillé), dérivé de la trame retenue « Deux mains ». v1 validée par Yannick ; v2 à v5 : l'appel du petit (Situation), puis trois précisions de la Maïeute de l'application (Flux, Image, Lieu) ; **v5 validée** par Yannick.
 
 **Flux :** dehors, la neige du réveillon → les deux mains tendues → une goutte dans la paume de Ludivine. Dedans, on attend.
 
@@ -53,3 +53,5 @@ Précision : ⭐ Vue par-dessus l'épaule : Caméra derrière elle : on voit la 
 **Source (Flux, application) :** « ⭐ Bruit étouffé : Les voix du repas arrivent sourdes à travers la vitre, la neige avale le reste. » (2026-12-08 23:54), en réponse à « Dans le plan large, qu'entend-on, ou n'entend-on pas, de ce qui se joue dedans pendant qu'ils sont dehors ? » (Maïeute de l'application, base de la page `reponses/2026-12-08T23-54-55-737Z-9jjwt`).
 
 **Source (Image, application) :** « ⭐ Vue par-dessus l'épaule : Caméra derrière elle : on voit la paume s'ouvrir et la goutte luire, comme elle. » (2026-12-08 23:54), en réponse à « Comment le regard de Ludivine reçoit-il la goutte, sans qu'un mot ni une pensée ne l'explique ? » (Maïeute de l'application, base de la page `reponses/2026-12-08T23-54-56-056Z-l4xps`).
+
+**Revalidation (v5) :** bouton « ⭐ Oui, valider la v5 » (2026-12-09, réponse reçue vers 01:10), en réponse à « Le storyboard est passé de la v2 à la v5 (appel du petit, lieu, son, cadrage). On le revalide en bloc ? ». Session Claude `session_01FjaTHV2aZ8zrejhUzuSss3`.
