@@ -17,6 +17,7 @@ ws_unit: LUD-L3-EAU-01
 ws_order: 1
 ws_derives_from: [LUD-S-EAU-01-B1]
 ws_version: 1
+ws_variant_group: X-EAU-01-B1
 ---
 
 # Texte synthétique EAU-01, bloc 1 — Deux mains
