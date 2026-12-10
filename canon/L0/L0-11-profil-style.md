@@ -1,16 +1,16 @@
 ---
 title: "Profil de style — récit (point de départ)"
-tags: [type/meta, project/ludivine, element/eau, status/draft]
+tags: [type/meta, project/ludivine, element/eau, status/active]
 type: meta
 element: EAU
 livre: 1
-status: draft
+status: active
 updated: 2026-12-10
 ws_id: LUD-L0-11
 ws_type: style_profile
 ws_level: L0
 ws_origin: IA
-ws_status: proposed
+ws_status: validated
 ws_derives_from: [LUD-L0-10, LUD-L-EAU-01-B1-D]
 ws_version: 1
 ---
@@ -44,3 +44,5 @@ ws_version: 1
 **Fin ouverte :** 85 : rien n'est expliqué ; le carnet se termine par une question.
 
 **Garde-fous :** ceux de STYLE-v1 §2.3, inchangés : morale jamais dite (sauf exergue), pas de solennité, pas de consolation facile, pas de jargon spirituel.
+
+**Validation :** bouton « ⭐ Oui, les deux » (2026-12-10, réponse reçue vers 03:55), en réponse à « Le profil de style (point de départ tiré de D) et les deux blocs pour le chapitre 1 : on valide ? ». Session Claude `session_01FjaTHV2aZ8zrejhUzuSss3`.

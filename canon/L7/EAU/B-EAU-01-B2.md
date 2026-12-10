@@ -27,9 +27,9 @@ ws_version: 1
 2. Gros plan, par-dessus l'épaule de Ludivine : la paume ouverte, la goutte, et dedans le reflet minuscule de la fenêtre jaune.
 3. Page du carnet : la ligne manuscrite de Ludivine, seule sur la page.
 
-**Ancres visuelles :** comme au bloc 1 : vue de dos, jaune dedans, bleu-blanc dehors, la goutte (`LUD-M-EAU-GOUTTE`). La Divine de l'eau (`LUD-V-EAU-FLOCON`) : au plus une trace dans la neige, que le petit salue ; question pour Yannick : la montre-t-on ?
+**Ancres visuelles :** comme au bloc 1 : vue de dos, jaune dedans, bleu-blanc dehors, la goutte (`LUD-M-EAU-GOUTTE`). La Divine de l'eau (`LUD-V-EAU-FLOCON`) : une trace seulement : une forme à peine visible dans la neige, que le petit salue (bouton « ⭐ Une trace seulement », 2026-12-10, vers 03:55).
 
-**Ne pas montrer :** la Divine nettement ; tout ce qui expliquerait le souvenir (le froid dans la nuque, l'odeur de laine restent dans le texte et la voix).
+**Ne pas montrer :** la Divine nettement (rien de plus qu'une trace) ; tout ce qui expliquerait le souvenir (le froid dans la nuque, l'odeur de laine restent dans le texte et la voix).
 
 **Voix :** même voix de récit qu'au bloc 1, encore plus lente. La ligne du carnet est proposée dans la voix de Ludivine, plus proche, comme une confidence.
 
