@@ -1,17 +1,17 @@
 ---
 title: "Trame EAU-01, bloc 2"
-tags: [type/meta, project/ludivine, element/eau, status/draft]
+tags: [type/meta, project/ludivine, element/eau, status/active]
 type: meta
 element: EAU
 livre: 1
-status: draft
+status: active
 updated: 2026-12-09
 ws_id: LUD-T-EAU-01-B2
 ws_type: storyboard_block
 ws_level: L5
 ws_marche: 3
 ws_origin: IA
-ws_status: proposed
+ws_status: validated
 ws_unit: LUD-L3-EAU-01
 ws_order: 2
 ws_derives_from: [LUD-L3-EAU-01]
@@ -20,7 +20,7 @@ ws_version: 12
 
 # Trame EAU-01, bloc 2
 
-> Squelette vide créé par l'assistant pour que la Maïeute de l'application pose ses questions sur le bloc 2 (ce qui suit la goutte dans la paume). Les six sections ont été remplies par les réponses de Yannick à la Maïeute (9 décembre, 23:45–23:53), sourcées ci-dessous ; une seconde réponse sur une section déjà remplie y figure comme « Précision ». Trois réponses sans section (lieu, visage, clôture) sont au carnet (`C-APP-…`). Trame à valider. Demandé par Yannick : boutons « Bloc 2 directement » et « ⭐ Moi, d'après tes réponses » (2026-12-09).
+> Squelette vide créé par l'assistant pour que la Maïeute de l'application pose ses questions sur le bloc 2 (ce qui suit la goutte dans la paume). Les six sections ont été remplies par les réponses de Yannick à la Maïeute (9 décembre, 23:45–23:53), sourcées ci-dessous ; une seconde réponse sur une section déjà remplie y figure comme « Précision ». Trois réponses sans section (lieu, visage, clôture) sont au carnet (`C-APP-…`). Trame validée par Yannick. Demandé par Yannick : boutons « Bloc 2 directement » et « ⭐ Moi, d'après tes réponses » (2026-12-09).
 
 **Flux :** ⭐ Du bruit au silence : Le repas bruyant, puis la neige qui étouffe les sons : le geste du poing se referme dans un silence nouveau, et la goutte est regardée sans mot.
 
@@ -63,3 +63,5 @@ Précision : Le petit comme boussole : La scène suit le regard du petit vers le
 **Source (Situation, application) :** « ⭐ La lumière du seuil : La fenêtre du repas, jaune et lointaine, se reflète minuscule dans la goutte, avec le bruit derrière la vitre. » (2026-12-09 23:53), en réponse à « Qu'est-ce que la goutte reflète quand Ludivine la regarde briller, sans que le texte l'explique ? » (Maïeute de l'application, base de la page `reponses/2026-12-09T23-53-17-944Z-s2254`).
 
 **Révision (v12) :** décisions de Yannick (2026-12-10, réponse reçue vers 01:25), en réponse au Gardien : « ⭐ Bloc 2 = le regard » (il commence après la goutte : le silence, le reflet du seuil, le petit vers le ciel) et « ⭐ Elle descend du seuil » (entre les deux blocs, elle rejoint le petit dans la cour et il s'arrête). La note du carnet « Cour ou jardin » est ainsi retenue comme lieu du bloc 2.
+
+**Validation :** bouton « ⭐ Oui, valider » (2026-12-10, réponse reçue vers 02:40), en réponse à « La trame du bloc 2 est-elle bonne pour être validée, avant le storyboard détaillé (marche 4) ? ». Session Claude `session_01FjaTHV2aZ8zrejhUzuSss3`.
