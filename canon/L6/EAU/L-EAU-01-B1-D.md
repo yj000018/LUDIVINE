@@ -1,17 +1,17 @@
 ---
 title: "Texte littéraire EAU-01, bloc 1 — Deux mains, variante D (mélange)"
-tags: [type/meta, project/ludivine, element/eau, status/draft]
+tags: [type/meta, project/ludivine, element/eau, status/active]
 type: meta
 element: EAU
 livre: 1
-status: draft
+status: active
 updated: 2026-12-10
 ws_id: LUD-L-EAU-01-B1-D
 ws_type: text_block
 ws_level: L6
 ws_marche: 6
 ws_origin: IA
-ws_status: proposed
+ws_status: validated
 ws_unit: LUD-L3-EAU-01
 ws_order: 1
 ws_derives_from: [LUD-S-EAU-01-B1]
@@ -46,3 +46,5 @@ Elle ouvre la main.
 Plus de flocon. Une goutte, qui luit au creux de sa paume. Avant la neige, avant la glace, il y a eu ça.
 
 Elle ne dit rien. Elle sait, et elle se tait.
+
+**Validation :** bouton « ⭐ Oui, valider D » (2026-12-10, réponse reçue vers 03:35), en réponse à « Bloc 1 en marche 6 : la variante D (mélange de A, B et C) te va-t-elle ? » ; D fixe le point de départ du style (M-10). Session Claude `session_01FjaTHV2aZ8zrejhUzuSss3`.

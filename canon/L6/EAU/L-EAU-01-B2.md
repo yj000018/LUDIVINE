@@ -1,17 +1,17 @@
 ---
 title: "Texte littéraire EAU-01, bloc 2 — Le regard"
-tags: [type/meta, project/ludivine, element/eau, status/draft]
+tags: [type/meta, project/ludivine, element/eau, status/active]
 type: meta
 element: EAU
 livre: 1
-status: draft
+status: active
 updated: 2026-12-10
 ws_id: LUD-L-EAU-01-B2
 ws_type: text_block
 ws_level: L6
 ws_marche: 6
 ws_origin: IA
-ws_status: proposed
+ws_status: validated
 ws_unit: LUD-L3-EAU-01
 ws_order: 2
 ws_derives_from: [LUD-S-EAU-01-B2]
@@ -41,3 +41,5 @@ Elle garde la main ouverte, et elle regarde la goutte briller.
 *Carnet de Ludivine :*
 
 *Ce soir, j'ai tenu dans ma main quelque chose qui fondait, et je ne l'ai pas essuyé. Et toi, qu'est-ce que tu gardes fermé ?*
+
+**Validation :** bouton « ⭐ Oui, les deux » (2026-12-10, réponse reçue vers 03:35), en réponse à « Bloc 2 en marche 6 et la ligne du carnet (« Et toi, qu'est-ce que tu gardes fermé ? ») : on valide ? » : texte et ligne du carnet validés. Session Claude `session_01FjaTHV2aZ8zrejhUzuSss3`.
