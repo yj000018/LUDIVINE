@@ -7,7 +7,19 @@ livre: 1
 status: active
 updated: 2026-12-10
 ws_id: LUD-L0-11
-ws_type: style_profile
+ws_type: settings
+ws_scope: oeuvre
+fx_naive: 30
+fx_image: 55
+fx_nu: 75
+fx_present: 80
+fx_paradoxe: 40
+fx_humour: 10
+fx_tu: 0
+fx_parabole: 60
+fx_dialogue: 15
+fx_fragment: 60
+fx_ouvert: 85
 ws_level: L0
 ws_origin: IA
 ws_status: validated
@@ -17,7 +29,7 @@ ws_version: 1
 
 # Profil de style — récit (point de départ)
 
-> Proposition de l'assistant (STYLE-v1 §4.1 ; ferme le manque M-10 une fois validé). Point de départ tiré de la variante D du bloc 1, validée par Yannick (bouton « ⭐ Oui, valider D », 2026-12-10). Positions de 0 à 100 estimées par l'assistant d'après D, sauf mention « mesuré ». Le profil vaut pour le récit ; le carnet a sa ligne à part. Demandé par Yannick : bouton « ⭐ Oui, à la prochaine PR » (2026-12-10, vers 03:45).
+> Proposition de l'assistant (STYLE-v1 §4.1 ; réglages de l'œuvre au format `settings`, champs `fx_*`, pour que le profil effectif et la réécriture selon le profil s'en servent ; l'exergue, « à poser », n'a pas de champ ; ferme le manque M-10 une fois validé). Point de départ tiré de la variante D du bloc 1, validée par Yannick (bouton « ⭐ Oui, valider D », 2026-12-10). Positions de 0 à 100 estimées par l'assistant d'après D, sauf mention « mesuré ». Le profil vaut pour le récit ; le carnet a sa ligne à part. Demandé par Yannick : bouton « ⭐ Oui, à la prochaine PR » (2026-12-10, vers 03:45).
 
 **Sagesse naïve :** 30 : peu de questions dans le récit ; la logique d'enfant passe par le petit.
 
