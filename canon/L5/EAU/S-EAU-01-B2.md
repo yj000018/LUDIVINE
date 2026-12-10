@@ -1,17 +1,17 @@
 ---
 title: "Storyboard EAU-01, bloc 2 — Le regard"
-tags: [type/meta, project/ludivine, element/eau, status/draft]
+tags: [type/meta, project/ludivine, element/eau, status/active]
 type: meta
 element: EAU
 livre: 1
-status: draft
+status: active
 updated: 2026-12-10
 ws_id: LUD-S-EAU-01-B2
 ws_type: storyboard_block
 ws_level: L5
 ws_marche: 4
 ws_origin: IA
-ws_status: proposed
+ws_status: validated
 ws_unit: LUD-L3-EAU-01
 ws_order: 2
 ws_derives_from: [LUD-T-EAU-01-B2]
@@ -41,3 +41,5 @@ ws_version: 1
 **Visage :** `LUD-V-EAU-FLOCON`, la Divine de l'eau : une présence discrète dans la neige, que seul le petit semble saluer ; Ludivine ne la voit pas.
 
 **Clôture :** une ligne du carnet de Ludivine, en « je » et en « tu », sans explication, prolonge la goutte (note du carnet ; la ligne elle-même reste à écrire à la marche 6).
+
+**Validation :** message « Yes 1 2 3 » (2026-12-10, 03:00), en réponse à « 2⃣ ⭐ Tu valides le storyboard S-EAU-01-B2. Il est encore au stade proposé. ». Session Claude `session_01FjaTHV2aZ8zrejhUzuSss3`.
