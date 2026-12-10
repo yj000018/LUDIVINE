@@ -1,16 +1,16 @@
 ---
 title: "Brief de production EAU-01, bloc 1 — Deux mains"
-tags: [type/meta, project/ludivine, element/eau, status/draft]
+tags: [type/meta, project/ludivine, element/eau, status/active]
 type: meta
 element: EAU
 livre: 1
-status: draft
+status: active
 updated: 2026-12-10
 ws_id: LUD-B-EAU-01-B1
 ws_type: media_brief
 ws_level: L7
 ws_origin: IA
-ws_status: proposed
+ws_status: validated
 ws_marche: 7
 ws_unit: LUD-L3-EAU-01
 ws_order: 1
@@ -34,3 +34,5 @@ ws_version: 1
 **Voix :** le récit lu par une seule voix, calme, au présent, sans emphase. « Viens voir ! » dit par la voix du petit, la seule réplique.
 
 **Sons et silences :** les voix du repas, sourdes, comme derrière une vitre, qui s'effacent quand la neige « avale le reste ». Un blanc après « Elle ouvre la main. », un autre avant la dernière phrase. Les phrases courtes (environ 8 mots en moyenne) donnent le rythme des pauses.
+
+**Validation :** bouton « ⭐ Oui, valider » (2026-12-10, réponse reçue vers 05:20), en réponse à « Les briefs de production (annexe du PDF) : on les valide ? ». Session Claude `session_01FjaTHV2aZ8zrejhUzuSss3`.
