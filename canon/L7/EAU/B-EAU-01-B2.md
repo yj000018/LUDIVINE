@@ -1,16 +1,16 @@
 ---
 title: "Brief de production EAU-01, bloc 2 — Le regard"
-tags: [type/meta, project/ludivine, element/eau, status/draft]
+tags: [type/meta, project/ludivine, element/eau, status/active]
 type: meta
 element: EAU
 livre: 1
-status: draft
+status: active
 updated: 2026-12-10
 ws_id: LUD-B-EAU-01-B2
 ws_type: media_brief
 ws_level: L7
 ws_origin: IA
-ws_status: proposed
+ws_status: validated
 ws_marche: 7
 ws_unit: LUD-L3-EAU-01
 ws_order: 2
@@ -34,3 +34,5 @@ ws_version: 1
 **Voix :** même voix de récit qu'au bloc 1, encore plus lente. La ligne du carnet est proposée dans la voix de Ludivine, plus proche, comme une confidence.
 
 **Sons et silences :** le bruit du repas (rires, chaises) qui s'éteint en fondu jusqu'au silence de la neige. Un long blanc sur « Il regarde le ciel. Elle regarde sa main. » Un blanc avant le carnet.
+
+**Validation :** bouton « ⭐ Oui, valider » (2026-12-10, réponse reçue vers 05:20), en réponse à « Les briefs de production (annexe du PDF) : on les valide ? ». Session Claude `session_01FjaTHV2aZ8zrejhUzuSss3`.
