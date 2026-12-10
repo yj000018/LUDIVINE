@@ -48,4 +48,4 @@ ws_version: 4
 
 **Proposition, non validée :** le visage que voit le petit pourrait être le Flocon lui-même (LUD-L2-EAU-01), pour que Ludivine, plus tard, le reconnaisse dans la goutte.
 
-**Source (découpage) :** bouton « ⭐ Oui, les deux » (2026-12-10, réponse reçue vers 03:55), en réponse à « Le profil de style (point de départ tiré de D) et les deux blocs pour le chapitre 1 : on valide ? », sur la proposition du carnet `LUD-C-EAU-05`.
+**Source (découpage) :** bouton « ⭐ Oui, les deux » (2026-12-10, réponse reçue vers 03:55), en réponse à « Le profil de style (point de départ tiré de D) et les deux blocs pour le chapitre 1 : on valide ? », sur la proposition du carnet `LUD-C-EAU-06`.
