@@ -5,7 +5,7 @@ type: meta
 element: EAU
 livre: 1
 status: draft
-updated: 2026-12-10
+updated: 2026-12-11
 ws_id: LUD-L3-EAU-02
 ws_type: unit
 ws_level: L3
@@ -15,7 +15,7 @@ ws_derives_from: [LUD-L2-EAU-00]
 ws_informed_by: [LUD-L1-01, LUD-L1-03, LUD-L1-05, LUD-L1-07]
 ws_volume: LUD-L2-EAU-00
 ws_order: 2
-ws_version: 1
+ws_version: 3
 ---
 
 # Le givre aux vitres
@@ -26,16 +26,20 @@ ws_version: 1
 
 **Leçon :** l'eau sait prendre toutes les formes ; Ludivine le voit sans le penser.
 
-**Porte :** à poser
+**Porte :** le petit trace un visage dans le givre de la vitre et demande à Ludivine de le lui garder.
 
-**Clé :** à poser
+**Clé :** le soir, elle ne souffle plus sur la vitre ; le lendemain, le givre est revenu, autrement.
 
-**Visage :** à poser
+**Visage :** le givre qui change : le visage de l'Eau est ce dessin jamais deux fois pareil.
 
-**Lieu :** à poser
+**Lieu :** la vitre de sa chambre, le matin : un lieu à elle, où le givre revient chaque nuit.
 
 **Motifs :** `LUD-M-EAU-GLACE`
 
-**Credo :** à poser
+**Credo :** 2 (« La perfection danse dans l'imperfection »), effleuré : aucun dessin du givre n'est pareil, aucun n'est raté.
 
 **Moment :** les jours d'après Noël, encore pendant les vacances.
+
+**Source (mots de Yannick) :** Maïeute de la marche 2 en séance, réponses reçues vers 19:48 (2026-12-11) : « Le visage du petit » (Porte : le petit trace un visage dans le givre et demande de le garder pour lui), « ⭐ Laisser revenir » (Clé : le soir, elle ne souffle plus ; le lendemain, le givre est revenu, autrement), « ⭐ Le givre qui change » (Visage : le visage de l'Eau est ce dessin jamais deux fois pareil). Options rédigées par l'assistant. Le chapitre reste en proposition.
+
+**Source (mots de Yannick) :** suite de la Maïeute en séance, réponses reçues vers 20:25 (2026-12-11) : « ⭐ Vitre de sa chambre » (Lieu) et « ⭐ 2, effleuré » (Credo : « La perfection danse dans l'imperfection », LUD-L0-08). Toutes les sections du chapitre sont posées ; le chapitre reste en proposition jusqu'à ta validation.
